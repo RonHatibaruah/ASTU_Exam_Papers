@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Network Theory 2023 (ECE 181304) – Step-by-Step Solutions</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --ink:#1d2430; --muted:#5b6575; --line:#dde2ea; --accent:#1f5fbf; --ans:#0f7a43; --ansbg:#eaf7ef; --tip:#fff7e0; --tipline:#e6c25a; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); line-height: 1.6; margin: 0; background: #f6f8fb; }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 22px 80px; background: #fff; }
+  h1 { font-size: 1.7rem; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 20px; }
+  h2 { font-size: 1.3rem; margin: 40px 0 10px; padding-bottom: 6px; border-bottom: 2px solid var(--accent); color: var(--accent); }
+  h3 { font-size: 1.08rem; margin: 28px 0 8px; }
+  .q { background: #f3f6fb; border-left: 4px solid var(--accent); padding: 10px 14px; margin: 8px 0 12px; border-radius: 4px; }
+  .q b { color: var(--accent); }
+  ol.steps { padding-left: 1.3em; }
+  ol.steps li { margin: 6px 0; }
+  .m { font-family: "Cambria Math", "STIX Two Math", Georgia, serif; font-size: 1.04em; background: #f7f7f9; padding: 1px 5px; border-radius: 3px; white-space: nowrap; }
+  .eq { font-family: "Cambria Math", "STIX Two Math", Georgia, serif; font-size: 1.05em; background: #f7f7f9; border: 1px solid var(--line); border-radius: 6px; padding: 8px 14px; margin: 8px 0; overflow-x: auto; }
+  .ans { background: var(--ansbg); border: 1px solid #b7e2c6; color: var(--ans); font-weight: 600; padding: 8px 14px; border-radius: 6px; margin: 10px 0 4px; }
+  .tip { background: var(--tip); border-left: 4px solid var(--tipline); padding: 8px 14px; border-radius: 4px; margin: 10px 0; font-size: .95em; }
+  table { border-collapse: collapse; width: 100%; margin: 10px 0; font-size: .95em; }
+  th, td { border: 1px solid var(--line); padding: 6px 9px; text-align: left; vertical-align: top; }
+  th { background: #eef2f8; }
+  table.mat td, table.mat th { text-align: center; font-family: "Cambria Math", Georgia, serif; }
+  .toc { columns: 2; font-size: .95em; }
+  .toc a { color: var(--accent); text-decoration: none; }
+  svg { display: block; margin: 10px auto; max-width: 100%; }
+  .note { color: var(--muted); font-size: .9em; }
+  .qbox { border: 1px solid #c9d6ea; background: #fbfcfe; border-radius: 8px; padding: 12px 16px; margin: 10px 0 14px; }
+  .qbox .lbl, .sollbl { display: inline-block; font-size: .74em; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; border-radius: 4px; padding: 2px 8px; margin-bottom: 6px; }
+  .qbox .lbl { background: var(--accent); color: #fff; }
+  .qbox .marks { float: right; font-size: .85em; color: var(--muted); }
+  .qbox p { margin: 4px 0; }
+  .qbox img { display: block; max-width: 100%; height: auto; margin: 12px auto 6px; border: 1px solid #e3e8f0; border-radius: 6px; background: #fff; padding: 6px; }
+  .qbox .opts { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 24px; margin: 6px 0 0 4px; }
+  .qbox .figcap { text-align: center; font-size: .82em; color: var(--muted); margin: 0; }
+  .sollbl { background: var(--ansbg); color: var(--ans); border: 1px solid #b7e2c6; }
+  @media (max-width: 560px) { .qbox .opts { grid-template-columns: 1fr; } }
+  .credits { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); text-align: center; color: var(--muted); font-size: .92em; line-height: 1.8; }
+  .credits a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  .credits a:hover { text-decoration: underline; }
+  .byline { color: var(--muted); font-size: .92em; margin: -12px 0 18px; }
+  .byline a { color: var(--accent); text-decoration: none; }
+  @media print { body { background:#fff; } main { padding: 0; } h2 { page-break-before: auto; } }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Network Theory 2023 — Step-by-Step Solutions</h1>
+<p class="sub">B.Tech 3rd Semester End-Term Examination 2023 · ETE / ECE · Paper Code ECE 181304 · Full Marks 70<br>
+Q1 (compulsory MCQs) + all six remaining questions solved (you need any four).<br>Each question is shown first with its circuit diagram from the paper, followed by the solution.</p>
+<p class="byline">By <a href="https://linkedin.com/in/kalyanjit" target="_blank" rel="noopener">Kalyanjit Hatibaruah</a> / <a href="https://www.linkedin.com/in/ronhatibaruah" target="_blank" rel="noopener">Ron Hatibaruah</a> · © Flugelsoft Labs</p>
+
+<div class="toc">
+  <a href="#q1">Q1 – MCQs (i)–(x)</a><br>
+  <a href="#q2">Q2 – Nodal, dependent sources, mesh</a><br>
+  <a href="#q3">Q3 – AC circuit, max power transfer</a><br>
+  <a href="#q4">Q4 – Transients, Laplace transform</a><br>
+  <a href="#q5">Q5 – Two-port (Z, Y, ABCD)</a><br>
+  <a href="#q6">Q6 – Graph theory, duality</a><br>
+  <a href="#q7">Q7 – Resonance, filters, coupled coils</a>
+</div>
+
+<h2 id="q1">Question 1 — Choose the correct answer (10 × 1 = 10)</h2>
+<table>
+<tr><th>Q</th><th>Answer</th><th>Q</th><th>Answer</th></tr>
+<tr><td>(i)</td><td>(d) Active network</td><td>(vi)</td><td>(b) ω<sub>c</sub> = R/L</td></tr>
+<tr><td>(ii)</td><td>(c) Both homogeneity and superposition</td><td>(vii)</td><td>(b) 141.4 A</td></tr>
+<tr><td>(iii)</td><td>(a) The number of chords</td><td>(viii)</td><td>(c) Power factor</td></tr>
+<tr><td>(iv)</td><td>(c) Direction of current</td><td>(ix)</td><td>(d) Flux</td></tr>
+<tr><td>(v)</td><td>(b) z<sub>12</sub> = z<sub>21</sub></td><td>(x)</td><td>(a) R/6</td></tr>
+</table>
+
+<h3>1(i) Active network</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>A network which contains one or more than one source of emf is known as</p><div class="opts"><span>(a) Linear network</span><span>(b) Non linear network</span><span>(c) Passive network</span><span>(d) Active network</span></div></div>
+<span class="sollbl">Solution</span>
+<p>A network that contains at least one energy source (voltage or current source, i.e. a source of emf) is called an <b>active</b> network. A network with only R, L, C and no source is <b>passive</b>.</p>
+<div class="ans">Answer: (d) Active network</div>
+
+<h3>1(ii) Non-linear network</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>A non-linear network does not satisfy</p><div class="opts" style="grid-template-columns:1fr"><span>(a) Superposition condition</span><span>(b) Homogeneity condition</span><span>(c) Both Homogeneity and Superposition condition</span><span>(d) Homogeneity, Superposition and associative condition</span></div></div>
+<span class="sollbl">Solution</span>
+<p>A network is <b>linear</b> only if it obeys both <b>homogeneity</b> (scaling: input × k ⇒ output × k) and <b>superposition / additivity</b> (response to a sum = sum of responses). A non-linear network fails this linearity test, so it does not satisfy both conditions. (The 'associative condition' is not part of the definition of linearity.)</p>
+<div class="ans">Answer: (c) Both Homogeneity and Superposition condition</div>
+
+<h3>1(iii) Number of independent equations</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>The no. of independent equations to solve a network is equal to</p><div class="opts" style="grid-template-columns:1fr"><span>(a) The number of chords</span><span>(b) The number of branches</span><span>(c) Sum of the no of branches and chords</span><span>(d) Sum of the no of branches, chords and nodes</span></div></div>
+<span class="sollbl">Solution</span>
+<p>For a network with b branches and n nodes, the number of independent loop (KVL) equations is <span class='m'>b − n + 1</span>, which is exactly the number of <b>chords (links)</b>. Each chord, added to the tree, closes one independent loop.</p>
+<div class="ans">Answer: (a) The number of chords</div>
+
+<h3>1(iv) Polarity of voltage drop</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>For determining the polarity of a voltage drop across a resistor, it is necessary to know the</p><div class="opts" style="grid-template-columns:1fr"><span>(a) Value of resistor</span><span>(b) Value of current</span><span>(c) Direction of current flowing through the resistor</span><span>(d) Value of emf in the circuit</span></div></div>
+<span class="sollbl">Solution</span>
+<p>Current enters a resistor at its <b>+</b> end and leaves at its <b>−</b> end (passive sign convention). So the polarity depends only on the <b>direction</b> of the current, not on its value.</p>
+<div class="ans">Answer: (c) Direction of current flowing through the resistor</div>
+
+<h3>1(v) Reciprocal network</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>What is the condition on Z-parameters for a reciprocal network</p><div class="opts"><span>(a) z<sub>11</sub> = z<sub>22</sub></span><span>(b) z<sub>12</sub> = z<sub>21</sub></span><span>(c) z<sub>12</sub> = z<sub>11</sub></span><span>(d) z<sub>22</sub> = z<sub>21</sub></span></div></div>
+<span class="sollbl">Solution</span>
+<p>Reciprocity: the ratio of response to excitation stays the same when the source and the measuring point are swapped. For Z-parameters this means <span class='m'>z<sub>12</sub> = z<sub>21</sub></span>. (z<sub>11</sub> = z<sub>22</sub> is the condition for <i>symmetry</i>.)</p>
+<div class="ans">Answer: (b) z<sub>12</sub> = z<sub>21</sub></div>
+
+<h3>1(vi) Cut-off of series RL low-pass filter</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>The cut-off frequency of a series RL low-pass filter is</p><div class="opts"><span>(a) W<sub>c</sub> = L/R</span><span>(b) W<sub>c</sub> = R/L</span><span>(c) W<sub>c</sub> = 1/(LR)</span><span>(d) W<sub>c</sub> = LR</span></div></div>
+<span class="sollbl">Solution</span>
+<ol class='steps'><li>Series L, output across R: <span class='m'>H(jω) = R / (R + jωL)</span>.</li><li>Cut-off is where |H| = 1/√2, i.e. where the real and imaginary parts of the denominator are equal: <span class='m'>ωL = R</span>.</li><li><span class='m'>ω<sub>c</sub> = R/L</span> rad/s</li></ol>
+<div class="ans">Answer: (b) ω<sub>c</sub> = R/L</div>
+
+<h3>1(vii) Peak value from RMS</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>The rms value of a sine wave is 100 A. Its peak value is</p><div class="opts"><span>(a) 131.4 A</span><span>(b) 141.4 A</span><span>(c) 151.4 A</span><span>(d) 161.4 A</span></div></div>
+<span class="sollbl">Solution</span>
+<p>For a sine wave <span class='m'>I<sub>rms</sub> = I<sub>m</sub>/√2</span>, so <span class='m'>I<sub>m</sub> = √2 × 100 = 1.414 × 100 = 141.4 A</span>.</p>
+<div class="ans">Answer: (b) 141.4 A</div>
+
+<h3>1(viii) Active / apparent power</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>The ratio of active power to apparent power is known as</p><div class="opts"><span>(a) RMS value</span><span>(b) Peak factor</span><span>(c) Power factor</span><span>(d) Form factor</span></div></div>
+<span class="sollbl">Solution</span>
+<p><span class='m'>Power factor = P / S = (VI cos φ)/(VI) = cos φ</span>. (Peak factor = peak/rms, form factor = rms/average.)</p>
+<div class="ans">Answer: (c) Power factor</div>
+
+<h3>1(ix) Dual of charge</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>What is the dual of charge?</p><div class="opts"><span>(a) Resistor</span><span>(b) Capacitor</span><span>(c) Inductor</span><span>(d) Flux</span></div></div>
+<span class="sollbl">Solution</span>
+<p>Duality swaps voltage ↔ current. Charge is the time-integral of current (q = ∫i dt). The dual is the time-integral of voltage, which is <b>flux linkage</b> (ψ = ∫v dt). Similarly capacitance (q = Cv) is dual to inductance (ψ = Li).</p>
+<div class="ans">Answer: (d) Flux</div>
+
+<h3>1(x) Delta to star</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>A delta circuit has each element of value R/2. The equivalent elements of the star circuit will be</p><div class="opts"><span>(a) R/6</span><span>(b) R/3</span><span>(c) 2R</span><span>(d) 3R</span></div></div>
+<span class="sollbl">Solution</span>
+<ol class='steps'><li>Delta → star: <span class='m'>R<sub>Y</sub> = (product of the two adjacent delta resistors)/(sum of all three)</span>.</li><li>For a balanced delta: <span class='m'>R<sub>Y</sub> = R<sub>Δ</sub>/3</span>.</li><li><span class='m'>R<sub>Y</sub> = (R/2)/3 = R/6</span></li></ol>
+<div class="ans">Answer: (a) R/6</div>
+
+<h2 id="q2">Question 2</h2>
+<h3>2(a) Power absorbed by the 5 Ω resistor [5 marks]</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">5 marks</span><p>Find the power absorbed by the 5 Ω resistor.</p><img src="figures/2023/q2a.png" alt="Circuit diagram for question 2a" loading="lazy"></div>
+<span class="sollbl">Solution</span>
+
+<p><b>Circuit:</b> everything sits between one top node (voltage V) and the bottom node (0 V): the 5 A source (pushing current up into the top node), the 1 Ω + 2 Ω series branch (V<sub>1</sub> is across the 2 Ω), a dependent current source 4V<sub>1</sub> (also pushing current up into the top node) and the 5 Ω resistor.</p>
+<div class="tip">With dependent sources, first write the controlling variable (V<sub>1</sub>) in terms of the node voltage, then write one KCL equation.</div>
+<ol class="steps">
+<li><b>Controlling voltage:</b> the 1 Ω and 2 Ω form a voltage divider across V:
+<div class="eq">V<sub>1</sub> = V × 2/(1 + 2) = (2/3) V</div></li>
+<li><b>KCL at the top node</b> (current in = current out):
+<div class="eq">5 + 4V<sub>1</sub> = V/(1 + 2) + V/5</div></li>
+<li>Substitute V<sub>1</sub> = 2V/3:
+<div class="eq">5 + (8/3)V = V/3 + V/5 = (8/15)V</div>
+<div class="eq">5 = (8/15 − 40/15)V = −(32/15)V  ⇒  V = −75/32 = −2.344 V</div></li>
+<li><b>Power in 5 Ω:</b>
+<div class="eq">P = V²/5 = (2.344)²/5 = 5.493/5 ≈ 1.10 W</div></li>
+</ol>
+<div class="ans">Power absorbed by the 5 Ω resistor ≈ 1.10 W  (V = −2.34 V across it)</div>
+<p class="note">The negative sign only means the top node is actually below the bottom node. A resistor always <i>absorbs</i> power, P = V²/R &gt; 0. Check: 5 + 4(−1.5625) = −1.25 A and V/3 + V/5 = −1.25 A ✔.</p>
+
+<h3>2(b) Find v<sub>o</sub> and i<sub>o</sub> [4 marks]</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">4 marks</span><p>Find v<sub>o</sub> and i<sub>o</sub>.</p><img src="figures/2023/q2b.png" alt="Circuit diagram for question 2b" loading="lazy"><p class="figcap">The value of the right-hand resistor is not printed in the paper; 8 Ω is assumed below.</p></div>
+<span class="sollbl">Solution</span>
+
+<p><b>Circuit:</b> four parallel branches between the top and bottom nodes: 9 A source (up), 2 Ω with current i<sub>o</sub> (down), dependent current source i<sub>o</sub>/4 (down) and a resistor R carrying v<sub>o</sub>.</p>
+<div class="tip">All branches are in parallel, so they all have the same voltage: v<sub>o</sub> = voltage across the 2 Ω = 2 i<sub>o</sub>.</div>
+<ol class="steps">
+<li>Common voltage: <span class="m">v<sub>o</sub> = 2 i<sub>o</sub></span></li>
+<li>KCL at the top node:
+<div class="eq">9 = i<sub>o</sub> + i<sub>o</sub>/4 + v<sub>o</sub>/R = i<sub>o</sub> + 0.25 i<sub>o</sub> + 2i<sub>o</sub>/R</div></li>
+<li>With R = 8 Ω: <span class="m">9 = i<sub>o</sub>(1 + 0.25 + 0.25) = 1.5 i<sub>o</sub></span> ⇒ <b>i<sub>o</sub> = 6 A</b></li>
+<li><span class="m">v<sub>o</sub> = 2 × 6 = 12 V</span></li>
+</ol>
+<div class="ans">i<sub>o</sub> = 6 A,  v<sub>o</sub> = 12 V  (taking the unlabelled resistor as 8 Ω)</div>
+<p class="note">General result for any value R of the unlabelled resistor: i<sub>o</sub> = 9/(1.25 + 2/R) and v<sub>o</sub> = 2i<sub>o</sub>. For example, R = 4 Ω gives i<sub>o</sub> = 5.14 A, v<sub>o</sub> = 10.29 V. 8 Ω is the value in the standard textbook version of this circuit and gives whole-number answers.</p>
+
+<h3>2(c) Find i<sub>1</sub>, i<sub>2</sub> and i<sub>3</sub> [6 marks]</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">6 marks</span><p>Find i<sub>1</sub>, i<sub>2</sub> and i<sub>3</sub> in the circuit below:</p><img src="figures/2023/q2c.png" alt="Circuit diagram for question 2c" loading="lazy"></div>
+<span class="sollbl">Solution</span>
+
+<p><b>Circuit:</b> three clockwise mesh currents. Mesh 1 (left): 12 V, 2 Ω, 4 Ω. Mesh 2 (top right): 2 Ω, 8 Ω, and the 3 A source on its bottom side. Mesh 3 (bottom right): 4 Ω, the 3 A source on its top side, and the dependent source 2v<sub>o</sub> (+ at top). v<sub>o</sub> is across the 2 Ω (+ at top).</p>
+<ol class="steps">
+<li><b>Current source shared by meshes 2 and 3</b> (3 A pointing right): mesh 3 flows right on its top side, mesh 2 flows left on its bottom side, so
+<div class="eq">i<sub>3</sub> − i<sub>2</sub> = 3   … (1)</div></li>
+<li><b>Controlling voltage:</b> current down through the 2 Ω is (i<sub>1</sub> − i<sub>2</sub>):
+<div class="eq">v<sub>o</sub> = 2(i<sub>1</sub> − i<sub>2</sub>)</div></li>
+<li><b>KVL in mesh 1:</b>
+<div class="eq">12 = 2(i<sub>1</sub> − i<sub>2</sub>) + 4(i<sub>1</sub> − i<sub>3</sub>)  ⇒  6i<sub>1</sub> − 2i<sub>2</sub> − 4i<sub>3</sub> = 12   … (2)</div></li>
+<li><b>Supermesh (meshes 2 + 3, skipping the 3 A branch):</b> go round 2 Ω, 8 Ω, the dependent source and the 4 Ω:
+<div class="eq">2(i<sub>2</sub> − i<sub>1</sub>) + 8i<sub>2</sub> + 2v<sub>o</sub> + 4(i<sub>3</sub> − i<sub>1</sub>) = 0</div>
+Put v<sub>o</sub> = 2(i<sub>1</sub> − i<sub>2</sub>):
+<div class="eq">−2i<sub>1</sub> + 6i<sub>2</sub> + 4i<sub>3</sub> = 0   … (3)</div></li>
+<li><b>Solve:</b> add (2) and (3): 4i<sub>1</sub> + 4i<sub>2</sub> = 12 ⇒ i<sub>1</sub> = 3 − i<sub>2</sub>. Put i<sub>3</sub> = i<sub>2</sub> + 3 into (3): −2(3 − i<sub>2</sub>) + 6i<sub>2</sub> + 4i<sub>2</sub> + 12 = 0 ⇒ 12i<sub>2</sub> = −6 ⇒ i<sub>2</sub> = −0.5 A.</li>
+</ol>
+<div class="ans">i<sub>1</sub> = 3.5 A,  i<sub>2</sub> = −0.5 A,  i<sub>3</sub> = 2.5 A</div>
+<p class="note">Check: v<sub>o</sub> = 2(3.5 + 0.5) = 8 V, so 2v<sub>o</sub> = 16 V. Mesh 1: 6(3.5) − 2(−0.5) − 4(2.5) = 12 ✔. i<sub>3</sub> − i<sub>2</sub> = 3 ✔. The negative i<sub>2</sub> just means mesh 2 actually circulates anticlockwise.</p>
+
+<h2 id="q3">Question 3</h2>
+<h3>3(a) Current through j3 Ω [7 marks]</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">7 marks</span><p>Find the current through j3 Ω.</p><img src="figures/2023/q3a.png" alt="Circuit diagram for question 3a" loading="lazy"><p class="figcap">The polarity of the 6∠30° V source is not marked; its + terminal is assumed on the right (the j3 Ω side).</p></div>
+<span class="sollbl">Solution</span>
+
+<p><b>Circuit:</b> 12∠0° V (+ at top) feeds node A through −j2 Ω. From A, 4 Ω goes to the bottom. From A, the 6∠30° V source in the top wire leads to the right node, which goes down through j3 Ω.</p>
+<p><b>Method: nodal analysis with one unknown V<sub>A</sub>.</b> The right node is then <span class="m">V<sub>A</sub> + 6∠30°</span> (source + on the right).</p>
+<ol class="steps">
+<li>KCL at node A (currents leaving A):
+<div class="eq">(V<sub>A</sub> − 12)/(−j2) + V<sub>A</sub>/4 + (V<sub>A</sub> + 6∠30°)/(j3) = 0</div></li>
+<li>Admittances: 1/(−j2) = j0.5, 1/4 = 0.25, 1/(j3) = −j0.333. Collect terms:
+<div class="eq">V<sub>A</sub>(0.25 + j0.5 − j0.333) = 12(j0.5) − 6∠30° × (−j0.333)</div>
+<div class="eq">V<sub>A</sub>(0.25 + j0.1667) = j6 + 2∠120° = −1 + j7.732</div></li>
+<li><div class="eq">V<sub>A</sub> = (−1 + j7.732)/(0.25 + j0.1667) = 11.51 + j23.26 V</div></li>
+<li>Current down through j3 Ω:
+<div class="eq">I = (V<sub>A</sub> + 6∠30°)/(j3) = (16.70 + j26.26)/(j3) = 8.75 − j5.57 A</div></li>
+</ol>
+<div class="ans">I<sub>j3</sub> ≈ 10.37∠−32.5° A (flowing down through j3 Ω)</div>
+<p class="note">If the 6∠30° V source is the other way round (+ on the left), the same steps with −6∠30° give I<sub>j3</sub> ≈ 2.95∠−38.0° A. Write the polarity you assume in the exam.</p>
+
+<h3>3(b) Z<sub>L</sub> for maximum power transfer and P<sub>max</sub> [8 marks]</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">8 marks</span><p>Find the value of Z<sub>L</sub> to be connected between the terminals AB for maximum power transfer. Find maximum power.</p><img src="figures/2023/q3b.png" alt="Circuit diagram for question 3b" loading="lazy"><p class="figcap">Handwritten numbers on the scan are a reader's notes and are ignored.</p></div>
+<span class="sollbl">Solution</span>
+
+<p><b>Circuit:</b> 5∠0° A source with (5 + j5) Ω across it, then 10 Ω in series, another (5 + j5) Ω shunt, then 5 Ω in series to terminal A. B is the bottom line.</p>
+<ol class="steps">
+<li><b>Source transformation:</b> 5∠0° A in parallel with (5 + j5) Ω becomes a voltage source
+<div class="eq">V<sub>s</sub> = 5 × (5 + j5) = 25 + j25 V in series with (5 + j5) Ω</div></li>
+<li>Add the 10 Ω in series: <span class="m">Z<sub>1</sub> = 15 + j5 Ω</span>.</li>
+<li><b>Thevenin at the middle node X</b> (with the second (5 + j5) Ω shunt):
+<div class="eq">V<sub>X</sub> = V<sub>s</sub> × (5 + j5)/[(15 + j5) + (5 + j5)] = j250/(20 + j10) = 5 + j10 V</div>
+<div class="eq">Z<sub>X</sub> = (15 + j5) ‖ (5 + j5) = (50 + j100)/(20 + j10) = 4 + j3 Ω</div></li>
+<li>No current flows in the last 5 Ω when A–B is open, so
+<div class="eq">V<sub>th</sub> = 5 + j10 = 11.18∠63.4° V,   Z<sub>th</sub> = (4 + j3) + 5 = 9 + j3 Ω</div></li>
+<li><b>Maximum power transfer:</b> Z<sub>L</sub> = Z<sub>th</sub>*
+<div class="eq">Z<sub>L</sub> = 9 − j3 Ω</div></li>
+<li><div class="eq">P<sub>max</sub> = |V<sub>th</sub>|²/(4R<sub>th</sub>) = 125/(4 × 9) = 3.47 W</div></li>
+</ol>
+<div class="ans">Z<sub>L</sub> = 9 − j3 Ω,  P<sub>max</sub> ≈ 3.47 W</div>
+<p class="note">Here 5∠0° A is taken as an RMS phasor. If it is a peak value, P<sub>max</sub> = 125/(8 × 9) ≈ 1.74 W. If only a pure resistor were allowed, R<sub>L</sub> = |Z<sub>th</sub>| = 9.49 Ω would get ≈ 3.38 W.</p>
+
+<h2 id="q4">Question 4</h2>
+<h3>4(a) Find i(t) when switch K closes at t = 0 [8 marks]</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">8 marks</span><p>Find i(t) in the circuit when the switch 'K' closed at t = 0.</p><img src="figures/2023/q4a.png" alt="Circuit diagram for question 4a" loading="lazy"></div>
+<span class="sollbl">Solution</span>
+
+<p><b>Circuit:</b> a DC source V in series with R<sub>2</sub>, R<sub>1</sub> and L. Switch K is across R<sub>2</sub>, so closing K short-circuits R<sub>2</sub>.</p>
+<ol class="steps">
+<li><b>Before t = 0</b> (K open, steady state, inductor = short):
+<div class="eq">i(0⁻) = V/(R<sub>1</sub> + R<sub>2</sub>)</div>
+The inductor current cannot jump, so <span class="m">i(0⁺) = V/(R<sub>1</sub> + R<sub>2</sub>)</span>.</li>
+<li><b>After t = 0</b> (R<sub>2</sub> shorted): KVL gives
+<div class="eq">L di/dt + R<sub>1</sub> i = V</div></li>
+<li>Final value: <span class="m">i(∞) = V/R<sub>1</sub></span>. Time constant: <span class="m">τ = L/R<sub>1</sub></span>.</li>
+<li>First-order formula <span class="m">i(t) = i(∞) + [i(0⁺) − i(∞)]e<sup>−t/τ</sup></span>:
+<div class="eq">i(t) = V/R<sub>1</sub> + [V/(R<sub>1</sub> + R<sub>2</sub>) − V/R<sub>1</sub>] e<sup>−R<sub>1</sub>t/L</sup></div></li>
+<li>Simplify the bracket: V/(R<sub>1</sub> + R<sub>2</sub>) − V/R<sub>1</sub> = −VR<sub>2</sub>/[R<sub>1</sub>(R<sub>1</sub> + R<sub>2</sub>)].</li>
+</ol>
+<div class="ans">i(t) = V/R<sub>1</sub> − [VR<sub>2</sub> / (R<sub>1</sub>(R<sub>1</sub> + R<sub>2</sub>))] e<sup>−(R<sub>1</sub>/L)t</sup>  A,  t ≥ 0</div>
+<p class="note">Check: at t = 0 this gives V/(R<sub>1</sub> + R<sub>2</sub>) ✔, and as t → ∞ it gives V/R<sub>1</sub> ✔. The current rises from the old value to the new value with time constant L/R<sub>1</sub>.</p>
+
+<h3>4(b) Find I<sub>1</sub>(s), all initial conditions zero [7 marks]</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">7 marks</span><p>Find I<sub>1</sub>(s). Assume all initial conditions to zero.</p><img src="figures/2023/q4b.png" alt="Circuit diagram for question 4b" loading="lazy"></div>
+<span class="sollbl">Solution</span>
+
+<p><b>Circuit:</b> source 10 sin t·u(t), series 1 Ω carrying i<sub>1</sub>(t), then a 1 F capacitor to ground in parallel with the branch 1 H + 1 Ω.</p>
+<ol class="steps">
+<li><b>Transform the source:</b> <span class="m">ℒ{10 sin t} = 10/(s² + 1)</span></li>
+<li><b>s-domain impedances</b> (zero initial conditions): 1 Ω → 1, 1 H → s, 1 F → 1/s.</li>
+<li><b>Parallel part:</b> (1/s) ‖ (s + 1):
+<div class="eq">Z<sub>p</sub> = (1/s)(s + 1) / [1/s + s + 1] = (s + 1)/(s² + s + 1)</div></li>
+<li><b>Total impedance seen by the source:</b>
+<div class="eq">Z(s) = 1 + (s + 1)/(s² + s + 1) = (s² + 2s + 2)/(s² + s + 1)</div></li>
+<li><b>Current:</b> I<sub>1</sub>(s) = V(s)/Z(s)</li>
+</ol>
+<div class="ans">I<sub>1</sub>(s) = 10(s² + s + 1) / [(s² + 1)(s² + 2s + 2)]</div>
+<p><b>Extra (time domain):</b> partial fractions give</p>
+<div class="eq">I<sub>1</sub>(s) = (2s + 4)/(s² + 1) + (−2s + 2)/[(s + 1)² + 1]</div>
+<div class="eq">i<sub>1</sub>(t) = 2cos t + 4sin t + e<sup>−t</sup>(4 sin t − 2 cos t)  A</div>
+<p class="note">Check: i<sub>1</sub>(0) = 2 − 2 = 0 ✔ (capacitor uncharged and source zero at t = 0). This result was also confirmed with a numerical simulation of the circuit.</p>
+
+<h2 id="q5">Question 5</h2>
+<h3>5(a) Z-parameters in terms of Y-parameters</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">marks not visible in scan</span><p>Through derivation express Z-parameters in terms of Y-parameters.</p></div>
+<span class="sollbl">Solution</span>
+
+<ol class="steps">
+<li>Y-parameter equations:
+<div class="eq">I<sub>1</sub> = Y<sub>11</sub>V<sub>1</sub> + Y<sub>12</sub>V<sub>2</sub><br>I<sub>2</sub> = Y<sub>21</sub>V<sub>1</sub> + Y<sub>22</sub>V<sub>2</sub></div></li>
+<li>Solve for V<sub>1</sub> and V<sub>2</sub> by Cramer's rule, with <span class="m">ΔY = Y<sub>11</sub>Y<sub>22</sub> − Y<sub>12</sub>Y<sub>21</sub></span>:
+<div class="eq">V<sub>1</sub> = (Y<sub>22</sub>I<sub>1</sub> − Y<sub>12</sub>I<sub>2</sub>)/ΔY<br>V<sub>2</sub> = (−Y<sub>21</sub>I<sub>1</sub> + Y<sub>11</sub>I<sub>2</sub>)/ΔY</div></li>
+<li>Compare with the Z-parameter equations <span class="m">V<sub>1</sub> = Z<sub>11</sub>I<sub>1</sub> + Z<sub>12</sub>I<sub>2</sub></span>, <span class="m">V<sub>2</sub> = Z<sub>21</sub>I<sub>1</sub> + Z<sub>22</sub>I<sub>2</sub></span>:</li>
+</ol>
+<div class="ans">Z<sub>11</sub> = Y<sub>22</sub>/ΔY,  Z<sub>12</sub> = −Y<sub>12</sub>/ΔY,  Z<sub>21</sub> = −Y<sub>21</sub>/ΔY,  Z<sub>22</sub> = Y<sub>11</sub>/ΔY</div>
+<p class="note">In matrix form [Z] = [Y]⁻¹. This works only if ΔY ≠ 0.</p>
+
+<h3>5(b) Y-parameters of the π-network</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">marks not visible in scan</span><p>Find Y-parameters of the network.</p><img src="figures/2023/q5b.png" alt="Circuit diagram for question 5b" loading="lazy"></div>
+<span class="sollbl">Solution</span>
+
+<p><b>Circuit:</b> a π-network: Y<sub>A</sub> shunt at port 1, Y<sub>C</sub> in series between the ports, Y<sub>B</sub> shunt at port 2.</p>
+<ol class="steps">
+<li><b>Short port 2 (V<sub>2</sub> = 0):</b> Y<sub>B</sub> is shorted. Port 1 sees Y<sub>A</sub> and Y<sub>C</sub> in parallel:
+<div class="eq">Y<sub>11</sub> = I<sub>1</sub>/V<sub>1</sub> = Y<sub>A</sub> + Y<sub>C</sub></div>
+The current through Y<sub>C</sub> (= Y<sub>C</sub>V<sub>1</sub>) flows into the short, out of port 2, so I<sub>2</sub> = −Y<sub>C</sub>V<sub>1</sub>:
+<div class="eq">Y<sub>21</sub> = I<sub>2</sub>/V<sub>1</sub> = −Y<sub>C</sub></div></li>
+<li><b>Short port 1 (V<sub>1</sub> = 0):</b> by the same reasoning
+<div class="eq">Y<sub>22</sub> = Y<sub>B</sub> + Y<sub>C</sub>,   Y<sub>12</sub> = −Y<sub>C</sub></div></li>
+</ol>
+<div class="ans">[Y] = [ Y<sub>A</sub> + Y<sub>C</sub>   −Y<sub>C</sub> ;  −Y<sub>C</sub>   Y<sub>B</sub> + Y<sub>C</sub> ]</div>
+<p class="note">Y<sub>12</sub> = Y<sub>21</sub>, as expected for a passive (reciprocal) network.</p>
+
+<h3>5(c) Transmission (ABCD) parameters</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">marks not visible in scan</span><p>Find the transmission parameters for the circuit.</p><img src="figures/2023/q5c.png" alt="Circuit diagram for question 5c" loading="lazy"></div>
+<span class="sollbl">Solution</span>
+
+<p><b>Circuit:</b> series −j2 Ω, then a 4 Ω shunt across the output. Equations: <span class="m">V<sub>1</sub> = AV<sub>2</sub> − BI<sub>2</sub></span>, <span class="m">I<sub>1</sub> = CV<sub>2</sub> − DI<sub>2</sub></span>.</p>
+<ol class="steps">
+<li><b>Output open (I<sub>2</sub> = 0):</b> voltage divider <span class="m">V<sub>2</sub> = V<sub>1</sub> × 4/(4 − j2)</span>:
+<div class="eq">A = V<sub>1</sub>/V<sub>2</sub> = (4 − j2)/4 = 1 − j0.5</div>
+<div class="eq">C = I<sub>1</sub>/V<sub>2</sub> = 1/4 = 0.25 S   (all of I<sub>1</sub> goes through the 4 Ω)</div></li>
+<li><b>Output shorted (V<sub>2</sub> = 0):</b> the 4 Ω is shorted, so I<sub>1</sub> = −I<sub>2</sub> = V<sub>1</sub>/(−j2):
+<div class="eq">B = −V<sub>1</sub>/I<sub>2</sub> = −j2 Ω,   D = −I<sub>1</sub>/I<sub>2</sub> = 1</div></li>
+</ol>
+<div class="ans">A = 1 − j0.5,  B = −j2 Ω,  C = 0.25 S,  D = 1</div>
+<p class="note">Check: AD − BC = (1 − j0.5) − (−j2)(0.25) = 1 − j0.5 + j0.5 = 1 ✔ (reciprocal network).</p>
+
+<h2 id="q6">Question 6</h2>
+<h3>6(a) Graph, incidence matrix and f-cut-set matrix</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">marks not visible in scan</span><p>Draw the graph of the network below. Find incidence matrix and f-cut-set matrix.</p><img src="figures/2023/q6a.png" alt="Circuit diagram for question 6a" loading="lazy"></div>
+<span class="sollbl">Solution</span>
+
+<p><b>Step 1 — Draw the graph.</b> Replace every element by a line. The 10 V source and the 5 Ω next to it are in series, so they form one branch (a voltage source is replaced by a short when drawing the graph). The network has a top node, two bottom corners and one centre node:</p>
+<ul><li><b>n = 4 nodes:</b> a (bottom-left), b (top), c (bottom-right), d (centre)</li>
+<li><b>b = 6 branches</b> (directions are not given, so they are chosen as shown): 1: a→b (10 V + 5 Ω), 2: b→c, 3: a→c, 4: a→d, 5: b→d, 6: c→d</li></ul>
+<svg width="520" height="285" viewBox="0 0 520 285" font-family="Helvetica, Arial" role="img" aria-label="Graph of the network for question 6(a)"><defs><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f5fbf"/></marker></defs><path d="M70 250 L165.0 145.0" stroke="#1f5fbf" stroke-width="2" stroke-dasharray="7 5" fill="none"/><path d="M169.7 139.8 L164.8 154.2 L155.9 146.2 Z" fill="#1f5fbf"/><path d="M165.0 145.0 L260 40" stroke="#1f5fbf" stroke-width="2" stroke-dasharray="7 5" fill="none"/><text x="153.13542753401967" y="139.265386816494" font-size="15" text-anchor="middle" fill="#b03a2e" font-weight="bold">1</text><path d="M260 40 L355.0 145.0" stroke="#1f5fbf" stroke-width="2" stroke-dasharray="7 5" fill="none"/><path d="M359.7 150.2 L345.9 143.8 L354.8 135.8 Z" fill="#1f5fbf"/><path d="M355.0 145.0 L450 250" stroke="#1f5fbf" stroke-width="2" stroke-dasharray="7 5" fill="none"/><text x="366.86457246598036" y="139.265386816494" font-size="15" text-anchor="middle" fill="#b03a2e" font-weight="bold">2</text><path d="M70 250 L260.0 250.0" stroke="#1f5fbf" stroke-width="2" stroke-dasharray="7 5" fill="none"/><path d="M267.0 250.0 L253.0 256.0 L253.0 244.0 Z" fill="#1f5fbf"/><path d="M260.0 250.0 L450 250" stroke="#1f5fbf" stroke-width="2" stroke-dasharray="7 5" fill="none"/><text x="260.0" y="275.0" font-size="15" text-anchor="middle" fill="#b03a2e" font-weight="bold">3</text><path d="M70 250 L165.0 207.5" stroke="#1f5fbf" stroke-width="3" fill="none"/><path d="M171.4 204.6 L161.1 215.8 L156.2 204.9 Z" fill="#1f5fbf"/><path d="M165.0 207.5 L260 165" stroke="#1f5fbf" stroke-width="3" fill="none"/><text x="158.46614303906793" y="197.89490796968127" font-size="15" text-anchor="middle" fill="#b03a2e" font-weight="bold">4</text><path d="M260 40 L260.0 102.5" stroke="#1f5fbf" stroke-width="3" fill="none"/><path d="M260.0 109.5 L254.0 95.5 L266.0 95.5 Z" fill="#1f5fbf"/><path d="M260.0 102.5 L260 165" stroke="#1f5fbf" stroke-width="3" fill="none"/><text x="276.0" y="107.5" font-size="15" text-anchor="middle" fill="#b03a2e" font-weight="bold">5</text><path d="M450 250 L355.0 207.5" stroke="#1f5fbf" stroke-width="3" fill="none"/><path d="M348.6 204.6 L363.8 204.9 L358.9 215.8 Z" fill="#1f5fbf"/><path d="M355.0 207.5 L260 165" stroke="#1f5fbf" stroke-width="3" fill="none"/><text x="348.46614303906796" y="227.10509203031873" font-size="15" text-anchor="middle" fill="#b03a2e" font-weight="bold">6</text><circle cx="70" cy="250" r="7" fill="#1d2430"/><text x="54" y="255" font-size="16" text-anchor="middle" fill="#1d2430" font-weight="bold">a</text><circle cx="260" cy="40" r="7" fill="#1d2430"/><text x="260" y="28" font-size="16" text-anchor="middle" fill="#1d2430" font-weight="bold">b</text><circle cx="450" cy="250" r="7" fill="#1d2430"/><text x="466" y="255" font-size="16" text-anchor="middle" fill="#1d2430" font-weight="bold">c</text><circle cx="260" cy="165" r="7" fill="#1d2430"/><text x="260" y="191" font-size="16" text-anchor="middle" fill="#1d2430" font-weight="bold">d</text></svg>
+<p class="figcap">Oriented graph. Solid lines = chosen tree (twigs 4, 5, 6); dashed lines = links (1, 2, 3).</p>
+
+<p><b>Step 2 — Complete incidence matrix A<sub>a</sub>:</b> +1 if the branch leaves the node, −1 if it enters, 0 if it does not touch it.</p>
+<table class="mat">
+<tr><th>Node \ Branch</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr>
+<tr><th>a</th><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td></tr>
+<tr><th>b</th><td>−1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><th>c</th><td>0</td><td>−1</td><td>−1</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><th>d</th><td>0</td><td>0</td><td>0</td><td>−1</td><td>−1</td><td>−1</td></tr>
+</table>
+<p class="note">Every column has exactly one +1 and one −1 ✔. Deleting the row of reference node d gives the <b>reduced incidence matrix</b> A (rows a, b, c).</p>
+
+<p><b>Step 3 — Fundamental cut-set matrix Q.</b> Tree = twigs 4, 5, 6 (the star from d), so there are n − 1 = 3 f-cut-sets, one per twig, each oriented like its twig.</p>
+<ol class="steps">
+<li><b>C4</b> (twig 4 cut → isolates node a): branches 1, 3, 4. All leave a, the same way as twig 4: +1, +1, +1.</li>
+<li><b>C5</b> (twig 5 cut → isolates node b): branches 1, 2, 5. Twig 5 leaves b; branch 2 leaves b (+1); branch 1 enters b (−1).</li>
+<li><b>C6</b> (twig 6 cut → isolates node c): branches 2, 3, 6. Twig 6 leaves c; branches 2 and 3 enter c (−1, −1).</li>
+</ol>
+<table class="mat">
+<tr><th>Cut-set \ Branch</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr>
+<tr><th>C4</th><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td></tr>
+<tr><th>C5</th><td>−1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><th>C6</th><td>0</td><td>−1</td><td>−1</td><td>0</td><td>0</td><td>1</td></tr>
+</table>
+<div class="tip">With this star-shaped tree each cut-set just isolates one outer node, so the f-cut-set rows equal rows a, b, c of the incidence matrix. The twig columns 4, 5, 6 form the identity matrix, as they should.</div>
+<p class="note">Branch directions and the choice of tree are our own (the paper gives none). Another valid choice changes the signs and columns, but the method is the same.</p>
+
+<h3>6(b) Dual of the network</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">marks not visible in scan</span><p>Construct the dual of the network.</p><img src="figures/2023/q6b.png" alt="Circuit diagram for question 6b" loading="lazy"></div>
+<span class="sollbl">Solution</span>
+
+<p><b>Original circuit:</b> two meshes. Mesh 1: source V, block (L ‖ R<sub>1</sub>), capacitor C<sub>1</sub>. Mesh 2: C<sub>1</sub>, block (R<sub>2</sub> ‖ C<sub>2</sub>).</p>
+<ol class="steps">
+<li>Put a node inside each mesh (node 1 in mesh 1, node 2 in mesh 2) and a reference node 0 outside.</li>
+<li>Each element shared by two meshes becomes an element between the corresponding two dual nodes, replaced by its dual:
+<table>
+<tr><th>Original element (between meshes)</th><th>Dual element (between nodes)</th></tr>
+<tr><td>Voltage source V (mesh 1 / outside)</td><td>Current source I = V (node 1 – 0)</td></tr>
+<tr><td>L ‖ R<sub>1</sub> (mesh 1 / outside)</td><td>Capacitor C′ = L <b>in series with</b> conductance G<sub>1</sub> = R<sub>1</sub> (node 1 – 0)</td></tr>
+<tr><td>C<sub>1</sub> (mesh 1 / mesh 2)</td><td>Inductor L′ = C<sub>1</sub> (node 1 – node 2)</td></tr>
+<tr><td>R<sub>2</sub> ‖ C<sub>2</sub> (mesh 2 / outside)</td><td>Conductance G<sub>2</sub> = R<sub>2</sub> <b>in series with</b> inductor L″ = C<sub>2</sub> (node 2 – 0)</td></tr>
+</table></li>
+<li>Parallel combinations become series combinations and vice versa. Numerical values stay the same: R ohms → R siemens, L henry → L farad, C farad → C henry.</li>
+</ol>
+<svg width="570" height="255" viewBox="0 0 570 255" font-family="Helvetica, Arial" role="img" aria-label="Dual network for question 6(b)"><path d="M80 50 L200 50" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M200 50 L256.0 50" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M256.0 50 a6 6 0 0 1 12 0 a6 6 0 0 1 12 0 a6 6 0 0 1 12 0 a6 6 0 0 1 12 0 " stroke="#1d2430" stroke-width="2" fill="none"/><path d="M304.0 50 L360 50" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M360 50 L470 50" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M80 230 L470 230" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M80 230 L80 122.0" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M80 158.0 L80 50" stroke="#1d2430" stroke-width="2" fill="none"/><circle cx="80" cy="140.0" r="18" fill="#fff" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M80 150.0 L80 130.0" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M75 136.0 L80 129.0 L85 136.0" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M200 50 L200 90.0" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M200 100.0 L200 140" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M186 90.0 L214 90.0" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M186 100.0 L214 100.0" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M200 140 L200 165.0" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M200 165.0 l-7 5 l14 5 l-14 5 l14 5 l-14 5 l14 5 l-14 5 L200 205.0" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M200 205.0 L200 230" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M470 50 L470 75.0" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M470 75.0 l-7 5 l14 5 l-14 5 l14 5 l-14 5 l14 5 l-14 5 L470 115.0" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M470 115.0 L470 140" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M470 140 L470 161.0" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M470 161.0 a6 6 0 0 1 0 12 a6 6 0 0 1 0 12 a6 6 0 0 1 0 12 a6 6 0 0 1 0 12 " stroke="#1d2430" stroke-width="2" fill="none"/><path d="M470 209.0 L470 230" stroke="#1d2430" stroke-width="2" fill="none"/><circle cx="200" cy="50" r="3.5" fill="#1d2430"/><circle cx="360" cy="50" r="3.5" fill="#1d2430"/><circle cx="200" cy="230" r="3.5" fill="#1d2430"/><text x="50" y="140" font-size="15" text-anchor="middle" fill="#1d2430" font-weight="bold">I</text><text x="50" y="158" font-size="11" text-anchor="middle" fill="#1d2430" font-weight="normal">(= V)</text><text x="220" y="100" font-size="13" text-anchor="start" fill="#1d2430" font-weight="normal">C′ = L</text><text x="220" y="190" font-size="13" text-anchor="start" fill="#1d2430" font-weight="normal">G₁ = R₁</text><text x="280.0" y="36" font-size="13" text-anchor="middle" fill="#1d2430" font-weight="normal">L′ = C₁</text><text x="488" y="100" font-size="13" text-anchor="start" fill="#1d2430" font-weight="normal">G₂ = R₂</text><text x="488" y="190" font-size="13" text-anchor="start" fill="#1d2430" font-weight="normal">L″ = C₂</text><text x="200" y="38" font-size="11" text-anchor="middle" fill="#5b6575" font-weight="normal">node 1</text><text x="364" y="38" font-size="11" text-anchor="middle" fill="#5b6575" font-weight="normal">node 2</text><text x="260" y="250" font-size="11" text-anchor="middle" fill="#5b6575" font-weight="normal">reference node 0</text></svg>
+<p class="figcap">Dual network: current source I in parallel with (C′ + G<sub>1</sub>) at node 1; L′ between nodes 1 and 2; (G<sub>2</sub> + L″) from node 2 to reference.</p>
+<div class="ans">Dual: I (= V) at node 1 ‖ [C′ = L in series with G₁ = R₁]; L′ = C₁ from node 1 to node 2; [G₂ = R₂ in series with L″ = C₂] from node 2 to reference</div>
+<p class="note">The right-hand block R<sub>2</sub> ‖ C<sub>2</sub> is taken to return to the bottom wire, as the scan shows (the right vertical wire is faint).</p>
+
+<h2 id="q7">Question 7</h2>
+<h3>7(a) L for resonance at ω = 10000 rad/s [5 marks]</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">5 marks</span><p>Find the value of L for which the circuit is resonant at a frequency ω = 10000 rad/sec.</p><img src="figures/2023/q7a.png" alt="Circuit diagram for question 7a" loading="lazy"></div>
+<span class="sollbl">Solution</span>
+
+<p><b>Circuit:</b> two parallel branches: (3 Ω + L), with X<sub>L</sub> = ωL unknown, and (6 Ω − j8 Ω).</p>
+<div class="tip">A parallel circuit is at resonance when the total admittance is purely real, i.e. the imaginary parts of the branch admittances cancel.</div>
+<ol class="steps">
+<li>Branch admittances:
+<div class="eq">Y<sub>1</sub> = 1/(3 + jX<sub>L</sub>) = (3 − jX<sub>L</sub>)/(9 + X<sub>L</sub>²)</div>
+<div class="eq">Y<sub>2</sub> = 1/(6 − j8) = (6 + j8)/100 = 0.06 + j0.08</div></li>
+<li>Resonance: imaginary parts cancel:
+<div class="eq">X<sub>L</sub>/(9 + X<sub>L</sub>²) = 0.08  ⇒  0.08X<sub>L</sub>² − X<sub>L</sub> + 0.72 = 0  ⇒  X<sub>L</sub>² − 12.5X<sub>L</sub> + 9 = 0</div></li>
+<li>Quadratic formula:
+<div class="eq">X<sub>L</sub> = [12.5 ± √(156.25 − 36)]/2 = (12.5 ± 10.966)/2 = 11.733 Ω or 0.767 Ω</div></li>
+<li><span class="m">L = X<sub>L</sub>/ω</span> with ω = 10⁴:
+<div class="eq">L = 11.733/10000 = 1.173 mH   or   L = 0.767/10000 = 76.7 µH</div></li>
+</ol>
+<div class="ans">L ≈ 1.17 mH  or  L ≈ 76.7 µH (both make the circuit resonant at 10⁴ rad/s)</div>
+<p class="note">Check: with X<sub>L</sub> = 11.733 the total admittance is 0.0805 + j0 S; with X<sub>L</sub> = 0.767 it is 0.373 + j0 S. Both are purely real ✔.</p>
+
+<h3>7(b) Passive filters [5 marks]</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">5 marks</span><p>Define passive filter. Explain different types of passive filters with proper diagram.</p></div>
+<span class="sollbl">Solution</span>
+
+<p><b>Definition:</b> A <b>passive filter</b> is a frequency-selective network built only from passive elements (R, L, C), with no amplifier or external power supply. It passes signals in a chosen band of frequencies (the <i>pass band</i>) and attenuates the others (the <i>stop band</i>). The boundary is the cut-off frequency f<sub>c</sub>. A passive filter cannot give gain: output ≤ input.</p>
+<p><b>Types</b> (each with a simple circuit and its |H| vs f response):</p>
+<p><b>1. Low-pass filter (LPF)</b>: passes frequencies below f<sub>c</sub>. Series R, shunt C: at high f the capacitor shorts the output. <span class="m">f<sub>c</sub> = 1/(2πRC)</span>. Uses: removing high-frequency noise, smoothing.</p>
+<svg width="470" height="175" viewBox="0 0 470 175" font-family="Helvetica, Arial" role="img" aria-label="Low-pass passive filter and its response"><circle cx="20" cy="40" r="4" fill="#fff" stroke="#1d2430" stroke-width="2"/><circle cx="20" cy="150" r="4" fill="#fff" stroke="#1d2430" stroke-width="2"/><circle cx="240" cy="40" r="4" fill="#fff" stroke="#1d2430" stroke-width="2"/><circle cx="240" cy="150" r="4" fill="#fff" stroke="#1d2430" stroke-width="2"/><path d="M20 150 L240 150" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M20 40 L65.0 40" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M65.0 40 l5 -7 l5 14 l5 -14 l5 14 l5 -14 l5 14 l5 -14 L105.0 40" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M105.0 40 L150 40" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M150 40 L240 40" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M170 40 L170 90.0" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M170 100.0 L170 150" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M156 90.0 L184 90.0" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M156 100.0 L184 100.0" stroke="#1d2430" stroke-width="2" fill="none"/><text x="85" y="26" font-size="13" text-anchor="middle" fill="#1d2430" font-weight="normal">R</text><text x="192" y="99" font-size="13" text-anchor="start" fill="#1d2430" font-weight="normal">C</text><text x="20" y="28" font-size="12" text-anchor="middle" fill="#1d2430" font-weight="normal">vᵢ</text><text x="240" y="28" font-size="12" text-anchor="middle" fill="#1d2430" font-weight="normal">vₒ</text><path d="M280 150 H450 M280 150 V45" stroke="#5b6575" stroke-width="1.5" fill="none"/><text x="450" y="166" font-size="12" text-anchor="end" fill="#5b6575" font-weight="normal">f</text><text x="274" y="53" font-size="11" text-anchor="end" fill="#5b6575" font-weight="normal">|H|</text><path d="M280.0 55.0 L281.7 55.0 L283.4 55.0 L285.1 55.0 L286.8 55.0 L288.5 55.0 L290.2 55.0 L291.9 55.0 L293.6 55.0 L295.3 55.0 L297.0 55.0 L298.7 55.0 L300.4 55.0 L302.1 55.1 L303.8 55.1 L305.5 55.1 L307.2 55.1 L308.9 55.1 L310.6 55.1 L312.3 55.2 L314.0 55.2 L315.7 55.2 L317.4 55.3 L319.1 55.3 L320.8 55.4 L322.5 55.5 L324.2 55.6 L325.9 55.7 L327.6 55.8 L329.3 56.0 L331.0 56.2 L332.7 56.4 L334.4 56.7 L336.1 57.0 L337.8 57.4 L339.5 57.9 L341.2 58.4 L342.9 59.1 L344.6 59.8 L346.3 60.7 L348.0 61.7 L349.7 62.9 L351.4 64.3 L353.1 65.9 L354.8 67.7 L356.5 69.7 L358.2 71.9 L359.9 74.3 L361.6 77.0 L363.3 79.8 L365.0 82.8 L366.7 86.0 L368.4 89.3 L370.1 92.6 L371.8 96.0 L373.5 99.3 L375.2 102.6 L376.9 105.9 L378.6 109.0 L380.3 112.0 L382.0 114.9 L383.7 117.6 L385.4 120.1 L387.1 122.5 L388.8 124.8 L390.5 126.9 L392.2 128.8 L393.9 130.6 L395.6 132.2 L397.3 133.7 L399.0 135.1 L400.7 136.4 L402.4 137.6 L404.1 138.7 L405.8 139.6 L407.5 140.5 L409.2 141.4 L410.9 142.1 L412.6 142.8 L414.3 143.4 L416.0 144.0 L417.7 144.5 L419.4 145.0 L421.1 145.5 L422.8 145.9 L424.5 146.2 L426.2 146.6 L427.9 146.9 L429.6 147.1 L431.3 147.4 L433.0 147.6 L434.7 147.8 L436.4 148.0 L438.1 148.2 L439.8 148.3 L441.5 148.5 L443.2 148.6 L444.9 148.7 L446.6 148.9 L448.3 149.0 L450.0 149.1" stroke="#1f5fbf" stroke-width="2.5" fill="none"/></svg>
+<p><b>2. High-pass filter (HPF)</b>: passes frequencies above f<sub>c</sub>. Series C, shunt R: at low f the capacitor blocks the signal. <span class="m">f<sub>c</sub> = 1/(2πRC)</span>. Uses: blocking DC, removing hum, coupling stages.</p>
+<svg width="470" height="175" viewBox="0 0 470 175" font-family="Helvetica, Arial" role="img" aria-label="High-pass passive filter and its response"><circle cx="20" cy="40" r="4" fill="#fff" stroke="#1d2430" stroke-width="2"/><circle cx="20" cy="150" r="4" fill="#fff" stroke="#1d2430" stroke-width="2"/><circle cx="240" cy="40" r="4" fill="#fff" stroke="#1d2430" stroke-width="2"/><circle cx="240" cy="150" r="4" fill="#fff" stroke="#1d2430" stroke-width="2"/><path d="M20 150 L240 150" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M20 40 L80.0 40" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M90.0 40 L150 40" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M80.0 26 L80.0 54" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M90.0 26 L90.0 54" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M150 40 L240 40" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M170 40 L170 75.0" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M170 75.0 l-7 5 l14 5 l-14 5 l14 5 l-14 5 l14 5 l-14 5 L170 115.0" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M170 115.0 L170 150" stroke="#1d2430" stroke-width="2" fill="none"/><text x="85" y="18" font-size="13" text-anchor="middle" fill="#1d2430" font-weight="normal">C</text><text x="185" y="99" font-size="13" text-anchor="start" fill="#1d2430" font-weight="normal">R</text><text x="20" y="28" font-size="12" text-anchor="middle" fill="#1d2430" font-weight="normal">vᵢ</text><text x="240" y="28" font-size="12" text-anchor="middle" fill="#1d2430" font-weight="normal">vₒ</text><path d="M280 150 H450 M280 150 V45" stroke="#5b6575" stroke-width="1.5" fill="none"/><text x="450" y="166" font-size="12" text-anchor="end" fill="#5b6575" font-weight="normal">f</text><text x="274" y="53" font-size="11" text-anchor="end" fill="#5b6575" font-weight="normal">|H|</text><path d="M280.0 149.1 L281.7 149.0 L283.4 148.9 L285.1 148.7 L286.8 148.6 L288.5 148.5 L290.2 148.3 L291.9 148.2 L293.6 148.0 L295.3 147.8 L297.0 147.6 L298.7 147.4 L300.4 147.1 L302.1 146.9 L303.8 146.6 L305.5 146.2 L307.2 145.9 L308.9 145.5 L310.6 145.0 L312.3 144.5 L314.0 144.0 L315.7 143.4 L317.4 142.8 L319.1 142.1 L320.8 141.4 L322.5 140.5 L324.2 139.6 L325.9 138.7 L327.6 137.6 L329.3 136.4 L331.0 135.1 L332.7 133.7 L334.4 132.2 L336.1 130.6 L337.8 128.8 L339.5 126.9 L341.2 124.8 L342.9 122.5 L344.6 120.1 L346.3 117.6 L348.0 114.9 L349.7 112.0 L351.4 109.0 L353.1 105.9 L354.8 102.6 L356.5 99.3 L358.2 96.0 L359.9 92.6 L361.6 89.3 L363.3 86.0 L365.0 82.8 L366.7 79.8 L368.4 77.0 L370.1 74.3 L371.8 71.9 L373.5 69.7 L375.2 67.7 L376.9 65.9 L378.6 64.3 L380.3 62.9 L382.0 61.7 L383.7 60.7 L385.4 59.8 L387.1 59.1 L388.8 58.4 L390.5 57.9 L392.2 57.4 L393.9 57.0 L395.6 56.7 L397.3 56.4 L399.0 56.2 L400.7 56.0 L402.4 55.8 L404.1 55.7 L405.8 55.6 L407.5 55.5 L409.2 55.4 L410.9 55.3 L412.6 55.3 L414.3 55.2 L416.0 55.2 L417.7 55.2 L419.4 55.1 L421.1 55.1 L422.8 55.1 L424.5 55.1 L426.2 55.1 L427.9 55.1 L429.6 55.0 L431.3 55.0 L433.0 55.0 L434.7 55.0 L436.4 55.0 L438.1 55.0 L439.8 55.0 L441.5 55.0 L443.2 55.0 L444.9 55.0 L446.6 55.0 L448.3 55.0 L450.0 55.0" stroke="#1f5fbf" stroke-width="2.5" fill="none"/></svg>
+<p><b>3. Band-pass filter (BPF)</b>: passes only a band around f<sub>0</sub>. A series L–C branch has minimum impedance at resonance <span class="m">f<sub>0</sub> = 1/(2π√LC)</span>. Bandwidth = f<sub>2</sub> − f<sub>1</sub>. Uses: radio tuning, selecting one channel.</p>
+<svg width="470" height="175" viewBox="0 0 470 175" font-family="Helvetica, Arial" role="img" aria-label="Band-pass passive filter and its response"><circle cx="20" cy="40" r="4" fill="#fff" stroke="#1d2430" stroke-width="2"/><circle cx="20" cy="150" r="4" fill="#fff" stroke="#1d2430" stroke-width="2"/><circle cx="240" cy="40" r="4" fill="#fff" stroke="#1d2430" stroke-width="2"/><circle cx="240" cy="150" r="4" fill="#fff" stroke="#1d2430" stroke-width="2"/><path d="M20 150 L240 150" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M20 40 L28.5 40" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M28.5 40 a6 6 0 0 1 12 0 a6 6 0 0 1 12 0 a6 6 0 0 1 12 0 a6 6 0 0 1 12 0 " stroke="#1d2430" stroke-width="2" fill="none"/><path d="M76.5 40 L85 40" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M85 40 L112.5 40" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M122.5 40 L150 40" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M112.5 26 L112.5 54" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M122.5 26 L122.5 54" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M150 40 L240 40" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M180 40 L180 75.0" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M180 75.0 l-7 5 l14 5 l-14 5 l14 5 l-14 5 l14 5 l-14 5 L180 115.0" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M180 115.0 L180 150" stroke="#1d2430" stroke-width="2" fill="none"/><text x="52" y="26" font-size="13" text-anchor="middle" fill="#1d2430" font-weight="normal">L</text><text x="117" y="18" font-size="13" text-anchor="middle" fill="#1d2430" font-weight="normal">C</text><text x="195" y="99" font-size="13" text-anchor="start" fill="#1d2430" font-weight="normal">R</text><text x="20" y="28" font-size="12" text-anchor="middle" fill="#1d2430" font-weight="normal">vᵢ</text><text x="240" y="28" font-size="12" text-anchor="middle" fill="#1d2430" font-weight="normal">vₒ</text><path d="M280 150 H450 M280 150 V45" stroke="#5b6575" stroke-width="1.5" fill="none"/><text x="450" y="166" font-size="12" text-anchor="end" fill="#5b6575" font-weight="normal">f</text><text x="274" y="53" font-size="11" text-anchor="end" fill="#5b6575" font-weight="normal">|H|</text><path d="M280.0 149.5 L281.7 149.5 L283.4 149.4 L285.1 149.4 L286.8 149.3 L288.5 149.2 L290.2 149.2 L291.9 149.1 L293.6 149.0 L295.3 148.9 L297.0 148.8 L298.7 148.7 L300.4 148.6 L302.1 148.4 L303.8 148.3 L305.5 148.1 L307.2 147.9 L308.9 147.7 L310.6 147.5 L312.3 147.3 L314.0 147.0 L315.7 146.7 L317.4 146.4 L319.1 146.0 L320.8 145.6 L322.5 145.2 L324.2 144.7 L325.9 144.2 L327.6 143.6 L329.3 143.0 L331.0 142.3 L332.7 141.5 L334.4 140.7 L336.1 139.7 L337.8 138.6 L339.5 137.4 L341.2 136.0 L342.9 134.4 L344.6 132.6 L346.3 130.6 L348.0 128.1 L349.7 125.3 L351.4 121.8 L353.1 117.7 L354.8 112.5 L356.5 105.9 L358.2 97.5 L359.9 86.7 L361.6 73.7 L363.3 60.9 L365.0 55.0 L366.7 60.9 L368.4 73.7 L370.1 86.7 L371.8 97.5 L373.5 105.9 L375.2 112.5 L376.9 117.7 L378.6 121.8 L380.3 125.3 L382.0 128.1 L383.7 130.6 L385.4 132.6 L387.1 134.4 L388.8 136.0 L390.5 137.4 L392.2 138.6 L393.9 139.7 L395.6 140.7 L397.3 141.5 L399.0 142.3 L400.7 143.0 L402.4 143.6 L404.1 144.2 L405.8 144.7 L407.5 145.2 L409.2 145.6 L410.9 146.0 L412.6 146.4 L414.3 146.7 L416.0 147.0 L417.7 147.3 L419.4 147.5 L421.1 147.7 L422.8 147.9 L424.5 148.1 L426.2 148.3 L427.9 148.4 L429.6 148.6 L431.3 148.7 L433.0 148.8 L434.7 148.9 L436.4 149.0 L438.1 149.1 L439.8 149.2 L441.5 149.2 L443.2 149.3 L444.9 149.4 L446.6 149.4 L448.3 149.5 L450.0 149.5" stroke="#1f5fbf" stroke-width="2.5" fill="none"/></svg>
+<p><b>4. Band-stop (band-reject / notch) filter (BSF)</b>: rejects a band around f<sub>0</sub> and passes the rest. A shunt series-LC branch shorts the output at resonance. Uses: removing 50 Hz mains interference.</p>
+<svg width="470" height="175" viewBox="0 0 470 175" font-family="Helvetica, Arial" role="img" aria-label="Band-stop passive filter and its response"><circle cx="20" cy="40" r="4" fill="#fff" stroke="#1d2430" stroke-width="2"/><circle cx="20" cy="150" r="4" fill="#fff" stroke="#1d2430" stroke-width="2"/><circle cx="240" cy="40" r="4" fill="#fff" stroke="#1d2430" stroke-width="2"/><circle cx="240" cy="150" r="4" fill="#fff" stroke="#1d2430" stroke-width="2"/><path d="M20 150 L240 150" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M20 40 L50.0 40" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M50.0 40 l5 -7 l5 14 l5 -14 l5 14 l5 -14 l5 14 l5 -14 L90.0 40" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M90.0 40 L120 40" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M120 40 L240 40" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M170 40 L170 43.5" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M170 43.5 a6 6 0 0 1 0 12 a6 6 0 0 1 0 12 a6 6 0 0 1 0 12 a6 6 0 0 1 0 12 " stroke="#1d2430" stroke-width="2" fill="none"/><path d="M170 91.5 L170 95" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M170 95 L170 117.5" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M170 127.5 L170 150" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M156 117.5 L184 117.5" stroke="#1d2430" stroke-width="2" fill="none"/><path d="M156 127.5 L184 127.5" stroke="#1d2430" stroke-width="2" fill="none"/><text x="70" y="26" font-size="13" text-anchor="middle" fill="#1d2430" font-weight="normal">R</text><text x="185" y="72" font-size="13" text-anchor="start" fill="#1d2430" font-weight="normal">L</text><text x="190" y="128" font-size="13" text-anchor="start" fill="#1d2430" font-weight="normal">C</text><text x="20" y="28" font-size="12" text-anchor="middle" fill="#1d2430" font-weight="normal">vᵢ</text><text x="240" y="28" font-size="12" text-anchor="middle" fill="#1d2430" font-weight="normal">vₒ</text><path d="M280 150 H450 M280 150 V45" stroke="#5b6575" stroke-width="1.5" fill="none"/><text x="450" y="166" font-size="12" text-anchor="end" fill="#5b6575" font-weight="normal">f</text><text x="274" y="53" font-size="11" text-anchor="end" fill="#5b6575" font-weight="normal">|H|</text><path d="M280.0 55.0 L281.7 55.0 L283.4 55.0 L285.1 55.0 L286.8 55.0 L288.5 55.0 L290.2 55.0 L291.9 55.0 L293.6 55.0 L295.3 55.0 L297.0 55.0 L298.7 55.0 L300.4 55.0 L302.1 55.0 L303.8 55.0 L305.5 55.0 L307.2 55.0 L308.9 55.0 L310.6 55.0 L312.3 55.0 L314.0 55.0 L315.7 55.1 L317.4 55.1 L319.1 55.1 L320.8 55.1 L322.5 55.1 L324.2 55.1 L325.9 55.2 L327.6 55.2 L329.3 55.3 L331.0 55.3 L332.7 55.4 L334.4 55.5 L336.1 55.6 L337.8 55.7 L339.5 55.8 L341.2 56.0 L342.9 56.3 L344.6 56.6 L346.3 57.0 L348.0 57.6 L349.7 58.3 L351.4 59.3 L353.1 60.7 L354.8 62.7 L356.5 65.9 L358.2 70.8 L359.9 79.2 L361.6 93.4 L363.3 117.1 L365.0 150.0 L366.7 117.1 L368.4 93.4 L370.1 79.2 L371.8 70.8 L373.5 65.9 L375.2 62.7 L376.9 60.7 L378.6 59.3 L380.3 58.3 L382.0 57.6 L383.7 57.0 L385.4 56.6 L387.1 56.3 L388.8 56.0 L390.5 55.8 L392.2 55.7 L393.9 55.6 L395.6 55.5 L397.3 55.4 L399.0 55.3 L400.7 55.3 L402.4 55.2 L404.1 55.2 L405.8 55.1 L407.5 55.1 L409.2 55.1 L410.9 55.1 L412.6 55.1 L414.3 55.1 L416.0 55.0 L417.7 55.0 L419.4 55.0 L421.1 55.0 L422.8 55.0 L424.5 55.0 L426.2 55.0 L427.9 55.0 L429.6 55.0 L431.3 55.0 L433.0 55.0 L434.7 55.0 L436.4 55.0 L438.1 55.0 L439.8 55.0 L441.5 55.0 L443.2 55.0 L444.9 55.0 L446.6 55.0 L448.3 55.0 L450.0 55.0" stroke="#1f5fbf" stroke-width="2.5" fill="none"/></svg>
+<p class="note">Passive filters are also classified by structure (T-section, π-section, L-section, ladder) and by design method (constant-k, m-derived).</p>
+
+<h3>7(c) Power dissipated in the 1 Ω resistor [5 marks]</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">5 marks</span><p>Find the power dissipated in 1 Ω resister.</p><img src="figures/2023/q7c.png" alt="Circuit diagram for question 7c" loading="lazy"></div>
+<span class="sollbl">Solution</span>
+
+<p><b>Circuit:</b> primary: 100 cos 2t V source, 1 Ω, 1 H coil. Secondary: 1 H coil and 1 Ω load. Mutual inductance M = 0.5 H. ω = 2 rad/s.</p>
+<ol class="steps">
+<li><b>Phasors and reactances</b> (peak values): <span class="m">V = 100∠0° V</span>, <span class="m">jωL = j2 Ω</span> (each coil), <span class="m">jωM = j1 Ω</span>.</li>
+<li><b>Dot convention:</b> take clockwise mesh currents I<sub>1</sub> (primary) and I<sub>2</sub> (secondary). I<sub>1</sub> leaves the dotted end of the primary coil (dot at the bottom) and I<sub>2</sub> leaves the dotted end of the secondary coil (dot at the top). Both currents are treated the same way, so the mutual voltage is <b>+jωM</b>.</li>
+<li><b>Mesh equations:</b>
+<div class="eq">Primary:  (1 + j2) I<sub>1</sub> + j1 I<sub>2</sub> = 100</div>
+<div class="eq">Secondary:  j1 I<sub>1</sub> + (1 + j2) I<sub>2</sub> = 0  ⇒  I<sub>2</sub> = −j I<sub>1</sub>/(1 + j2)</div></li>
+<li>Substitute into the primary equation:
+<div class="eq">100 = I<sub>1</sub>[(1 + j2) + 1/(1 + j2)] = I<sub>1</sub>[(1 + j2) + (0.2 − j0.4)] = I<sub>1</sub>(1.2 + j1.6)</div>
+<div class="eq">I<sub>1</sub> = 100/(1.2 + j1.6) = 50∠−53.13° A</div></li>
+<li><div class="eq">I<sub>2</sub> = −j(50∠−53.13°)/(2.236∠63.43°) = 22.36∠153.4° A (peak)</div></li>
+<li><b>Average power in the secondary 1 Ω</b> (peak phasor, so divide by 2):
+<div class="eq">P = ½ |I<sub>2</sub>|² R = ½ × (22.36)² × 1 = ½ × 500 = 250 W</div></li>
+</ol>
+<div class="ans">Power dissipated in the (secondary) 1 Ω resistor = 250 W</div>
+<p class="note">The sign of M (dot positions) does not change |I<sub>2</sub>|, so the power is 250 W either way. For completeness, the primary 1 Ω dissipates ½ × 50² × 1 = 1250 W.</p>
+
+<p class="note" style="margin-top:40px">Where the scan is unclear or a value is missing, the assumption made is stated next to that answer: the unlabelled resistor in 2(b), the source polarity in 3(a), and the branch directions in 6(a). Handwritten marks on the scanned paper were ignored.</p>
+
+<footer class="credits">
+  © 2026 Flugelsoft Labs. All rights reserved.<br>
+  Author: <a href="https://linkedin.com/in/kalyanjit" target="_blank" rel="noopener">Kalyanjit Hatibaruah</a> / <a href="https://www.linkedin.com/in/ronhatibaruah" target="_blank" rel="noopener">Ron Hatibaruah</a>
+</footer>
+
+</main>
+</body>
+</html>

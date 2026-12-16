@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Network Theory 2019 (ECE 181304) – Step-by-Step Solutions</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --ink:#1d2430; --muted:#5b6575; --line:#dde2ea; --accent:#1f5fbf; --ans:#0f7a43; --ansbg:#eaf7ef; --tip:#fff7e0; --tipline:#e6c25a; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); line-height: 1.6; margin: 0; background: #f6f8fb; }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 22px 80px; background: #fff; }
+  h1 { font-size: 1.7rem; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 20px; }
+  h2 { font-size: 1.3rem; margin: 40px 0 10px; padding-bottom: 6px; border-bottom: 2px solid var(--accent); color: var(--accent); }
+  h3 { font-size: 1.08rem; margin: 28px 0 8px; }
+  .q { background: #f3f6fb; border-left: 4px solid var(--accent); padding: 10px 14px; margin: 8px 0 12px; border-radius: 4px; }
+  .q b { color: var(--accent); }
+  ol.steps { padding-left: 1.3em; }
+  ol.steps li { margin: 6px 0; }
+  .m { font-family: "Cambria Math", "STIX Two Math", Georgia, serif; font-size: 1.04em; background: #f7f7f9; padding: 1px 5px; border-radius: 3px; white-space: nowrap; }
+  .eq { font-family: "Cambria Math", "STIX Two Math", Georgia, serif; font-size: 1.05em; background: #f7f7f9; border: 1px solid var(--line); border-radius: 6px; padding: 8px 14px; margin: 8px 0; overflow-x: auto; }
+  .ans { background: var(--ansbg); border: 1px solid #b7e2c6; color: var(--ans); font-weight: 600; padding: 8px 14px; border-radius: 6px; margin: 10px 0 4px; }
+  .tip { background: var(--tip); border-left: 4px solid var(--tipline); padding: 8px 14px; border-radius: 4px; margin: 10px 0; font-size: .95em; }
+  table { border-collapse: collapse; width: 100%; margin: 10px 0; font-size: .95em; }
+  th, td { border: 1px solid var(--line); padding: 6px 9px; text-align: left; vertical-align: top; }
+  th { background: #eef2f8; }
+  table.mat td, table.mat th { text-align: center; font-family: "Cambria Math", Georgia, serif; }
+  .toc { columns: 2; font-size: .95em; }
+  .toc a { color: var(--accent); text-decoration: none; }
+  svg { display: block; margin: 10px auto; max-width: 100%; }
+  .note { color: var(--muted); font-size: .9em; }
+  .qbox { border: 1px solid #c9d6ea; background: #fbfcfe; border-radius: 8px; padding: 12px 16px; margin: 10px 0 14px; }
+  .qbox .lbl, .sollbl { display: inline-block; font-size: .74em; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; border-radius: 4px; padding: 2px 8px; margin-bottom: 6px; }
+  .qbox .lbl { background: var(--accent); color: #fff; }
+  .qbox .marks { float: right; font-size: .85em; color: var(--muted); }
+  .qbox p { margin: 4px 0; }
+  .qbox img { display: block; max-width: 100%; height: auto; margin: 12px auto 6px; border: 1px solid #e3e8f0; border-radius: 6px; background: #fff; padding: 6px; }
+  .qbox .opts { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 24px; margin: 6px 0 0 4px; }
+  .qbox .figcap { text-align: center; font-size: .82em; color: var(--muted); margin: 0; }
+  .sollbl { background: var(--ansbg); color: var(--ans); border: 1px solid #b7e2c6; }
+  @media (max-width: 560px) { .qbox .opts { grid-template-columns: 1fr; } }
+  .credits { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); text-align: center; color: var(--muted); font-size: .92em; line-height: 1.8; }
+  .credits a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  .credits a:hover { text-decoration: underline; }
+  .byline { color: var(--muted); font-size: .92em; margin: -12px 0 18px; }
+  .byline a { color: var(--accent); text-decoration: none; }
+  @media print { body { background:#fff; } main { padding: 0; } h2 { page-break-before: auto; } }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Network Theory 2019 — Step-by-Step Solutions</h1>
+<p class="sub">B.Tech 3rd Semester End-Term Examination 2019 · Paper Code ECE 181304 · Full Marks 70 · Time 3 hours<br>
+Answer Question No. 1 and any <i>four</i> from the rest. All questions are solved here.<br>
+Each question is shown first with its circuit diagram from the paper, followed by the solution.</p>
+<p class="byline">By <a href="https://linkedin.com/in/kalyanjit" target="_blank" rel="noopener">Kalyanjit Hatibaruah</a> / <a href="https://www.linkedin.com/in/ronhatibaruah" target="_blank" rel="noopener">Ron Hatibaruah</a> · © Flugelsoft Labs</p>
+
+<div class="toc">
+  <a href="#q1">Q1 – MCQs (i)–(x)</a><br>
+  <a href="#q2">Q2 – Max power, Thevenin, Superposition</a><br>
+  <a href="#q3">Q3 – Tellegen, Norton</a><br>
+  <a href="#q4">Q4 – Transients, Impulse response</a><br>
+  <a href="#q5">Q5 – Two-port networks</a><br>
+  <a href="#q6">Q6 – Resonance</a><br>
+  <a href="#q7">Q7 – Duality, Graph theory</a>
+</div>
+
+<!-- ================= Q1 ================= -->
+<h2 id="q1">Question 1 — Choose the correct answer (10 × 1 = 10)</h2>
+
+<table>
+<tr><th>Q</th><th>Answer</th><th>Q</th><th>Answer</th></tr>
+<tr><td>(i)</td><td>(d) in parallel with a current source</td><td>(vi)</td><td>(d) Determinant (T) = 1</td></tr>
+<tr><td>(ii)</td><td>(a) 10 A</td><td>(vii)</td><td>(b) 50</td></tr>
+<tr><td>(iii)</td><td>(c) C only</td><td>(viii)</td><td>(b) j9 Ω</td></tr>
+<tr><td>(iv)</td><td>(d) an impulse function</td><td>(ix)</td><td>(d) Band reject filter</td></tr>
+<tr><td>(v)</td><td>(d) ABCD-parameter matrices</td><td>(x)</td><td>(d) 4 &amp; 3</td></tr>
+</table>
+
+<h3>1(i) Norton's theorem</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Norton's theorem states that a complex network connected to a load can be replaced with an equivalent impedance</p>
+<div class="opts"><span>(a) in series with a current source</span><span>(b) in parallel with a voltage source</span><span>(c) in series with a voltage source</span><span>(d) in parallel with a current source</span></div></div>
+<span class="sollbl">Solution</span>
+<p>Norton's equivalent is a <b>current source I<sub>N</sub> in parallel with an impedance Z<sub>N</sub></b>. (Thevenin's equivalent is the one with a voltage source in series.)</p>
+<div class="ans">Answer: (d) in parallel with a current source</div>
+
+<h3>1(ii) Ideal sources — which value of I?</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>In the interconnection of ideal sources shown in the figure, it is known that the 60 V source is absorbing power. Which of the following can be the value of the current source I?</p>
+<div class="opts"><span>(a) 10 A</span><span>(b) 13 A</span><span>(c) 15 A</span><span>(d) 18 A</span></div>
+<img src="figures/2019/q1ii.png" alt="Circuit for question 1(ii)" loading="lazy"></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>The right-hand branch (20 V source in series with the 12 A source) carries exactly <b>12 A</b>, because a current source fixes the current in its branch. With the arrow as drawn, these 12 A flow <b>into the top node</b>.</li>
+<li>The current source I takes current <b>out of the top node</b> (arrow pointing down).</li>
+<li>Let i<sub>60</sub> be the current flowing down into the + terminal of the 60 V source. KCL at the top node:
+<div class="eq">12 = I + i<sub>60</sub>   ⇒   i<sub>60</sub> = 12 − I</div></li>
+<li>A source <b>absorbs</b> power when current enters its + terminal, so we need i<sub>60</sub> &gt; 0 ⇒ <b>I &lt; 12 A</b>.</li>
+<li>The only option below 12 A is 10 A. (Check: i<sub>60</sub> = 2 A, so the 60 V source absorbs 60 × 2 = 120 W.)</li>
+</ol>
+<div class="ans">Answer: (a) 10 A</div>
+
+<h3>1(iii) DC applied to series RLC</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>A DC voltage source is connected across a series R-L-C circuit. Under steady-state conditions, the applied DC voltage drops entirely across the</p>
+<div class="opts"><span>(a) R only</span><span>(b) L only</span><span>(c) C only</span><span>(d) R and L combination</span></div></div>
+<span class="sollbl">Solution</span>
+<ul>
+<li>In DC steady state, an inductor behaves as a <b>short circuit</b> and a capacitor as an <b>open circuit</b>.</li>
+<li>The open capacitor stops the current, so I = 0. Then V<sub>R</sub> = IR = 0 and V<sub>L</sub> = 0.</li>
+<li>By KVL, the whole supply voltage appears across the capacitor.</li>
+</ul>
+<div class="ans">Answer: (c) C only</div>
+
+<h3>1(iv) Two ideal capacitors connected together</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>In the following figure, C<sub>1</sub> and C<sub>2</sub> are ideal capacitors. C<sub>1</sub> had been charged to 12 V before the ideal switch S is closed at t = 0. The current i(t) for all t is</p>
+<div class="opts"><span>(a) zero</span><span>(b) a step function</span><span>(c) an exponential decaying function</span><span>(d) an impulse function</span></div>
+<img src="figures/2019/q1iv.png" alt="Circuit for question 1(iv)" loading="lazy"></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>When S closes, C<sub>1</sub> (at 12 V) and C<sub>2</sub> (at 0 V) are put directly in parallel. Their voltages must become equal <b>instantly</b>.</li>
+<li>There is no resistance in the loop (time constant RC = 0), so the charge moves in zero time.</li>
+<li>A finite charge moving in zero time means <span class="m">i = dq/dt</span> is an <b>impulse</b>, i(t) = Δq·δ(t). After that, i = 0.</li>
+</ol>
+<div class="ans">Answer: (d) an impulse function</div>
+
+<h3>1(v) Cascade connection of two-ports</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Two two-port networks are connected in cascade. The combination is to be represented as a single two-port network. The parameters of the network are obtained by multiplying the individual</p>
+<div class="opts"><span>(a) Z-parameter matrices</span><span>(b) h-parameter matrices</span><span>(c) Y-parameter matrices</span><span>(d) ABCD-parameter matrices</span></div></div>
+<span class="sollbl">Solution</span>
+<p>In a cascade, the output (V<sub>2</sub>, −I<sub>2</sub>) of the first network is the input of the second. ABCD parameters relate exactly these quantities, so <span class="m">[T] = [T<sub>1</sub>][T<sub>2</sub>]</span>. (Z matrices add for series connection, Y for parallel, h for series–parallel.)</p>
+<div class="ans">Answer: (d) ABCD-parameter matrices</div>
+
+<h3>1(vi) Reciprocity in terms of ABCD</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Consider a two-port network with the transmission matrix <span class="m">T = [ A  B ; C  D ]</span>. If the network is reciprocal, then</p>
+<div class="opts"><span>(a) T<sup>−1</sup> = T</span><span>(b) T<sup>2</sup> = T</span><span>(c) Determinant (T) = 0</span><span>(d) Determinant (T) = 1</span></div></div>
+<span class="sollbl">Solution</span>
+<p>Reciprocity condition in ABCD form: <span class="m">AD − BC = 1</span>, i.e. det(T) = 1. (Symmetry would additionally need A = D.)</p>
+<div class="ans">Answer: (d) Determinant (T) = 1</div>
+
+<h3>1(vii) New Q when R, L, C are all doubled</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>A series RLC circuit has a resonance frequency of 1 kHz and a quality factor Q = 100. If each of R, L and C is doubled from its original value, the new Q of the circuit is</p>
+<div class="opts"><span>(a) 25</span><span>(b) 50</span><span>(c) 100</span><span>(d) 200</span></div></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>For a series RLC circuit: <span class="m">Q = (1/R)·√(L/C)</span></li>
+<li>New values: <div class="eq">Q′ = (1/2R)·√(2L/2C) = (1/2)·(1/R)√(L/C) = Q/2</div></li>
+<li>Q′ = 100/2 = 50.</li>
+</ol>
+<div class="ans">Answer: (b) 50</div>
+
+<h3>1(viii) Impedance of coupled coils</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Impedance Z as shown in the given figure is</p>
+<div class="opts"><span>(a) j29 Ω</span><span>(b) j9 Ω</span><span>(c) j19 Ω</span><span>(d) j39 Ω</span></div>
+<img src="figures/2019/q1viii.png" alt="Coupled coils for question 1(viii)" loading="lazy"></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>Three coils are in series: <b>j5 Ω</b>, <b>j2 Ω</b> and <b>j2 Ω</b>. Sum of self reactances = j9 Ω.</li>
+<li>There are two mutual couplings, each <b>j10 Ω</b>: between the j5 coil and the right-hand j2 coil, and between the middle j2 coil and the right-hand j2 coil.</li>
+<li>Read the dots, following the current from the left terminal:
+<ul>
+<li>j5 coil: current enters the <b>undotted</b> end (its dot is on the right).</li>
+<li>Middle j2 coil: current enters the <b>dotted</b> end.</li>
+<li>Right j2 coil: current enters the <b>dotted</b> end (top).</li>
+</ul></li>
+<li>Coupling j5 ↔ right coil: one undotted, one dotted ⇒ <b>opposing</b> ⇒ −2(j10).<br>
+Coupling middle ↔ right coil: both dotted ⇒ <b>aiding</b> ⇒ +2(j10).</li>
+<li><div class="eq">Z = j5 + j2 + j2 + 2(j10) − 2(j10) = j9 Ω</div></li>
+</ol>
+<div class="ans">Answer: (b) j9 Ω</div>
+<p class="note">The dot positions were read from a faint hand-drawn figure: dot at the right end of j5, at the left end of the middle j2, and at the top of the right j2. With these, the two mutual terms cancel.</p>
+
+<h3>1(ix) Type of filter</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>The circuit shown below represents a ________ filter</p>
+<div class="opts"><span>(a) Low pass filter</span><span>(b) High pass filter</span><span>(c) Band pass filter</span><span>(d) Band reject filter</span></div>
+<img src="figures/2019/q1ix.png" alt="Filter circuit for question 1(ix)" loading="lazy"></div>
+<span class="sollbl">Solution</span>
+<ul>
+<li><b>Series arm:</b> L<sub>1</sub> ‖ C<sub>1</sub> is a parallel tank. At its resonant frequency its impedance becomes <b>infinite</b>, so it blocks the signal.</li>
+<li><b>Shunt arm:</b> L<sub>2</sub> in series with C<sub>2</sub> is a series tank. At its resonant frequency its impedance becomes <b>zero</b>, so it shorts the signal away from R<sub>L</sub>.</li>
+<li>Both arms remove a band of frequencies around resonance. At low and high frequencies the signal passes.</li>
+</ul>
+<div class="ans">Answer: (d) Band reject filter</div>
+
+<h3>1(x) Independent KCL and KVL equations</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>The graph associated with an electrical network has 7 branches and 5 nodes. The number of independent KCL equations and the number of independent KVL equations, respectively, are</p>
+<div class="opts"><span>(a) 2 &amp; 5</span><span>(b) 5 &amp; 2</span><span>(c) 3 &amp; 4</span><span>(d) 4 &amp; 3</span></div></div>
+<span class="sollbl">Solution</span>
+<ul><li>KCL: n − 1 = 5 − 1 = 4</li><li>KVL: b − n + 1 = 7 − 5 + 1 = 3</li></ul>
+<div class="ans">Answer: (d) 4 &amp; 3</div>
+
+<!-- ================= Q2 ================= -->
+<h2 id="q2">Question 2</h2>
+
+<h3>2(a) Maximum-power R<sub>L</sub>, and Thevenin's equivalent</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">2 + 5 = 7 marks</span><p>In the fig shown, find the value of the load resistor R<sub>L</sub> which maximizes the power delivered to it.</p>
+<img src="figures/2019/q2a1.png" alt="Circuit for question 2(a), part 1" loading="lazy">
+<p>Find the Thevenin's equivalent network for the fig shown.</p>
+<img src="figures/2019/q2a2.png" alt="Circuit for question 2(a), part 2" loading="lazy"></div>
+<span class="sollbl">Solution</span>
+
+<p><b>Part 1 — Best R<sub>L</sub> (2 marks)</b></p>
+<ol class="steps">
+<li>ω = 10 rad/s, so the 1 H inductor has <span class="m">X<sub>L</sub> = ωL = 10 Ω</span>. Source impedance: <span class="m">Z<sub>s</sub> = 10 + j10 Ω</span>.</li>
+<li>The load is a <b>pure resistor</b>, so it cannot cancel the j10 Ω. For a purely resistive load, maximum power occurs when
+<div class="eq">R<sub>L</sub> = |Z<sub>s</sub>| = √(10² + 10²) = 14.14 Ω</div></li>
+<li>(Extra) Power at this value, with E<sub>m</sub> the peak voltage:
+<div class="eq">|Z<sub>total</sub>| = |24.14 + j10| = 26.13 Ω ⇒ P = (E<sub>m</sub>²/2)·14.14/26.13² ≈ 0.0104 E<sub>m</sub>² W</div></li>
+</ol>
+<div class="ans">R<sub>L</sub> = 10√2 ≈ 14.14 Ω</div>
+<div class="tip">If the load could be complex, it would be Z<sub>L</sub> = Z<sub>s</sub>* = 10 − j10 Ω. A pure resistor can only match the <i>magnitude</i>.</div>
+
+<p><b>Part 2 — Thevenin equivalent at A–B (5 marks)</b></p>
+<p><b>Circuit:</b> Call the top-left node X, with the bottom wire (B) as reference. Between X and B there are two branches: Z<sub>1</sub> = 2 + j6 Ω, and the 5∠90° V source (+ at top) in series with −j4 Ω. From X, the 4 Ω and the 10∠0° V source (+ on the X side) lead to terminal A.</p>
+<ol class="steps">
+<li><b>Voltage at X</b> (A–B open, so no current in the 4 Ω). The 5∠90° = j5 V source drives a current around the loop formed by the two branches. By voltage division:
+<div class="eq">V<sub>X</sub> = j5 × Z<sub>1</sub>/(Z<sub>1</sub> + (−j4)) = j5(2 + j6)/(2 + j2) = −5 + j10 V</div></li>
+<li><b>Open-circuit voltage:</b> going from X through the 4 Ω (no drop) and then through the 10 V source from + to −:
+<div class="eq">V<sub>th</sub> = V<sub>AB</sub> = V<sub>X</sub> − 10 = −15 + j10 V = 18.03∠146.31° V</div></li>
+<li><b>Thevenin impedance</b> (short both voltage sources):
+<div class="eq">Z<sub>th</sub> = 4 + (2 + j6) ‖ (−j4) = 4 + (24 − j8)/(2 + j2) = 4 + (4 − j8) = 8 − j8 Ω</div></li>
+</ol>
+<div class="ans">V<sub>th</sub> = −15 + j10 V = 18.03∠146.3° V in series with Z<sub>th</sub> = 8 − j8 Ω (= 11.31∠−45° Ω)</div>
+
+<h3>2(b) Superposition theorem — find V<sub>o</sub></h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">2 + 6 = 8 marks</span><p>State superposition theorem. Find V<sub>o</sub> of the circuit of fig below using the superposition theorem.</p>
+<img src="figures/2019/q2b.png" alt="Circuit for question 2(b)" loading="lazy"></div>
+<span class="sollbl">Solution</span>
+<div class="q"><b>Superposition theorem:</b> In a linear network with several independent sources, the response (voltage or current) in any element equals the sum of the responses caused by each source acting alone. While one source acts, the other voltage sources are replaced by short circuits and the other current sources by open circuits.</div>
+<div class="tip">The three sources here have <b>different frequencies</b> (DC, ω = 2 and ω = 5 rad/s). Superposition is the <b>only</b> correct method: each part must be solved at its own frequency, and the results are added in the <b>time domain</b>, never as phasors.</div>
+<p><b>Circuit:</b> 10cos2t V → 2 H → node a. At a, the 2sin5t A source injects current upward. From a, 1 Ω (V<sub>o</sub>: + at a, − at b) → node b. At b, 0.1 F goes to ground. From b, 4 Ω → 5 V source (+ at top) to ground.</p>
+
+<p><b>Part 1 — 5 V DC alone</b> (L = short, C = open, 10cos2t shorted, 2sin5t open)</p>
+<ol class="steps">
+<li>The shorted source and the inductor (short) tie node a to ground: V<sub>a</sub> = 0.</li>
+<li>The capacitor is open, so the 5 V drives current through 4 Ω and 1 Ω into node a: <span class="m">I = 5/(4 + 1) = 1 A</span>, flowing from b to a.</li>
+<li><span class="m">V<sub>o1</sub> = V<sub>a</sub> − V<sub>b</sub> = −(1 A × 1 Ω) = −1 V</span></li>
+</ol>
+
+<p><b>Part 2 — 10cos2t V alone</b> (ω = 2 rad/s, 5 V shorted, current source open)</p>
+<ol class="steps">
+<li><span class="m">Z<sub>L</sub> = jωL = j4 Ω</span>, <span class="m">Z<sub>C</sub> = 1/(jωC) = 1/(j0.2) = −j5 Ω</span></li>
+<li>At node b, −j5 is in parallel with 4 Ω (the 5 V source is shorted):
+<div class="eq">Z<sub>p</sub> = 4(−j5)/(4 − j5) = 2.439 − j1.951 Ω</div></li>
+<li>Total series impedance: <span class="m">j4 + 1 + Z<sub>p</sub> = 3.439 + j2.049 = 4.003∠30.78° Ω</span></li>
+<li>This current flows a → b through the 1 Ω:
+<div class="eq">I = 10∠0° / 4.003∠30.78° = 2.498∠−30.78° A ⇒ V<sub>o2</sub> = I × 1 Ω</div></li>
+<li><span class="m">v<sub>o2</sub>(t) = 2.498 cos(2t − 30.78°) V</span></li>
+</ol>
+
+<p><b>Part 3 — 2sin5t A alone</b> (ω = 5 rad/s, both voltage sources shorted)</p>
+<ol class="steps">
+<li><span class="m">Z<sub>L</sub> = j10 Ω</span>, <span class="m">Z<sub>C</sub> = 1/(j0.5) = −j2 Ω</span>. Use sine as the phasor reference: 2sin5t → 2∠0° A.</li>
+<li>From node a, the injected current splits two ways: through j10 Ω to ground, or through 1 Ω then [4 ‖ −j2] to ground.
+<div class="eq">4 ‖ (−j2) = 0.8 − j1.6 Ω</div></li>
+<li>Current divider (current in the 1 Ω path, flowing a → b):
+<div class="eq">I = 2 × j10 / (j10 + 1 + 0.8 − j1.6) = j20/(1.8 + j8.4) = 2.328∠12.09° A</div></li>
+<li><span class="m">v<sub>o3</sub>(t) = 2.328 sin(5t + 12.09°) V</span></li>
+</ol>
+
+<p><b>Step 4 — Add the parts in the time domain</b></p>
+<div class="ans">v<sub>o</sub>(t) = −1 + 2.498 cos(2t − 30.78°) + 2.328 sin(5t + 12.09°) V</div>
+<p class="note">The source on the left is read as 10cos2t V. The sign convention for V<sub>o</sub> is + at the left of the 1 Ω, as marked in the figure.</p>
+
+<!-- ================= Q3 ================= -->
+<h2 id="q3">Question 3</h2>
+
+<h3>3(a) Tellegen's theorem — power delivered by the current source</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">2 + 5 = 7 marks</span><p>State Tellegen's theorem. Power delivered by the current source?</p>
+<img src="figures/2019/q3a.png" alt="Circuit for question 3(a)" loading="lazy"></div>
+<span class="sollbl">Solution</span>
+<div class="q"><b>Tellegen's theorem:</b> In any lumped network, take branch voltages v<sub>k</sub> that satisfy KVL and branch currents i<sub>k</sub> that satisfy KCL, with the same (associated) reference directions. Then the sum of the powers of all branches is zero at every instant:
+<span class="m">Σ<sub>k</sub> v<sub>k</sub> i<sub>k</sub> = 0</span>. In words: the total power delivered by the sources equals the total power absorbed by the other elements.</div>
+<p><b>Circuit (nodes):</b> Take the bottom wire as ground. Node A is the left node: the left 1 V source fixes V<sub>A</sub> = 1 V. Node B is the middle node, fed by the 2 A source. Node C is the right node, with 1 Ω to ground. The top 1 V source runs from A (+) to C (−). Between A–B and B–C there is 1 Ω each.</p>
+<ol class="steps">
+<li>Top source: <span class="m">V<sub>A</sub> − V<sub>C</sub> = 1 ⇒ V<sub>C</sub> = 0 V</span>.</li>
+<li>KCL at node B (2 A enters):
+<div class="eq">(V<sub>B</sub> − 1)/1 + (V<sub>B</sub> − 0)/1 = 2 ⇒ 2V<sub>B</sub> = 3 ⇒ V<sub>B</sub> = 1.5 V</div></li>
+<li>Power delivered by the 2 A source: <span class="m">P = V<sub>B</sub> × 2 = 1.5 × 2 = 3 W</span></li>
+<li><b>Tellegen check</b> (power absorbed by each branch; a negative value means the branch delivers power):
+<table>
+<tr><th>Branch</th><th>Current</th><th>Power absorbed</th></tr>
+<tr><td>1 Ω (A–B)</td><td>0.5 A from B to A</td><td>0.25 W</td></tr>
+<tr><td>1 Ω (B–C)</td><td>1.5 A from B to C</td><td>2.25 W</td></tr>
+<tr><td>1 Ω (C–ground)</td><td>0 (V<sub>C</sub> = 0)</td><td>0 W</td></tr>
+<tr><td>Top 1 V source</td><td>1.5 A from C to A (out of its + terminal)</td><td>−1.5 W</td></tr>
+<tr><td>Left 1 V source</td><td>2 A into its + terminal</td><td>+2 W</td></tr>
+<tr><td>2 A source</td><td>—</td><td>−3 W</td></tr>
+<tr><th>Sum</th><td></td><th>0 ✔</th></tr>
+</table></li>
+</ol>
+<div class="ans">Power delivered by the 2 A current source = 3 W</div>
+<p class="note">The top-left corner is read as the same node as the left end of the first 1 Ω (there is no element on the left vertical wire between them).</p>
+
+<h3>3(b) Norton's theorem — equivalent across A–B</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">2 + 6 = 8 marks</span><p>State Norton's theorem. Find Norton's equivalent network across terminals A and B in the fig below.</p>
+<img src="figures/2019/q3b.png" alt="Circuit for question 3(b)" loading="lazy"></div>
+<span class="sollbl">Solution</span>
+<div class="q"><b>Norton's theorem:</b> Any linear bilateral network seen from two terminals A–B can be replaced by a current source I<sub>N</sub> in parallel with an impedance Z<sub>N</sub>. I<sub>N</sub> is the current through a short circuit across A–B. Z<sub>N</sub> is the impedance seen from A–B with all independent sources removed (voltage sources shorted, current sources opened).</div>
+<p><b>Circuit:</b> Three branches between the top wire (A) and the bottom wire (B): the 4∠45° A source (pushing up), the series branch j4 Ω + 3 Ω, and the branch 10 Ω + 25∠90° V source (+ at top).</p>
+<ol class="steps">
+<li><b>Norton current:</b> short A to B. The short puts 0 V across every branch:
+<ul>
+<li>(j4 + 3) branch: 0 V across it ⇒ 0 A.</li>
+<li>10 Ω branch: the source pushes <span class="m">25∠90°/10 = j2.5 A</span> up into node A.</li>
+<li>Current source: 4∠45° = 2.828 + j2.828 A into node A.</li>
+</ul>
+<div class="eq">I<sub>N</sub> = 2.828 + j2.828 + j2.5 = 2.828 + j5.328 A = 6.03∠62.04° A</div></li>
+<li><b>Norton impedance:</b> open the current source and short the voltage source:
+<div class="eq">Z<sub>N</sub> = (3 + j4) ‖ 10 = 10(3 + j4)/(13 + j4) = 2.973 + j2.162 Ω = 3.68∠36.03° Ω</div></li>
+</ol>
+<div class="ans">I<sub>N</sub> = 6.03∠62.04° A in parallel with Z<sub>N</sub> = 2.97 + j2.16 Ω</div>
+
+<!-- ================= Q4 ================= -->
+<h2 id="q4">Question 4</h2>
+
+<h3>4(a) Capacitor waveforms, and V<sub>C</sub> after switching</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">3 + 5 = 8 marks</span><p>Draw the waveform for V<sub>C</sub>(t) and i(t) for the figure shown.</p>
+<img src="figures/2019/q4a1.png" alt="Circuit for question 4(a), part 1" loading="lazy">
+<p>The switch has been in position 1 for a long time and abruptly changed to position 2 at t = 0. If time t is in seconds, find the capacitor voltage V<sub>C</sub> (in volts) for t &gt; 0.</p>
+<img src="figures/2019/q4a2.png" alt="Circuit for question 4(a), part 2" loading="lazy"></div>
+<span class="sollbl">Solution</span>
+
+<p><b>Part 1 — 10 V source switched straight onto C = 2 F (3 marks)</b></p>
+<ol class="steps">
+<li>There is no resistor, so the time constant is RC = 0. The capacitor voltage jumps from 0 to 10 V instantly when the switch closes (assuming it starts uncharged):
+<div class="eq">V<sub>C</sub>(t) = 10 u(t) V</div></li>
+<li>Current: <span class="m">i(t) = C dV<sub>C</sub>/dt = 2 × 10 δ(t) = 20 δ(t) A</span>. That is an impulse of strength 20 C (the charge Q = CV = 20 C delivered in zero time). After t = 0⁺ the current is zero.</li>
+</ol>
+<svg width="560" height="170" viewBox="0 0 560 170" font-family="Helvetica, Arial" font-size="13" role="img" aria-label="Waveforms of Vc(t) as a step and i(t) as an impulse">
+  <g stroke="#1d2430" stroke-width="1.5" fill="none">
+    <path d="M30 130 H250"/><path d="M60 20 V140"/>
+    <path d="M310 130 H530"/><path d="M340 20 V140"/>
+  </g>
+  <path d="M30 130 H60 V60 H240" stroke="#1f5fbf" stroke-width="3" fill="none"/>
+  <path d="M340 130 V35" stroke="#c0392b" stroke-width="3"/><path d="M333 45 L340 32 L347 45" fill="#c0392b"/>
+  <path d="M310 130 H520" stroke="#c0392b" stroke-width="3"/>
+  <text x="66" y="54">10 V</text><text x="245" y="148">t</text><text x="64" y="20">V<tspan dy="4" font-size="10">C</tspan><tspan dy="-4">(t)</tspan></text>
+  <text x="350" y="40">20 δ(t)</text><text x="525" y="148">t</text><text x="344" y="20">i(t)</text>
+  <text x="56" y="152">0</text><text x="336" y="152">0</text>
+</svg>
+
+<p><b>Part 2 — Switch moved from position 1 to position 2 (5 marks)</b></p>
+<p><b>Circuit:</b> In position 1, the capacitor (0.1 F) is across the 2 Ω of the 10 V–3 Ω–2 Ω divider. In position 2, it connects through 4 Ω to node Q. Node Q has 2 Ω to ground and is fed by the 5 A source (through a 2 Ω in series with it).</p>
+<ol class="steps">
+<li><b>Initial value</b> (position 1 for a long time, so C acts as an open circuit):
+<div class="eq">V<sub>C</sub>(0⁻) = 10 × 2/(3 + 2) = 4 V = V<sub>C</sub>(0⁺)</div></li>
+<li><b>Thevenin equivalent seen by C in position 2.</b> The 2 Ω in series with the 5 A source has no effect on the current. At Q, the 5 A flows into the 2 Ω shunt: <span class="m">V<sub>Q</sub> = 5 × 2 = 10 V</span>. With the current source opened, R<sub>Q</sub> = 2 Ω.<br>
+So C sees <span class="m">V<sub>th</sub> = 10 V</span> through <span class="m">R<sub>th</sub> = 4 + 2 = 6 Ω</span>.</li>
+<li><b>Final value:</b> V<sub>C</sub>(∞) = 10 V. <b>Time constant:</b> τ = R<sub>th</sub>C = 6 × 0.1 = 0.6 s.</li>
+<li><div class="eq">V<sub>C</sub>(t) = V<sub>C</sub>(∞) + [V<sub>C</sub>(0⁺) − V<sub>C</sub>(∞)] e<sup>−t/τ</sup> = 10 + (4 − 10) e<sup>−t/0.6</sup></div></li>
+</ol>
+<div class="ans">V<sub>C</sub>(t) = 10 − 6 e<sup>−t/0.6</sup> = 10 − 6 e<sup>−1.667t</sup> V,  t &gt; 0</div>
+
+<h3>4(b) Impulse response of series RLC</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">3.5 + 3.5 = 7 marks</span><p>The following series RLC circuit with zero initial conditions is excited by a unit impulse function δ(t).<br>(i) For t &gt; 0, find the output voltage V<sub>C</sub>(t).<br>(ii) For t &gt; 0, find the voltage across the resistor.</p>
+<img src="figures/2019/q4b.png" alt="Circuit for question 4(b)" loading="lazy"></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>Laplace domain (zero initial conditions): δ(t) → 1, L → s, R → 1, C → 1/s.
+<div class="eq">I(s) = 1 / (s + 1 + 1/s) = s / (s² + s + 1)</div></li>
+<li><b>(i) Capacitor voltage:</b>
+<div class="eq">V<sub>C</sub>(s) = I(s)·(1/s) = 1 / (s² + s + 1) = 1 / [(s + ½)² + (√3/2)²]</div>
+Use <span class="m">L⁻¹{ω/((s + a)² + ω²)} = e<sup>−at</sup> sin ωt</span> with a = ½ and ω = √3/2:
+<div class="eq">v<sub>C</sub>(t) = (2/√3) e<sup>−t/2</sup> sin(√3 t/2) ≈ 1.155 e<sup>−0.5t</sup> sin(0.866t) V</div></li>
+<li><b>(ii) Resistor voltage:</b> v<sub>R</sub> = R·i = i (R = 1 Ω).
+<div class="eq">V<sub>R</sub>(s) = s/(s² + s + 1) = (s + ½)/[(s + ½)² + ¾] − ½/[(s + ½)² + ¾]</div>
+<div class="eq">v<sub>R</sub>(t) = e<sup>−t/2</sup>[cos(√3t/2) − (1/√3) sin(√3t/2)] = 1.155 e<sup>−0.5t</sup> cos(0.866t + 30°) V</div></li>
+</ol>
+<div class="ans">(i) v<sub>C</sub>(t) = (2/√3) e<sup>−t/2</sup> sin(√3t/2) V  (ii) v<sub>R</sub>(t) = e<sup>−t/2</sup>[cos(√3t/2) − (1/√3) sin(√3t/2)] V, for t &gt; 0</div>
+<p class="note">Check: s² + s + 1 has ζ = 0.5 (underdamped), so both voltages are decaying sinusoids. At t = 0⁺, v<sub>R</sub> = 1 V: the impulse puts 1 A into the inductor instantly, so i(0⁺) = 1/L = 1 A ✔.</p>
+
+<!-- ================= Q5 ================= -->
+<h2 id="q5">Question 5</h2>
+
+<h3>5(a) Input impedance from ABCD, and Z-parameters of a bridged-T</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">2 + 5 = 7 marks</span><p>A two port network is represented by ABCD parameters given by <span class="m">[V<sub>1</sub> ; I<sub>1</sub>] = [A  B ; C  D]·[V<sub>2</sub> ; −I<sub>2</sub>]</span>. If port-2 is terminated by R<sub>L</sub>, find the input impedance seen at port-1.</p>
+<p>Find the open-circuit impedance parameters for the network shown in the figure. Determine whether the network is symmetrical or reciprocal.</p>
+<img src="figures/2019/q5a.png" alt="Bridged-T network for question 5(a)" loading="lazy"></div>
+<span class="sollbl">Solution</span>
+<p><b>Part 1 — Input impedance (2 marks)</b></p>
+<ol class="steps">
+<li><span class="m">V<sub>1</sub> = AV<sub>2</sub> − BI<sub>2</sub></span>, <span class="m">I<sub>1</sub> = CV<sub>2</sub> − DI<sub>2</sub></span></li>
+<li>The load gives <span class="m">V<sub>2</sub> = −I<sub>2</sub>R<sub>L</sub></span>, because I<sub>2</sub> is defined as entering port 2. Substitute:
+<div class="eq">Z<sub>in</sub> = V<sub>1</sub>/I<sub>1</sub> = (−AI<sub>2</sub>R<sub>L</sub> − BI<sub>2</sub>)/(−CI<sub>2</sub>R<sub>L</sub> − DI<sub>2</sub>)</div></li>
+</ol>
+<div class="ans">Z<sub>in</sub> = (A R<sub>L</sub> + B) / (C R<sub>L</sub> + D)</div>
+
+<p><b>Part 2 — Z-parameters (5 marks)</b></p>
+<p><b>Circuit:</b> Node 1 (port 1) → 1 Ω → middle node M → 3 Ω → node 2 (port 2). From M, 2 Ω goes to the common bottom line. A 4 Ω resistor bridges node 1 to node 2 directly.</p>
+<ol class="steps">
+<li><b>Z<sub>11</sub></b> (port 2 open): from node 1, the 1 Ω is in parallel with the path 4 Ω + 3 Ω (both end at M), then 2 Ω to ground:
+<div class="eq">Z<sub>11</sub> = (1 ‖ 7) + 2 = 7/8 + 2 = 2.875 Ω</div></li>
+<li><b>Z<sub>21</sub></b> (port 2 open, I<sub>1</sub> = 1 A): the current splits 7/8 A through 1 Ω and 1/8 A through 4 Ω + 3 Ω. V<sub>M</sub> = 2 × 1 = 2 V. Node 2 sits 3 Ω above M with 1/8 A flowing from 2 to M:
+<div class="eq">V<sub>2</sub> = 2 + 3 × (1/8) = 2.375 V ⇒ Z<sub>21</sub> = 2.375 Ω</div></li>
+<li><b>Z<sub>22</sub></b> (port 1 open): from node 2, the 3 Ω is in parallel with 4 Ω + 1 Ω, then 2 Ω:
+<div class="eq">Z<sub>22</sub> = (3 ‖ 5) + 2 = 15/8 + 2 = 3.875 Ω</div></li>
+<li><b>Z<sub>12</sub></b> (port 1 open, I<sub>2</sub> = 1 A): 5/8 A through 3 Ω and 3/8 A through 4 Ω + 1 Ω. V<sub>1</sub> = V<sub>M</sub> + 1 × (3/8) = 2 + 0.375:
+<div class="eq">Z<sub>12</sub> = 2.375 Ω</div></li>
+</ol>
+<div class="eq">[Z] = [ 2.875  2.375 ; 2.375  3.875 ] Ω</div>
+<ul>
+<li><b>Reciprocal?</b> Z<sub>12</sub> = Z<sub>21</sub> = 2.375 Ω ⇒ <b>Yes</b>. Any network made only of R, L, C is reciprocal.</li>
+<li><b>Symmetrical?</b> Z<sub>11</sub> = 2.875 ≠ Z<sub>22</sub> = 3.875 ⇒ <b>No</b>. The 1 Ω and 3 Ω arms are unequal.</li>
+</ul>
+<div class="ans">Z<sub>11</sub> = 2.875 Ω, Z<sub>12</sub> = Z<sub>21</sub> = 2.375 Ω, Z<sub>22</sub> = 3.875 Ω: reciprocal but not symmetrical</div>
+
+<h3>5(b) Z and h parameters from measurements</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">4 + 4 = 8 marks</span><p>A two port network shown below is excited by external dc sources. The voltages and the currents are measured with voltmeters V<sub>1</sub>, V<sub>2</sub> and ammeters A<sub>1</sub> and A<sub>2</sub> (all assumed to be ideal) as indicated. Under the following switch conditions, the readings obtained are</p>
+<p>(i) S<sub>1</sub> → Open, S<sub>2</sub> → Closed: A<sub>1</sub> = 0 A, V<sub>1</sub> = 4.5 V, V<sub>2</sub> = 1.5 V, A<sub>2</sub> = 1 A<br>
+(ii) S<sub>1</sub> → Closed, S<sub>2</sub> → Open: A<sub>1</sub> = 4 A, V<sub>1</sub> = 6 V, V<sub>2</sub> = 6 V, A<sub>2</sub> = 0 A</p>
+<p>Find the Z-parameter matrix and h-parameter matrix for the network shown.</p>
+<img src="figures/2019/q5b.png" alt="Measurement setup for question 5(b)" loading="lazy"></div>
+<span class="sollbl">Solution</span>
+<p>Z-parameter equations: <span class="m">V<sub>1</sub> = Z<sub>11</sub>I<sub>1</sub> + Z<sub>12</sub>I<sub>2</sub></span>, <span class="m">V<sub>2</sub> = Z<sub>21</sub>I<sub>1</sub> + Z<sub>22</sub>I<sub>2</sub></span>. The ammeters read the port currents flowing <b>into</b> the ports.</p>
+<ol class="steps">
+<li><b>Condition (i): port 1 open</b> (I<sub>1</sub> = 0), I<sub>2</sub> = 1 A:
+<div class="eq">Z<sub>12</sub> = V<sub>1</sub>/I<sub>2</sub> = 4.5/1 = 4.5 Ω,   Z<sub>22</sub> = V<sub>2</sub>/I<sub>2</sub> = 1.5/1 = 1.5 Ω</div></li>
+<li><b>Condition (ii): port 2 open</b> (I<sub>2</sub> = 0), I<sub>1</sub> = 4 A:
+<div class="eq">Z<sub>11</sub> = V<sub>1</sub>/I<sub>1</sub> = 6/4 = 1.5 Ω,   Z<sub>21</sub> = V<sub>2</sub>/I<sub>1</sub> = 6/4 = 1.5 Ω</div></li>
+<li><div class="eq">[Z] = [ 1.5  4.5 ; 1.5  1.5 ] Ω,   ΔZ = Z<sub>11</sub>Z<sub>22</sub> − Z<sub>12</sub>Z<sub>21</sub> = 2.25 − 6.75 = −4.5 Ω²</div></li>
+<li><b>Convert Z → h:</b>
+<div class="eq">h<sub>11</sub> = ΔZ/Z<sub>22</sub> = −4.5/1.5 = −3 Ω</div>
+<div class="eq">h<sub>12</sub> = Z<sub>12</sub>/Z<sub>22</sub> = 4.5/1.5 = 3</div>
+<div class="eq">h<sub>21</sub> = −Z<sub>21</sub>/Z<sub>22</sub> = −1.5/1.5 = −1</div>
+<div class="eq">h<sub>22</sub> = 1/Z<sub>22</sub> = 1/1.5 = 0.667 S</div></li>
+</ol>
+<div class="ans">[Z] = [1.5, 4.5; 1.5, 1.5] Ω   [h] = [−3 Ω, 3; −1, 0.667 S]</div>
+<p class="note">Z<sub>12</sub> ≠ Z<sub>21</sub>, so this network is <b>not reciprocal</b>: it must contain dependent (controlled) sources, which also explains the negative h<sub>11</sub>. The ammeter readings are taken as currents entering the ports, as the meter polarities in the figure indicate.</p>
+
+<!-- ================= Q6 ================= -->
+<h2 id="q6">Question 6</h2>
+
+<h3>6 Electrical resonance, and V<sub>C</sub>/V<sub>R</sub> at resonance</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">3 + 2 = 5 marks</span><p>What do you understand by electrical resonance?</p>
+<p>(a) In the circuit shown, V is a sinusoidal voltage source. The current I is in phase with voltage V. The ratio (Amplitude of voltage across the capacitor) / (Amplitude of voltage across the resistor) is</p>
+<img src="figures/2019/q6a.png" alt="Series RLC circuit for question 6(a)" loading="lazy"></div>
+<span class="sollbl">Solution</span>
+<div class="q"><b>Electrical resonance:</b> An AC circuit containing both L and C is at resonance when its inductive and capacitive reactances cancel (X<sub>L</sub> = X<sub>C</sub>). The input impedance is then purely resistive, and the current is <b>in phase</b> with the applied voltage (unity power factor). This happens at one particular frequency, the resonant frequency <span class="m">f<sub>0</sub> = 1/(2π√LC)</span>. At resonance, energy swings back and forth between the inductor's magnetic field and the capacitor's electric field. In a series circuit the current peaks; in a parallel circuit the impedance peaks.</div>
+<ol class="steps">
+<li>"I in phase with V" ⇒ the circuit is at <b>resonance</b>:
+<div class="eq">ω<sub>0</sub> = 1/√(LC) = 1/√(5 × 5) = 0.2 rad/s</div></li>
+<li>Capacitor reactance at resonance: <span class="m">X<sub>C</sub> = 1/(ω<sub>0</sub>C) = 1/(0.2 × 5) = 1 Ω</span></li>
+<li>The same current I flows through every element:
+<div class="eq">V<sub>C</sub>/V<sub>R</sub> = (I·X<sub>C</sub>)/(I·R) = 1/5 = 0.2</div></li>
+<li>This ratio is just the quality factor: <span class="m">Q = (1/R)√(L/C) = (1/5)√(5/5) = 0.2</span> ✔</li>
+</ol>
+<div class="ans">V<sub>C</sub>/V<sub>R</sub> = Q = 0.2</div>
+
+<h3>6(b) Series vs parallel resonance</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">10 marks</span><p>Compare series resonance and parallel resonance in a RLC circuit.</p></div>
+<span class="sollbl">Solution</span>
+<p><b>Series RLC:</b> <span class="m">Z = R + j(ωL − 1/ωC)</span>. Resonance happens when ωL = 1/ωC ⇒ <span class="m">ω<sub>0</sub> = 1/√LC</span>. Then Z = R (minimum) and I = V/R (maximum).
+Half-power frequencies ω<sub>1</sub>, ω<sub>2</sub> give bandwidth <span class="m">BW = ω<sub>2</sub> − ω<sub>1</sub> = R/L</span> and <span class="m">Q = ω<sub>0</sub>/BW = ω<sub>0</sub>L/R</span>.</p>
+<p><b>Parallel RLC:</b> <span class="m">Y = G + j(ωC − 1/ωL)</span>. Resonance happens when ωC = 1/ωL ⇒ <span class="m">ω<sub>0</sub> = 1/√LC</span>. Then Y = G (minimum), Z = R (maximum) and the line current is minimum.
+<span class="m">BW = 1/(RC)</span>, <span class="m">Q = ω<sub>0</sub>RC = R/(ω<sub>0</sub>L)</span>.</p>
+<table>
+<tr><th>Point</th><th>Series resonance</th><th>Parallel resonance</th></tr>
+<tr><td>Condition</td><td>X<sub>L</sub> = X<sub>C</sub></td><td>B<sub>L</sub> = B<sub>C</sub> (net susceptance = 0)</td></tr>
+<tr><td>Resonant frequency</td><td>f<sub>0</sub> = 1/(2π√LC)</td><td>Ideal: f<sub>0</sub> = 1/(2π√LC); coil with resistance R: f<sub>0</sub> = (1/2π)√(1/LC − R²/L²)</td></tr>
+<tr><td>Impedance at f<sub>0</sub></td><td><b>Minimum</b>, Z = R</td><td><b>Maximum</b>, Z = R (or L/CR, the dynamic resistance of a practical tank)</td></tr>
+<tr><td>Current at f<sub>0</sub></td><td><b>Maximum</b>, I = V/R</td><td><b>Minimum</b> line current</td></tr>
+<tr><td>Magnification</td><td><b>Voltage</b> magnification: V<sub>L</sub> = V<sub>C</sub> = Q·V</td><td><b>Current</b> magnification: I<sub>L</sub> = I<sub>C</sub> = Q·I</td></tr>
+<tr><td>Quality factor</td><td>Q = ω<sub>0</sub>L/R = (1/R)√(L/C)</td><td>Q = R/(ω<sub>0</sub>L) = R√(C/L)</td></tr>
+<tr><td>Bandwidth</td><td>R/L rad/s</td><td>1/(RC) rad/s</td></tr>
+<tr><td>Power factor at f<sub>0</sub></td><td>Unity</td><td>Unity</td></tr>
+<tr><td>Below f<sub>0</sub></td><td>Capacitive</td><td>Inductive</td></tr>
+<tr><td>Above f<sub>0</sub></td><td>Inductive</td><td>Capacitive</td></tr>
+<tr><td>Resonance curve</td><td>Current vs f peaks at f<sub>0</sub></td><td>Impedance vs f peaks at f<sub>0</sub></td></tr>
+<tr><td>Also called</td><td>Acceptor circuit</td><td>Rejector circuit</td></tr>
+<tr><td>Best driven by</td><td>Voltage source (low internal impedance)</td><td>Current source (high internal impedance)</td></tr>
+<tr><td>Uses</td><td>Radio tuning, selecting one frequency</td><td>Oscillator tank circuits, IF amplifiers, rejecting a frequency</td></tr>
+</table>
+<div class="tip">Remember it as <b>duals</b>: what is true for series resonance about voltage, impedance and R becomes true for parallel resonance about current, admittance and G.</div>
+
+<!-- ================= Q7 ================= -->
+<h2 id="q7">Question 7</h2>
+
+<h3>7(a) Duality principle + dual circuit</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">2 + 3 = 5 marks</span><p>State duality principle. Construct the dual of the circuit in the figure.</p>
+<img src="figures/2019/q7a.png" alt="Circuit for question 7(a)" loading="lazy"></div>
+<span class="sollbl">Solution</span>
+<div class="q"><b>Principle of duality:</b> Two networks are duals if the mesh (KVL) equations of one have the same form as the node (KCL) equations of the other. Corresponding quantities are interchanged: voltage ↔ current, R (Ω) ↔ G (S), L ↔ C, series ↔ parallel, mesh ↔ node, voltage source ↔ current source, short circuit ↔ open circuit, and a switch closing ↔ a switch opening.</div>
+<p><b>Original circuit:</b> one series loop: 6 V source → 2 Ω → switch (closes at t = 0) → [2 H ‖ 10 mF].</p>
+<ol class="steps">
+<li>Elements in series in the original become elements <b>in parallel</b> in the dual. The parallel pair (2 H ‖ 10 mF) becomes a <b>series</b> pair.</li>
+<li>Element mapping:
+<ul>
+<li>6 V voltage source → <b>6 A current source</b></li>
+<li>2 Ω resistor → <b>2 S conductance = 0.5 Ω resistor</b></li>
+<li>Switch closing at t = 0 → <b>switch opening at t = 0</b> (placed in parallel)</li>
+<li>2 H inductor → <b>2 F capacitor</b></li>
+<li>10 mF capacitor → <b>10 mH inductor</b></li>
+</ul></li>
+</ol>
+<p><b>Dual circuit:</b> 6 A source ‖ 0.5 Ω (2 S) ‖ switch (opens at t = 0) ‖ [2 F in series with 10 mH].</p>
+<svg width="470" height="215" viewBox="0 0 470 215" font-family="Helvetica, Arial" font-size="13" role="img" aria-label="Dual circuit for question 7(a)">
+  <g stroke="#1d2430" stroke-width="2" fill="none">
+    <path d="M60 40 H322"/><path d="M338 40 H400"/><path d="M60 170 H400"/>
+    <path d="M322 26 V54"/><path d="M338 26 V54"/>
+    <path d="M60 40 V85"/><circle cx="60" cy="105" r="20" fill="#fff"/><path d="M60 125 V170"/>
+    <path d="M60 116 V94"/><path d="M54 100 L60 92 L66 100"/>
+    <path d="M160 40 V78"/><path d="M160 78 l-8 5 l16 8 l-16 8 l16 8 l-16 8 l16 8 l-8 5"/><path d="M160 128 V170"/>
+    <path d="M260 40 V84"/><path d="M260 126 V170"/><path d="M260 122 L282 92"/>
+    <path d="M400 40 V78"/><path d="M400 78 a7 7 0 0 1 0 14 a7 7 0 0 1 0 14 a7 7 0 0 1 0 14 a7 7 0 0 1 0 14"/><path d="M400 134 V170"/>
+  </g>
+  <circle cx="260" cy="86" r="3" fill="#1d2430"/><circle cx="260" cy="123" r="3" fill="#1d2430"/>
+  <text x="18" y="110">6 A</text><text x="172" y="110">0.5 Ω (2 S)</text><text x="286" y="112">opens at t = 0</text>
+  <text x="318" y="20">2 F</text><text x="414" y="110">10 mH</text>
+</svg>
+<p class="note">The switch in the figure is drawn open with an arrow, so it is taken to <b>close</b> at t = 0. Its dual therefore <b>opens</b> at t = 0: while closed, it shorts the 6 A source; once open, the source current flows into the rest of the circuit.</p>
+
+<h3>7(b) Graph terminology, incidence, tie-set and cut-set matrices</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">2 + 8 = 10 marks</span><p>Define the terminologies related to a Graph: (i) Degree of a Node (ii) Tree (iii) Link (iv) Complete graph.</p>
+<p>For the network shown form an oriented graph and then write down the incidence matrix, Tie-set matrix and cut-set matrix.</p>
+<img src="figures/2019/q7b.png" alt="Network for question 7(b)" loading="lazy"></div>
+<span class="sollbl">Solution</span>
+<p><b>Definitions (2 marks)</b></p>
+<ul>
+<li><b>Degree of a node:</b> the number of branches connected to that node.</li>
+<li><b>Tree:</b> a connected subgraph that contains <b>all the nodes</b> of the graph but <b>no closed loop</b>. A graph with n nodes has trees with n − 1 branches (called twigs).</li>
+<li><b>Link (chord):</b> a branch of the graph that is <b>not</b> in the chosen tree. There are b − n + 1 links. Adding any link to a tree creates exactly one loop.</li>
+<li><b>Complete graph:</b> a graph in which <b>every pair of nodes</b> is joined by a branch. With n nodes it has n(n − 1)/2 branches.</li>
+</ul>
+
+<p><b>Step 1 — Form the graph.</b> Replace each element (a source together with its series resistor counts as one branch) by a line. The nodes are:</p>
+<ul>
+<li>Node 0: the bottom wire (reference)</li>
+<li>Node 1: the left node (top-left corner and the left end of the 4 Ω)</li>
+<li>Node 2: the middle node (junction of 4 Ω, 6 Ω and 2 Ω)</li>
+<li>Node 3: the right node (top-right corner and the right end of the 6 Ω)</li>
+</ul>
+<table>
+<tr><th>Branch</th><th>Element</th><th>Between</th><th>Orientation</th></tr>
+<tr><td>a</td><td>6 Ω + 12 V</td><td>1 – 0</td><td>1 → 0</td></tr>
+<tr><td>b</td><td>2 Ω + 8 V</td><td>1 – 3</td><td>1 → 3</td></tr>
+<tr><td>c</td><td>4 Ω</td><td>1 – 2</td><td>1 → 2</td></tr>
+<tr><td>d</td><td>6 Ω</td><td>2 – 3</td><td>2 → 3</td></tr>
+<tr><td>e</td><td>2 Ω</td><td>2 – 0</td><td>2 → 0</td></tr>
+<tr><td>f</td><td>4 Ω + 6 V</td><td>3 – 0</td><td>3 → 0</td></tr>
+</table>
+<svg width="440" height="280" viewBox="0 0 440 280" font-family="Helvetica, Arial" font-size="15" role="img" aria-label="Oriented graph for question 7(b): tree a, e, f solid; links b, c, d dashed">
+<defs><marker id="ar19" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1d2430"/></marker></defs>
+<path d="M70 80 L145 165" stroke="#1d2430" stroke-width="2.5" marker-end="url(#ar19)"/>
+<path d="M145 165 L220 250" stroke="#1d2430" stroke-width="2.5"/>
+<text x="150" y="161" fill="#1d2430" font-weight="bold">a</text>
+<path d="M220 150 L220 200" stroke="#1d2430" stroke-width="2.5" marker-end="url(#ar19)"/>
+<path d="M220 200 L220 250" stroke="#1d2430" stroke-width="2.5"/>
+<text x="229" y="205" fill="#1d2430" font-weight="bold">e</text>
+<path d="M370 80 L295 165" stroke="#1d2430" stroke-width="2.5" marker-end="url(#ar19)"/>
+<path d="M295 165 L220 250" stroke="#1d2430" stroke-width="2.5"/>
+<text x="300" y="179" fill="#1d2430" font-weight="bold">f</text>
+<path d="M70 80 L220 80" stroke="#1f5fbf" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#ar19)"/>
+<path d="M220 80 L370 80" stroke="#1f5fbf" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="215" y="71" fill="#1f5fbf" font-weight="bold">b</text>
+<path d="M70 80 L145 115" stroke="#1f5fbf" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#ar19)"/>
+<path d="M145 115 L220 150" stroke="#1f5fbf" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="146" y="107" fill="#1f5fbf" font-weight="bold">c</text>
+<path d="M220 150 L295 115" stroke="#1f5fbf" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#ar19)"/>
+<path d="M295 115 L370 80" stroke="#1f5fbf" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="284" y="107" fill="#1f5fbf" font-weight="bold">d</text>
+<circle cx="70" cy="80" r="6" fill="#1d2430"/>
+<circle cx="220" cy="150" r="6" fill="#1d2430"/>
+<circle cx="370" cy="80" r="6" fill="#1d2430"/>
+<circle cx="220" cy="250" r="6" fill="#1d2430"/>
+<text x="48" y="72">1</text><text x="228" y="142">2</text><text x="382" y="72">3</text><text x="232" y="268">0 (reference)</text>
+</svg>
+<p class="note">Solid black lines are the tree branches (twigs) a, e and f. Dashed blue lines are the links b, c and d. Arrows show the chosen branch orientations.</p>
+<p>Count: n = 4 nodes, b = 6 branches ⇒ twigs = n − 1 = 3, links = b − n + 1 = 3.</p>
+
+<p><b>Step 2 — Incidence matrix.</b> +1 if the branch leaves the node, −1 if it enters, 0 otherwise.</p>
+<table class="mat">
+<tr><th>Node \ Branch</th><th>a</th><th>b</th><th>c</th><th>d</th><th>e</th><th>f</th></tr>
+<tr><th>1</th><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><th>2</th><td>0</td><td>0</td><td>−1</td><td>1</td><td>1</td><td>0</td></tr>
+<tr><th>3</th><td>0</td><td>−1</td><td>0</td><td>−1</td><td>0</td><td>1</td></tr>
+<tr><th>0</th><td>−1</td><td>0</td><td>0</td><td>0</td><td>−1</td><td>−1</td></tr>
+</table>
+<p class="note">Each column has exactly one +1 and one −1 ✔. Deleting the reference row (node 0) gives the <b>reduced incidence matrix A</b> (3 × 6).</p>
+
+<p><b>Step 3 — Choose a tree:</b> twigs <b>a, e, f</b> (each node to the reference). Links: <b>b, c, d</b>.</p>
+
+<p><b>Step 4 — Tie-set (fundamental loop) matrix B.</b> Each link with the tree forms one loop, taken in the direction of the link.</p>
+<ul>
+<li><b>Loop b:</b> 1 →b→ 3 →f→ 0 →(against a)→ 1 ⇒ b +1, f +1, a −1</li>
+<li><b>Loop c:</b> 1 →c→ 2 →e→ 0 →(against a)→ 1 ⇒ c +1, e +1, a −1</li>
+<li><b>Loop d:</b> 2 →d→ 3 →f→ 0 →(against e)→ 2 ⇒ d +1, f +1, e −1</li>
+</ul>
+<table class="mat">
+<tr><th>Loop \ Branch</th><th>a</th><th>b</th><th>c</th><th>d</th><th>e</th><th>f</th></tr>
+<tr><th>L<sub>b</sub></th><td>−1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><th>L<sub>c</sub></th><td>−1</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><th>L<sub>d</sub></th><td>0</td><td>0</td><td>0</td><td>1</td><td>−1</td><td>1</td></tr>
+</table>
+
+<p><b>Step 5 — Fundamental cut-set matrix Q.</b> Each twig, together with the links it cuts, forms one cut-set, oriented the same way as the twig.</p>
+<ul>
+<li><b>Cut-set a</b> (separates node 1): a +1, b +1, c +1 (all leave node 1)</li>
+<li><b>Cut-set e</b> (separates node 2): e +1, d +1 (leave node 2), c −1 (enters node 2)</li>
+<li><b>Cut-set f</b> (separates node 3): f +1 (leaves node 3), b −1, d −1 (enter node 3)</li>
+</ul>
+<table class="mat">
+<tr><th>Cut-set \ Branch</th><th>a</th><th>b</th><th>c</th><th>d</th><th>e</th><th>f</th></tr>
+<tr><th>C<sub>a</sub></th><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><th>C<sub>e</sub></th><td>0</td><td>0</td><td>−1</td><td>1</td><td>1</td><td>0</td></tr>
+<tr><th>C<sub>f</sub></th><td>0</td><td>−1</td><td>0</td><td>−1</td><td>0</td><td>1</td></tr>
+</table>
+<div class="tip"><b>Self-check:</b> every row of Q must be orthogonal to every row of B (Q·Bᵀ = 0). For example, C<sub>a</sub>·L<sub>b</sub> = (1)(−1) + (1)(1) = 0 ✔. Also, because every twig goes to the reference, each cut-set row equals that node's row of the incidence matrix.</div>
+
+<p class="note" style="margin-top:40px">Some figures in this paper are hand-drawn and faint. Where a detail had to be read or assumed (dot positions in 1(viii), the switch action in 7(a), meter polarities in 5(b), source labels in 2(b)), this is stated next to the answer. The paper allows missing data to be assumed suitably.</p>
+
+<footer class="credits">
+  © 2026 Flugelsoft Labs. All rights reserved.<br>
+  Author: <a href="https://linkedin.com/in/kalyanjit" target="_blank" rel="noopener">Kalyanjit Hatibaruah</a> / <a href="https://www.linkedin.com/in/ronhatibaruah" target="_blank" rel="noopener">Ron Hatibaruah</a>
+</footer>
+
+</main>
+</body>
+</html>
