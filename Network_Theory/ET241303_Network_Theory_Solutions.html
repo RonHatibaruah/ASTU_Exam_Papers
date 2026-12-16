@@ -29,6 +29,16 @@
   .toc a { color: var(--accent); text-decoration: none; }
   svg { display: block; margin: 10px auto; max-width: 100%; }
   .note { color: var(--muted); font-size: .9em; }
+  .qbox { border: 1px solid #c9d6ea; background: #fbfcfe; border-radius: 8px; padding: 12px 16px; margin: 10px 0 14px; }
+  .qbox .lbl, .sollbl { display: inline-block; font-size: .74em; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; border-radius: 4px; padding: 2px 8px; margin-bottom: 6px; }
+  .qbox .lbl { background: var(--accent); color: #fff; }
+  .qbox .marks { float: right; font-size: .85em; color: var(--muted); }
+  .qbox p { margin: 4px 0; }
+  .qbox img { display: block; max-width: 100%; height: auto; margin: 12px auto 6px; border: 1px solid #e3e8f0; border-radius: 6px; background: #fff; padding: 6px; }
+  .qbox .opts { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 24px; margin: 6px 0 0 4px; }
+  .qbox .figcap { text-align: center; font-size: .82em; color: var(--muted); margin: 0; }
+  .sollbl { background: var(--ansbg); color: var(--ans); border: 1px solid #b7e2c6; }
+  @media (max-width: 560px) { .qbox .opts { grid-template-columns: 1fr; } }
   @media print { body { background:#fff; } main { padding: 0; } h2 { page-break-before: auto; } }
 </style>
 </head>
@@ -37,7 +47,7 @@
 
 <h1>Network Theory — Step-by-Step Solutions</h1>
 <p class="sub">B.Tech 3rd Semester End Term · Paper Code ET241303 · Full Marks 70<br>
-Part A (Q1, compulsory) + all seven Part B questions solved (you need any five).</p>
+Part A (Q1, compulsory) + all seven Part B questions solved (you need any five).<br>Each question is shown first with its circuit diagram from the paper, followed by the solution.</p>
 
 <div class="toc">
   <a href="#q1">Q1 – MCQs (a)–(j)</a><br>
@@ -63,10 +73,14 @@ Part A (Q1, compulsory) + all seven Part B questions solved (you need any five).
 </table>
 
 <h3>1(a) Norton's theorem</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Norton's theorem states that a complex network connected to a load can be replaced with an equivalent impedance</p><div class="opts" style="grid-template-columns:1fr 1fr"><span>(i) in series with a current source</span><span>(ii) in parallel with a voltage source</span><span>(iii) in series with a voltage source</span><span>(iv) in parallel with a current source</span></div></div>
+<span class="sollbl">Solution</span>
 <p>Norton's theorem replaces any linear network (seen from two terminals) by a <b>current source I<sub>N</sub> in parallel with an impedance Z<sub>N</sub></b>. (Thevenin is the one with a voltage source in series.)</p>
 <div class="ans">Answer: (iv) in parallel with a current source</div>
 
 <h3>1(b) Find L in the RL circuit</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>The current in the RL circuit shown below is <span class='m'>i(t) = 10 cos(5t − π/4) A</span>. Find the value of the inductor (in henry, rounded off to two decimal places).</p><div class="opts"><span>(a) 1.82</span><span>(b) 2.82</span><span>(c) 3.82</span><span>(d) 4.82</span></div><img src="figures/q1b.png" alt="Circuit diagram for question 1b" loading="lazy"></div>
+<span class="sollbl">Solution</span>
 <ol class="steps">
 <li>Write both as phasors (ω = 5 rad/s): <span class="m">V = 200∠0° V</span>, <span class="m">I = 10∠−45° A</span>.</li>
 <li>Impedance: <span class="m">Z = V / I = 200∠0° / 10∠−45° = 20∠45° Ω</span>.</li>
@@ -76,6 +90,8 @@ Part A (Q1, compulsory) + all seven Part B questions solved (you need any five).
 <div class="ans">Answer: (b) 2.82 H</div>
 
 <h3>1(c) Norton current between P and Q</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>In the circuit shown below, calculate the Norton equivalent current in amperes with respect to the terminals P and Q.</p><div class="opts"><span>(a) 6.4 − j4.8</span><span>(b) 6.56 − j7.87</span><span>(c) 10 + j0</span><span>(d) 16 + j0</span></div><img src="figures/q1c.png" alt="Circuit diagram for question 1c" loading="lazy"></div>
+<span class="sollbl">Solution</span>
 <p>Norton current = current that flows through a <b>short circuit</b> placed across P–Q.</p>
 <ol class="steps">
 <li>Shorting P–Q also shorts the −j50 Ω capacitor (it is directly across P–Q), so it carries no current.</li>
@@ -87,6 +103,8 @@ Part A (Q1, compulsory) + all seven Part B questions solved (you need any five).
 <div class="ans">Answer: (a) 6.4 − j4.8 A</div>
 
 <h3>1(d) Loop current at t = 0.5 s</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>For the circuit given in the figure, find the magnitude of the loop current (in amperes, correct to three decimal places) 0.5 second after closing the switch.</p><div class="opts"><span>(a) 0.136</span><span>(b) 0.613</span><span>(c) 0.316</span><span>(d) 0.163</span></div><img src="figures/q1d.png" alt="Circuit diagram for question 1d" loading="lazy"></div>
+<span class="sollbl">Solution</span>
 <ol class="steps">
 <li>After closing the switch it is a series RL circuit: V = 1 V, R = 1 + 1 = 2 Ω, L = 1 H.</li>
 <li>Final current <span class="m">I<sub>∞</sub> = V/R = 0.5 A</span>; time constant <span class="m">τ = L/R = 0.5 s</span>.</li>
@@ -96,6 +114,8 @@ Part A (Q1, compulsory) + all seven Part B questions solved (you need any five).
 <div class="ans">Answer: (c) 0.316 A</div>
 
 <h3>1(e) Find R<sub>b</sub> in the T-network</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>The Z-parameter matrix for the two-port network shown is <span class='m'>[ 2jω  jω ; jω  3 + 2jω ]</span>, where the entries are in Ω. Suppose <span class='m'>Z<sub>b</sub>(jω) = R<sub>b</sub> + jω</span>. Then find the value of R<sub>b</sub> (in Ω).</p><div class="opts"><span>(a) 1.5</span><span>(b) 2</span><span>(c) 2.5</span><span>(d) 3</span></div><img src="figures/q1e.png" alt="Circuit diagram for question 1e" loading="lazy"></div>
+<span class="sollbl">Solution</span>
 <p>For a T-network: <span class="m">Z<sub>11</sub> = Z<sub>a</sub> + Z<sub>c</sub></span>, <span class="m">Z<sub>12</sub> = Z<sub>21</sub> = Z<sub>c</sub></span>, <span class="m">Z<sub>22</sub> = Z<sub>b</sub> + Z<sub>c</sub></span>.</p>
 <ol class="steps">
 <li><span class="m">Z<sub>c</sub> = Z<sub>12</sub> = jω</span></li>
@@ -105,6 +125,8 @@ Part A (Q1, compulsory) + all seven Part B questions solved (you need any five).
 <div class="ans">Answer: (d) 3 Ω</div>
 
 <h3>1(f) Find R, L, C from Z(s)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>The driving point impedance of the following network is <span class='m'>Z(s) = 0.2s / (s² + 0.1s + 2)</span>. The component values are</p><div class="opts"><span>(a) L = 5 H, R = 0.5 Ω, C = 0.1 F</span><span>(b) L = 0.1 H, R = 0.5 Ω, C = 5 F</span><span>(c) L = 5 H, R = 2 Ω, C = 0.1 F</span><span>(d) L = 0.1 H, R = 2 Ω, C = 5 F</span></div><img src="figures/q1f.png" alt="Circuit diagram for question 1f" loading="lazy"><p class="figcap">In the printed figure the labels C and L are swapped on the symbols. That doesn't matter here: all three elements are simply in parallel.</p></div>
+<span class="sollbl">Solution</span>
 <ol class="steps">
 <li>C, L and R are all in parallel, so add admittances:
 <div class="eq">Y(s) = sC + 1/(sL) + 1/R</div></li>
@@ -120,6 +142,8 @@ Part A (Q1, compulsory) + all seven Part B questions solved (you need any five).
 <div class="ans">Answer: (d) L = 0.1 H, R = 2 Ω, C = 5 F</div>
 
 <h3>1(g) Series RLC — which statement is NOT correct?</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>For a series RLC circuit, which one of the following statements is <b>NOT</b> correct?</p><div class="opts" style="grid-template-columns:1fr"><span>(a) The bandwidth of the circuit increases if R is increased</span><span>(b) The bandwidth of the circuit remains same if C is increased</span><span>(c) At resonance, input impedance is a real quantity</span><span>(d) At resonance, the magnitude of input impedance attains its maximum value</span></div></div>
+<span class="sollbl">Solution</span>
 <ul>
 <li>Bandwidth of series RLC: <span class="m">BW = R/L</span>. Increase R → BW increases ✔ (a is true). BW does not depend on C ✔ (b is true).</li>
 <li>At resonance X<sub>L</sub> = X<sub>C</sub>, so Z = R, a real quantity ✔ (c is true).</li>
@@ -128,6 +152,8 @@ Part A (Q1, compulsory) + all seven Part B questions solved (you need any five).
 <div class="ans">Answer: (d)</div>
 
 <h3>1(h) Equivalent inductance of the coupled coils</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Find the equivalent inductance of the network shown.</p><div class="opts"><span>(a) 12 H</span><span>(b) 13 H</span><span>(c) 14 H</span><span>(d) 15 H</span></div><img src="figures/q1h.png" alt="Circuit diagram for question 1h" loading="lazy"></div>
+<span class="sollbl">Solution</span>
 <ol class="steps">
 <li>Self inductances in series: 1 + 2 + 5 = 8 H.</li>
 <li>Current enters the dotted end of every coil, so every mutual inductance is <b>aiding</b> (+2M each).</li>
@@ -137,10 +163,14 @@ Part A (Q1, compulsory) + all seven Part B questions solved (you need any five).
 <div class="ans">Answer: (b) 13 H</div>
 
 <h3>1(i) RC network type</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>The RC circuit shown in the figure is</p><div class="opts"><span>(a) a low-pass filter</span><span>(b) a high-pass filter</span><span>(c) a band-pass filter</span><span>(d) a band-reject filter</span></div><img src="figures/q1i.png" alt="Circuit diagram for question 1i" loading="lazy"></div>
+<span class="sollbl">Solution</span>
 <p>Series R–C followed by parallel R‖C (the Wien network). At very low frequency the series C blocks the signal (V<sub>o</sub> → 0). At very high frequency the parallel C shorts the output (V<sub>o</sub> → 0). Only a middle band of frequencies gets through.</p>
 <div class="ans">Answer: (c) a band-pass filter</div>
 
 <h3>1(j) Independent KCL and KVL equations</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>The graph associated with an electrical network has 7 branches and 5 nodes. The number of independent KCL equations and the number of independent KVL equations, respectively, are</p><div class="opts"><span>(a) 2 &amp; 5</span><span>(b) 5 &amp; 2</span><span>(c) 3 &amp; 4</span><span>(d) 4 &amp; 3</span></div></div>
+<span class="sollbl">Solution</span>
 <ul>
 <li>Independent KCL equations = n − 1 = 5 − 1 = 4</li>
 <li>Independent KVL equations = b − n + 1 = 7 − 5 + 1 = 3</li>
@@ -151,6 +181,8 @@ Part A (Q1, compulsory) + all seven Part B questions solved (you need any five).
 <h2 id="q2">PART B — Question 2</h2>
 
 <h3>2(i) Superposition theorem + current through (2 + j5) Ω  [2 + 4 = 6 marks]</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">2 + 4 = 6 marks</span><p>State superposition theorem for AC network. Determine the current through the (2 + j5) Ω impedance for the network shown below.</p><img src="figures/q2i.png" alt="Circuit diagram for question 2i" loading="lazy"></div>
+<span class="sollbl">Solution</span>
 <div class="q"><b>Statement:</b> In a linear, bilateral AC network with several sources, the current (or voltage) in any branch equals the <b>phasor sum</b> of the currents (or voltages) produced in that branch by each source acting alone. While one source acts, every other <b>voltage source is replaced by a short circuit</b> and every other <b>current source by an open circuit</b>; their internal impedances stay in place.</div>
 
 <p><b>Circuit:</b> The 50∠0° V source feeds j4 Ω into node A. From A, the (2 + j5) Ω branch goes down to ground. The 20∠30° A current source pushes current up and into node A through the −j3 Ω.</p>
@@ -175,6 +207,8 @@ Part A (Q1, compulsory) + all seven Part B questions solved (you need any five).
 <div class="ans">Current through (2 + j5) Ω: I ≈ 7.59∠4.32° A</div>
 
 <h3>2(ii) Load Z<sub>L</sub> for maximum power, and P<sub>max</sub>  [6 marks]</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">6 marks</span><p>For the below network, what load Z<sub>L</sub> will receive the maximum power? Also find the maximum power.</p><img src="figures/q2ii.png" alt="Circuit diagram for question 2ii" loading="lazy"></div>
+<span class="sollbl">Solution</span>
 <p><b>Circuit:</b> On the left, 50∠0° V feeds Z<sub>1</sub> = 5 + j5 Ω to node A. On the right, 25∠90° V feeds Z<sub>2</sub> = 3 − j4 Ω to node A. Z<sub>L</sub> sits between A and ground.</p>
 
 <p><b>Step 1 — Thevenin impedance</b> (remove Z<sub>L</sub>, short both voltage sources)</p>
@@ -201,6 +235,8 @@ Part A (Q1, compulsory) + all seven Part B questions solved (you need any five).
 <h2 id="q3">Question 3</h2>
 
 <h3>3(i) Switch moved from 1 to 2 at t = 0. Find i(t)  [5 marks]</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">5 marks</span><p>In the network, the switch is moved from 1 to 2 at t = 0. Determine i(t).</p><img src="figures/q3i.png" alt="Circuit diagram for question 3i" loading="lazy"></div>
+<span class="sollbl">Solution</span>
 <p><b>Circuit:</b> In position 1, the inductor (0.5 H) is fed by 20 V through 5 Ω. In position 2, it is fed by 40 V through 2 Ω.</p>
 
 <p><b>Step 1 — Initial current (t = 0⁻)</b>: the switch has been at 1 for a long time, so the inductor acts like a short circuit.</p>
@@ -219,6 +255,8 @@ Part A (Q1, compulsory) + all seven Part B questions solved (you need any five).
 <p class="note">This assumes both batteries drive current in the same direction around the loop, as the figure shows (+ terminals at the top).</p>
 
 <h3>3(ii) Switch opened at t = 0. Find i(t)  [7 marks]</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">7 marks</span><p>In the network shown, the switch is opened at t = 0. Steady-state condition is achieved before t = 0. Find i(t).</p><img src="figures/q3ii.png" alt="Circuit diagram for question 3ii" loading="lazy"></div>
+<span class="sollbl">Solution</span>
 <p><b>Circuit:</b> A 1 V source (through the switch) feeds a 1 F capacitor. Across the capacitor is a 0.5 H inductor in series with 1 Ω.</p>
 
 <p><b>Step 1 — Steady state before t = 0</b> (L = short, C = open):</p>
@@ -248,6 +286,8 @@ Part A (Q1, compulsory) + all seven Part B questions solved (you need any five).
 <h2 id="q4">Question 4</h2>
 
 <h3>4(i) Z<sub>L</sub> for maximum power (two-port with [Z])  [6 marks]</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">6 marks</span><p>In the given circuit, the two-port network has the impedance matrix <span class='m'>[Z] = [ 40  60 ; 60  120 ]</span>. Find the value of Z<sub>L</sub> for which maximum power is transferred to the load.</p><img src="figures/q4i.png" alt="Circuit diagram for question 4i" loading="lazy"></div>
+<span class="sollbl">Solution</span>
 <p>Given: Z<sub>11</sub> = 40, Z<sub>12</sub> = 60, Z<sub>21</sub> = 60, Z<sub>22</sub> = 120 Ω. Source: 120 V with source resistance R<sub>s</sub> = 10 Ω.</p>
 <ol class="steps">
 <li>Z-parameter equations:
@@ -263,6 +303,8 @@ Part A (Q1, compulsory) + all seven Part B questions solved (you need any five).
 <div class="ans">Z<sub>L</sub> = 48 Ω  (P<sub>max</sub> = 108 W)</div>
 
 <h3>4(ii) Transfer function of two cascaded "Network N" blocks  [6 marks]</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">6 marks</span><p>Consider the building block called 'Network N' shown in the figure. Let C = 100 µF and R = 10 kΩ.</p><img src="figures/q4ii_a.png" alt="Circuit diagram for question 4ii_a" loading="lazy"><p class="figcap">Network N</p><p>Two such blocks are connected in cascade, as shown in the figure. Find the transfer function <span class='m'>V<sub>3</sub>(s) / V<sub>1</sub>(s)</span> of the cascaded network.</p><img src="figures/q4ii_b.png" alt="Circuit diagram for question 4ii_b" loading="lazy"><p class="figcap">Two Network N blocks in cascade</p></div>
+<span class="sollbl">Solution</span>
 <p>Each Network N has a series C followed by a shunt R. RC = 100×10⁻⁶ × 10×10³ = <b>1 s</b>.</p>
 <div class="tip">You can't just multiply the two single-block transfer functions, because the second block loads the first. Use ABCD (transmission) parameters, which multiply correctly for a cascade.</div>
 <ol class="steps">
@@ -282,6 +324,8 @@ With RC = 1: <span class="m">A = (s+1)/s</span>, <span class="m">B = 1/(sC)</spa
 <h2 id="q5">Question 5</h2>
 
 <h3>5(i) Coefficient of coupling + find self-inductances  [1 + 5 = 6 marks]</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 + 5 = 6 marks</span><p>Define coefficient of coupling.</p><p>Two coils with a coefficient of coupling of 0.6 between them are connected in series so as to magnetise in (a) the same direction and (b) the opposite direction. The total inductance in the same direction is 1.5 H and in the opposite direction is 0.5 H. Find the self-inductance of the coils.</p></div>
+<span class="sollbl">Solution</span>
 <div class="q"><b>Definition:</b> The coefficient of coupling k is the fraction of the flux of one coil that links the other coil:
 <span class="m">k = M / √(L<sub>1</sub>L<sub>2</sub>)</span>,  0 ≤ k ≤ 1. k = 1 means perfect (tight) coupling and k = 0 means no coupling.</div>
 <ol class="steps">
@@ -295,6 +339,8 @@ With RC = 1: <span class="m">A = (s+1)/s</span>, <span class="m">B = 1/(sC)</spa
 <div class="ans">L<sub>1</sub> ≈ 0.776 H,  L<sub>2</sub> ≈ 0.224 H   (M = 0.25 H)</div>
 
 <h3>5(ii) Series resonance vs parallel resonance  [6 marks]</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">6 marks</span><p>Compare series resonance and parallel resonance in an RLC circuit.</p></div>
+<span class="sollbl">Solution</span>
 <table>
 <tr><th>Point</th><th>Series resonance (series RLC)</th><th>Parallel resonance (parallel RLC / tank)</th></tr>
 <tr><td>Condition</td><td>X<sub>L</sub> = X<sub>C</sub></td><td>B<sub>L</sub> = B<sub>C</sub> (net susceptance = 0)</td></tr>
@@ -315,6 +361,8 @@ With RC = 1: <span class="m">A = (s+1)/s</span>, <span class="m">B = 1/(sC)</spa
 <h2 id="q6">Question 6</h2>
 
 <h3>6(i) Electrical filters  [1 + 3 + 2 = 6 marks]</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 + 3 + 2 = 6 marks</span><p>What is an electrical filter circuit? What are the limitations of passive filters and how can this be overcome by an active filter? List some of the applications of electrical filters.</p></div>
+<span class="sollbl">Solution</span>
 <p><b>Definition (1):</b> An electrical filter is a frequency-selective network. It passes a chosen band of frequencies (the <i>pass band</i>) with little attenuation and strongly attenuates the other frequencies (the <i>stop band</i>). The boundary between them is the cut-off frequency f<sub>c</sub>. Types: low-pass, high-pass, band-pass and band-stop (band-reject).</p>
 
 <p><b>Limitations of passive filters (made only of R, L, C), and how active filters overcome them (3):</b></p>
@@ -331,6 +379,8 @@ With RC = 1: <span class="m">A = (s+1)/s</span>, <span class="m">B = 1/(sC)</spa
 <p><b>Applications (2):</b> radio/TV tuning (selecting a channel), audio equalisers and crossover networks in speakers, removing power-line noise (50 Hz notch), anti-aliasing before an ADC, communication systems (modulation/demodulation, channel separation), power supply ripple smoothing, and biomedical signal processing (ECG/EEG).</p>
 
 <h3>6(ii) Filter type and cut-off frequency (R = 2 kΩ, L = 2 H, C = 2 µF)  [6 marks]</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">6 marks</span><p>Determine what type of filter is shown in the figure below. Calculate the corner or cut-off frequency. Take R = 2 kΩ, L = 2 H and C = 2 µF.</p><img src="figures/q6ii.png" alt="Circuit diagram for question 6ii" loading="lazy"></div>
+<span class="sollbl">Solution</span>
 <p><b>Circuit:</b> series L, then R ‖ C across the output.</p>
 
 <p><b>Step 1 — Quick check of filter type</b></p>
@@ -356,6 +406,22 @@ With RC = 1: <span class="m">A = (s+1)/s</span>, <span class="m">B = 1/(sC)</spa
 <h2 id="q7">Question 7</h2>
 
 <h3>7(i) Duality principle + dual circuit  [2 + 3 = 5 marks]</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">2 + 3 = 5 marks</span><p>State duality principle. Construct the dual of the circuit in the figure.</p><img src="figures/q7i.png" alt="Circuit diagram for question 7i" loading="lazy"><p class="figcap">Scanned figure. The pen marks (mesh labels and dotted lines) were added by a reader, not printed. A clean redraw is below.</p><svg width="470" height="215" viewBox="0 0 470 215" font-family="Helvetica, Arial" font-size="13" role="img" aria-label="Clean redraw of the circuit for question 7(i)">
+  <g stroke="#1d2430" stroke-width="2" fill="none">
+    <path d="M60 40 H322"/><path d="M338 40 H400"/><path d="M60 170 H400"/>
+    <path d="M322 26 V54"/><path d="M338 26 V54"/>
+    <path d="M60 40 V85"/><circle cx="60" cy="105" r="20" fill="#fff"/><path d="M60 125 V170"/>
+    <path d="M60 116 V94"/><path d="M54 100 L60 92 L66 100"/>
+    <path d="M160 40 V78"/><path d="M160 78 l-8 5 l16 8 l-16 8 l16 8 l-16 8 l16 8 l-8 5"/><path d="M160 128 V170"/>
+    <path d="M260 40 V84"/><path d="M260 126 V170"/><path d="M260 122 L282 92"/>
+    <path d="M400 40 V78"/><path d="M400 78 a7 7 0 0 1 0 14 a7 7 0 0 1 0 14 a7 7 0 0 1 0 14 a7 7 0 0 1 0 14"/><path d="M400 134 V170"/>
+    <path d="M210 170 V184"/><path d="M198 184 H222"/><path d="M203 189 H217"/><path d="M207 194 H213"/>
+  </g>
+  <circle cx="260" cy="86" r="3" fill="#1d2430"/><circle cx="260" cy="123" r="3" fill="#1d2430"/>
+  <text x="18" y="110">6 A</text><text x="172" y="110">0.5 Ω</text><text x="286" y="112">t = 0</text>
+  <text x="318" y="20">2 F</text><text x="414" y="110">10 mH</text>
+</svg><p class="figcap">Clean redraw: 6 A source ‖ 0.5 Ω ‖ switch (acts at t = 0) ‖ [2 F in series with 10 mH]</p></div>
+<span class="sollbl">Solution</span>
 <div class="q"><b>Principle of duality:</b> Two circuits are <i>duals</i> if the mesh equations of one have the same mathematical form as the node equations of the other. Every relation in one circuit has a matching relation in the other, with these quantities swapped:</div>
 <table>
 <tr><th>Original</th><th>Dual</th></tr>
@@ -422,6 +488,8 @@ With RC = 1: <span class="m">A = (s+1)/s</span>, <span class="m">B = 1/(sC)</spa
 <p class="note">If the switch in the original figure opens at t = 0, the dual switch closes at t = 0. Always swap open ↔ close.</p>
 
 <h3>7(ii) Tie-set matrix and f-cut-set matrix  [7 marks]</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">7 marks</span><p>For the graph shown, write the tie-set matrix and f-cut-set matrix.</p><img src="figures/q7ii.png" alt="Circuit diagram for question 7ii" loading="lazy"><p class="figcap">Solid lines = tree branches (twigs), dashed lines = links</p></div>
+<span class="sollbl">Solution</span>
 <p><b>Reading the graph:</b> nodes a, b, c, d, e (n = 5); branches b = 7.</p>
 <ul>
 <li><b>Tree (solid lines, twigs):</b> 1 (a→e), 2 (a→b), 3 (b→c), 4 (c→d). There are n − 1 = 4 twigs.</li>
@@ -465,6 +533,8 @@ With RC = 1: <span class="m">A = (s+1)/s</span>, <span class="m">B = 1/(sC)</spa
 <h2 id="q8">Question 8</h2>
 
 <h3>8(i) Find v<sub>o</sub>(t)  [6 marks]</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">6 marks</span><p>Determine v<sub>o</sub> in the circuit in the figure.</p><img src="figures/q8i.png" alt="Circuit diagram for question 8i" loading="lazy"></div>
+<span class="sollbl">Solution</span>
 <p>Source: 20cos(4t − 15°) V, so ω = 4 rad/s.</p>
 <ol class="steps">
 <li><b>Phasor of the source:</b> <span class="m">V<sub>s</sub> = 20∠−15° V</span></li>
@@ -485,6 +555,8 @@ With RC = 1: <span class="m">A = (s+1)/s</span>, <span class="m">B = 1/(sC)</spa
 <div class="ans">v<sub>o</sub>(t) = 17.15 cos(4t + 15.96°) V</div>
 
 <h3>8(ii) Y, Z and ABCD parameters  [6 marks]</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">6 marks</span><p>Currents I<sub>1</sub> and I<sub>2</sub> entering at Port 1 and Port 2 respectively of a two-port network are given by the following equations:</p><div class='eq'>I<sub>1</sub> = 0.5 V<sub>1</sub> − 0.2 V<sub>2</sub><br>I<sub>2</sub> = −0.2 V<sub>1</sub> + V<sub>2</sub></div><p>Determine the Y, Z and ABCD parameters for the network.</p></div>
+<span class="sollbl">Solution</span>
 <p>Given: <span class="m">I<sub>1</sub> = 0.5V<sub>1</sub> − 0.2V<sub>2</sub></span>, <span class="m">I<sub>2</sub> = −0.2V<sub>1</sub> + V<sub>2</sub></span></p>
 
 <p><b>Step 1 — Y parameters</b> (compare with I<sub>1</sub> = Y<sub>11</sub>V<sub>1</sub> + Y<sub>12</sub>V<sub>2</sub>, I<sub>2</sub> = Y<sub>21</sub>V<sub>1</sub> + Y<sub>22</sub>V<sub>2</sub>)</p>
