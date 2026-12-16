@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Indian Knowledge Systems (HS241306) – Study Guide &amp; Practice Questions</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --ink:#1d2430; --muted:#5b6575; --line:#dde2ea; --accent:#1f5fbf; --ans:#0f7a43; --ansbg:#eaf7ef; --tip:#fff7e0; --tipline:#e6c25a; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); line-height: 1.6; margin: 0; background: #f6f8fb; }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 22px 80px; background: #fff; }
+  h1 { font-size: 1.7rem; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 20px; }
+  h2 { font-size: 1.3rem; margin: 40px 0 10px; padding-bottom: 6px; border-bottom: 2px solid var(--accent); color: var(--accent); }
+  h3 { font-size: 1.08rem; margin: 28px 0 8px; }
+  .q { background: #f3f6fb; border-left: 4px solid var(--accent); padding: 10px 14px; margin: 8px 0 12px; border-radius: 4px; }
+  .q b { color: var(--accent); }
+  ol.steps { padding-left: 1.3em; }
+  ol.steps li { margin: 6px 0; }
+  .m { font-family: "Cambria Math", "STIX Two Math", Georgia, serif; font-size: 1.04em; background: #f7f7f9; padding: 1px 5px; border-radius: 3px; white-space: nowrap; }
+  .eq { font-family: "Cambria Math", "STIX Two Math", Georgia, serif; font-size: 1.05em; background: #f7f7f9; border: 1px solid var(--line); border-radius: 6px; padding: 8px 14px; margin: 8px 0; overflow-x: auto; }
+  .ans { background: var(--ansbg); border: 1px solid #b7e2c6; color: var(--ans); font-weight: 600; padding: 8px 14px; border-radius: 6px; margin: 10px 0 4px; }
+  .tip { background: var(--tip); border-left: 4px solid var(--tipline); padding: 8px 14px; border-radius: 4px; margin: 10px 0; font-size: .95em; }
+  table { border-collapse: collapse; width: 100%; margin: 10px 0; font-size: .95em; }
+  th, td { border: 1px solid var(--line); padding: 6px 9px; text-align: left; vertical-align: top; }
+  th { background: #eef2f8; }
+  table.mat td, table.mat th { text-align: center; font-family: "Cambria Math", Georgia, serif; }
+  .toc { columns: 2; font-size: .95em; }
+  .toc a { color: var(--accent); text-decoration: none; }
+  svg { display: block; margin: 10px auto; max-width: 100%; }
+  .note { color: var(--muted); font-size: .9em; }
+  .qbox { border: 1px solid #c9d6ea; background: #fbfcfe; border-radius: 8px; padding: 12px 16px; margin: 10px 0 14px; }
+  .qbox .lbl, .sollbl { display: inline-block; font-size: .74em; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; border-radius: 4px; padding: 2px 8px; margin-bottom: 6px; }
+  .qbox .lbl { background: var(--accent); color: #fff; }
+  .qbox .marks { float: right; font-size: .85em; color: var(--muted); }
+  .qbox p { margin: 4px 0; }
+  .qbox img { display: block; max-width: 100%; height: auto; margin: 12px auto 6px; border: 1px solid #e3e8f0; border-radius: 6px; background: #fff; padding: 6px; }
+  .qbox .opts { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 24px; margin: 6px 0 0 4px; }
+  .qbox .figcap { text-align: center; font-size: .82em; color: var(--muted); margin: 0; }
+  .sollbl { background: var(--ansbg); color: var(--ans); border: 1px solid #b7e2c6; }
+  @media (max-width: 560px) { .qbox .opts { grid-template-columns: 1fr; } }
+  .credits { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); text-align: center; color: var(--muted); font-size: .92em; line-height: 1.8; }
+  .credits a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  .credits a:hover { text-decoration: underline; }
+  .byline { color: var(--muted); font-size: .92em; margin: -12px 0 18px; }
+  .byline a { color: var(--accent); text-decoration: none; }
+  @media print { body { background:#fff; } main { padding: 0; } h2 { page-break-before: auto; } }
+  .modtag { display:inline-block; background:#eef2f8; color:var(--accent); font-weight:700; font-size:.8em; padding:2px 8px; border-radius:4px; margin-right:6px; }
+  .warn { background:#fdecec; border-left:4px solid #d9534f; padding:8px 14px; border-radius:4px; margin:10px 0; font-size:.95em; }
+</style>
+</head>
+<body>
+<main>
+<h1>Indian Knowledge Systems (HS241306) – Study Guide &amp; Practice Questions</h1>
+<p class="sub">ASTU · B.Tech 3rd Semester (NEP 2020 curriculum) · Electronics &amp; Telecommunication Engg. · Module-wise notes, practice questions with model answers and a full 50-mark practice paper</p>
+<p class="byline">By <a href="https://linkedin.com/in/kalyanjit" target="_blank" rel="noopener">Kalyanjit Hatibaruah</a> / <a href="https://www.linkedin.com/in/ronhatibaruah" target="_blank" rel="noopener">Ron Hatibaruah</a> · © Flugelsoft Labs</p>
+
+<div class="warn"><b>Read this first.</b> HS241306 is a new NEP-2020 course, so <b>no ASTU past paper exists yet</b>. All questions on this page are <b>original practice questions</b> written from the official ASTU syllabus. They are <b>not</b> a past paper and they do not predict the actual exam.</div>
+
+<h2 id="facts">Exam facts</h2>
+<table>
+<tr><th>Item</th><th>Details</th></tr>
+<tr><td>Course</td><td>HS241306 – Indian Knowledge Systems</td></tr>
+<tr><td>L-T-P / Credits</td><td>2-0-0 / 2 credits</td></tr>
+<tr><td>Assessment (per syllabus)</td><td>End-Semester Exam (ESE) 50 marks</td></tr>
+<tr><td>Exam date (ASTU timetable, affiliated colleges)</td><td>19 December 2026, 10:00 AM – 12:00 noon (2 hours)</td></tr>
+<tr><td>Source of syllabus</td><td>ASTU B.Tech 3rd Semester ETE syllabus (NEP 2020)</td></tr>
+</table>
+<div class="tip"><b>Assumed exam pattern</b> (ASTU has not published a model paper for this course): <b>Q1</b> 10 MCQs/one-liners × 1 mark = 10; <b>Q2</b> 5 short answers × 2 marks = 10 (choice from 7); <b>Q3–Q7</b> answer any 3 long questions × 10 marks = 30. <b>Total 50.</b> The practice paper below uses this pattern. Check the real paper's instructions on the day.</div>
+
+<div class="toc">
+<a href="#facts">Exam facts</a><br>
+<a href="#modules">Modules &amp; weightage</a><br>
+<a href="#m1">Module 1 – Introduction to IKS</a><br>
+<a href="#m2">Module 2 – Science &amp; Technology</a><br>
+<a href="#m3">Module 3 – Philosophy &amp; Ethics</a><br>
+<a href="#m4">Module 4 – Medicine &amp; Wellness</a><br>
+<a href="#m5">Module 5 – Contemporary Applications</a><br>
+<a href="#paper">Full 50-mark practice paper</a><br>
+<a href="#key">Practice paper answer key</a><br>
+<a href="#lastnight">Last-night revision table</a>
+</div>
+
+<h2 id="modules">Modules &amp; where to focus</h2>
+<table>
+<tr><th>Module</th><th>Lectures</th><th>Share</th><th>Focus tip</th></tr>
+<tr><td>1. Introduction to IKS</td><td>4</td><td>~13%</td><td>Learn the lists: 4 Vedas, the 4 layers of each Veda, 6 Vedangas, 14/18 Vidyas, 64 Kalas, Shruti vs Smriti.</td></tr>
+<tr><td>2. Science &amp; Technology in Ancient India</td><td>12</td><td>~40%</td><td><b>Most important module.</b> Learn names, texts and dates: Aryabhata, Brahmagupta, Surya Siddhanta, Iron Pillar, Wootz steel, Harappan planning, stepwells.</td></tr>
+<tr><td>3. Philosophical &amp; Ethical Systems</td><td>6</td><td>~20%</td><td>For each school, learn its founder, key text and key idea. Then Dharma, Karma, Purusharthas and ethics in S&amp;T.</td></tr>
+<tr><td>4. Traditional Medicine &amp; Wellness</td><td>4</td><td>~13%</td><td>Tridosha, Brihat Trayi, Ashtanga Ayurveda, the 8 limbs of Yoga, Siddha basics, AYUSH.</td></tr>
+<tr><td>5. IKS in Contemporary Applications</td><td>4</td><td>~13%</td><td>NEP 2020, the IKS Division, TKDL and the patent cases, Panchakarma and Vastu case studies.</td></tr>
+</table>
+<p class="note">The share is estimated from lecture hours (30 in total). It is a guide only.</p>
+<p class="note"><b>Course outcomes:</b> CO1 – understand key IKS principles; CO2 – recognise India's contributions to science, mathematics, medicine and engineering; CO3 – analyse how IKS links with modern technology; CO4 – appreciate the philosophical and ethical side of traditional knowledge.</p>
+<h2 id="m1">Module 1 – Introduction to Indian Knowledge Systems</h2>
+<h3>1.1 Definition, scope and significance</h3>
+<p><b>Indian Knowledge Systems (IKS)</b> is the body of knowledge that grew in the Indian subcontinent over thousands of years. It was carried in texts, in oral tradition and in everyday practice, and it covers what people knew, the methods they used to find it out, and how they applied it.</p>
+<ul>
+<li><b>Scope:</b> mathematics, astronomy, medicine, metallurgy, architecture, agriculture, linguistics (grammar), logic and philosophy, arts, governance (e.g. Arthashastra), and the traditional knowledge of tribal and local communities.</li>
+<li><b>Sources are plural:</b> Vedic texts, Buddhist and Jain texts, Tamil Sangam literature, regional and folk traditions.</li>
+<li><b>Significance:</b> it helps us understand our heritage and identity, holds lessons on sustainability and wellness, and can feed innovation (e.g. new drug leads, climate-responsive design). It also helps protect traditional knowledge from bio-piracy. NEP 2020 brings IKS into the curriculum.</li>
+<li><b>Critical approach:</b> study IKS with evidence. Separate what is historically documented from what is traditional belief, and avoid both blind praise and blind rejection.</li>
+</ul>
+<h3>1.2 Sources of Indian knowledge</h3>
+<table>
+<tr><th>Source</th><th>Key points</th></tr>
+<tr><td><b>Vedas</b> (Shruti – "that which is heard")</td><td>Four Vedas: <b>Rig</b> (hymns), <b>Sama</b> (chants/melodies), <b>Yajur</b> (sacrificial formulae), <b>Atharva</b> (everyday life, healing, charms). Each has 4 layers: <b>Samhita</b> (hymns) → <b>Brahmana</b> (ritual explanation) → <b>Aranyaka</b> ("forest" texts) → <b>Upanishad</b> (philosophy). The Rig Veda is the oldest, generally dated c. 1500–1200 BCE.</td></tr>
+<tr><td><b>Upanishads</b> (Vedanta – "end of the Veda")</td><td>Philosophical texts on Brahman (ultimate reality) and Atman (self). Traditionally 108; about 10–13 are called "principal" (e.g. Isha, Kena, Katha, Mundaka, Mandukya, Chandogya, Brihadaranyaka). Famous sayings: <i>Tat tvam asi</i> (Chandogya) and <i>Aham Brahmasmi</i> (Brihadaranyaka).</td></tr>
+<tr><td><b>Vedangas</b> (limbs of the Veda) – 6</td><td><b>Shiksha</b> (phonetics), <b>Vyakarana</b> (grammar), <b>Chandas</b> (metre), <b>Nirukta</b> (etymology), <b>Jyotisha</b> (astronomy/calendar), <b>Kalpa</b> (ritual and duties).</td></tr>
+<tr><td><b>Smritis</b> ("that which is remembered")</td><td>Texts of human authorship on conduct, law and duty (Dharmashastra), e.g. <b>Manusmriti</b> and <b>Yajnavalkya Smriti</b>. In the broad sense, Smriti also covers the Itihasas, Puranas and Sutras.</td></tr>
+<tr><td><b>Itihasa</b></td><td><b>Ramayana</b> (Valmiki) and <b>Mahabharata</b> (attributed to Vyasa; it contains the Bhagavad Gita).</td></tr>
+<tr><td><b>Puranas</b></td><td>18 Mahapuranas (e.g. Vishnu, Bhagavata, Matsya). Five traditional topics (<i>pancha-lakshana</i>): <b>sarga</b> (creation), <b>pratisarga</b> (re-creation), <b>vamsha</b> (genealogies), <b>manvantara</b> (ages of Manu), <b>vamshanucharita</b> (histories of dynasties).</td></tr>
+<tr><td><b>Other texts</b></td><td>Panini's <b>Ashtadhyayi</b> (grammar, c. 5th–4th c. BCE); Kautilya's <b>Arthashastra</b> (statecraft); Bharata's <b>Natyashastra</b> (performing arts); <b>Charaka</b> and <b>Sushruta Samhitas</b> (medicine); Buddhist <b>Tripitaka</b>; Jain <b>Agamas</b>; Tamil <b>Tirukkural</b> and Sangam literature.</td></tr>
+</table>
+<h3>1.3 Classification of knowledge: Vidyas and Kalas</h3>
+<ul>
+<li><b>Para vidya and Apara vidya</b> (Mundaka Upanishad): <i>para</i> is higher knowledge, of the ultimate reality. <i>Apara</i> is lower or worldly knowledge: the Vedas, the Vedangas and the other sciences.</li>
+<li><b>14 Vidyas</b> (<i>Chaturdasha Vidya</i>): 4 Vedas + 6 Vedangas + Purana + Nyaya (logic) + Mimamsa (interpretation) + Dharmashastra = <b>14</b>.</li>
+<li><b>18 Vidyasthanas</b> = the 14 above + 4 <b>Upavedas</b>: <b>Ayurveda</b> (medicine), <b>Dhanurveda</b> (archery/warfare), <b>Gandharvaveda</b> (music and dance), <b>Arthashastra/Sthapatya-veda</b> (economics, polity, architecture). Different texts link the Upavedas to different Vedas.</li>
+<li><b>64 Kalas</b> (arts/skills): practical and fine arts, listed in texts such as Vatsyayana's Kamasutra. Examples: singing (<i>gita</i>), instrumental music (<i>vadya</i>), dance (<i>nritya</i>), painting (<i>alekhya</i>), garland-making, cooking, carpentry and architecture, metalwork, gem-testing, languages and riddles.</li>
+<li><b>Vidya and Kala, simply put:</b> a <i>Vidya</i> is a body of knowledge or theory, learnt mostly through language. A <i>Kala</i> is a skill or art, learnt mostly through practice.</li>
+</ul>
+<h3>Practice – Module 1</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Which Veda is mainly a collection of melodies/chants used in rituals?</p><div class="opts"><span>(a) Rig Veda</span><span>(b) Sama Veda</span><span>(c) Yajur Veda</span><span>(d) Atharva Veda</span></div></div><span class="sollbl">Solution</span><div class="ans">(b) <span style="font-weight:400;color:var(--ink)">— Sama Veda</span></div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>The philosophical portion at the end of each Veda is called:</p><div class="opts"><span>(a) Samhita</span><span>(b) Brahmana</span><span>(c) Aranyaka</span><span>(d) Upanishad</span></div></div><span class="sollbl">Solution</span><div class="ans">(d) <span style="font-weight:400;color:var(--ink)">— Upanishads, also called Vedanta</span></div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Which of the following is NOT a Vedanga?</p><div class="opts"><span>(a) Shiksha</span><span>(b) Nirukta</span><span>(c) Ayurveda</span><span>(d) Chandas</span></div></div><span class="sollbl">Solution</span><div class="ans">(c) <span style="font-weight:400;color:var(--ink)">— Ayurveda is an Upaveda</span></div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Smriti literature literally means:</p><div class="opts"><span>(a) that which is heard</span><span>(b) that which is remembered</span><span>(c) that which is seen</span><span>(d) that which is sung</span></div></div><span class="sollbl">Solution</span><div class="ans">(b) <span style="font-weight:400;color:var(--ink)">— Shruti = heard; Smriti = remembered</span></div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>How many Vidyas make up the traditional <i>Chaturdasha Vidya</i>?</p></div><span class="sollbl">Solution</span><div class="ans">14: 4 Vedas + 6 Vedangas + Purana, Nyaya, Mimamsa, Dharmashastra</div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>How many Kalas (arts) are traditionally listed?</p></div><span class="sollbl">Solution</span><div class="ans">64 Kalas</div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>The distinction between <i>para vidya</i> and <i>apara vidya</i> is found in the:</p><div class="opts"><span>(a) Mundaka Upanishad</span><span>(b) Manusmriti</span><span>(c) Arthashastra</span><span>(d) Natyashastra</span></div></div><span class="sollbl">Solution</span><div class="ans">(a) <span style="font-weight:400;color:var(--ink)">— Mundaka Upanishad</span></div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Name the five characteristics (<i>pancha-lakshana</i>) of a Purana.</p></div><span class="sollbl">Solution</span><div class="ans">Sarga, pratisarga, vamsha, manvantara, vamshanucharita</div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">2 marks</span><p>Distinguish between Shruti and Smriti.</p></div><span class="sollbl">Model answer</span>
+<table><tr><th>Shruti</th><th>Smriti</th></tr>
+<tr><td>"That which is heard": traditionally regarded as revealed and of no human author.</td><td>"That which is remembered": composed by human authors.</td></tr>
+<tr><td>The Vedas, with their Samhitas, Brahmanas, Aranyakas and Upanishads.</td><td>Dharmashastras (Manusmriti, Yajnavalkya Smriti), Itihasas, Puranas.</td></tr>
+<tr><td>Treated as the highest authority.</td><td>Valid only when it agrees with Shruti; adapts to time and place.</td></tr></table>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">2 marks</span><p>What are Upavedas? Name any four.</p></div><span class="sollbl">Model answer</span>
+<p>Upavedas are "subsidiary Vedas": applied sciences linked by tradition to the Vedas. The four are <b>Ayurveda</b> (medicine), <b>Dhanurveda</b> (archery/military science), <b>Gandharvaveda</b> (music and performing arts) and <b>Sthapatyaveda/Arthashastra</b> (architecture, economics and polity).</p>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">2 marks</span><p>Differentiate between Vidya and Kala with one example each.</p></div><span class="sollbl">Model answer</span>
+<p>A <b>Vidya</b> is a branch of systematic knowledge or theory, learnt mainly through study, e.g. <i>Vyakarana</i> (grammar) or <i>Jyotisha</i> (astronomy). A <b>Kala</b> is a practical art or skill, learnt mainly through practice, e.g. <i>nritya</i> (dance) or <i>alekhya</i> (painting). Tradition lists 14 or 18 Vidyas and 64 Kalas.</p>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">10 marks</span><p>Define Indian Knowledge Systems. Discuss its scope and significance, and describe the major sources of Indian knowledge.</p></div><span class="sollbl">Model answer</span>
+<ol class="steps">
+<li><b>Definition (1 mark):</b> IKS is the knowledge built up in India over thousands of years, covering facts, methods and practices, and carried in texts, oral tradition and community practice.</li>
+<li><b>Scope (2 marks):</b> science and mathematics, astronomy, medicine (Ayurveda, Siddha, Yoga), metallurgy, architecture and water management, agriculture, language and grammar (Panini), logic and philosophy (Darshanas), arts (64 Kalas), governance (Arthashastra), and tribal and folk knowledge.</li>
+<li><b>Significance (2 marks):</b> cultural identity; holistic, sustainable ways of living; leads for modern research (herbal medicine, climate-responsive buildings); protection of traditional knowledge (TKDL); a place in the curriculum under NEP 2020.</li>
+<li><b>Sources (5 marks):</b> Vedas (four, each with 4 layers); Upanishads; Vedangas (six); Smritis; Itihasas (Ramayana, Mahabharata); Puranas (18, with pancha-lakshana); technical Shastras (Ashtadhyayi, Arthashastra, Natyashastra, Charaka and Sushruta Samhitas); Buddhist, Jain and Tamil texts; oral and folk traditions.</li>
+</ol>
+<div class="tip">Draw a simple tree for the Vedas (Samhita → Brahmana → Aranyaka → Upanishad). It earns presentation marks.</div>
+<h2 id="m2">Module 2 – Science &amp; Technology in Ancient India</h2>
+<div class="tip">With 12 of the 30 lectures, this is the most heavily weighted module. Expect at least one long question from it.</div>
+<h3>2.1 Mathematics</h3>
+<table>
+<tr><th>Topic</th><th>What to write</th></tr>
+<tr><td><b>Zero (shunya)</b></td><td>Zero as a <i>number</i>, with rules for arithmetic, is first set out clearly in <b>Brahmagupta's Brahmasphutasiddhanta (628 CE)</b>: a + 0 = a, a − 0 = a, a × 0 = 0. An early written zero, a small circle, appears in the <b>Gwalior inscription (876 CE)</b>. The <b>Bakhshali manuscript</b> uses a dot for zero; the dating of its folios is debated.</td></tr>
+<tr><td><b>Decimal place-value system</b></td><td>Nine digits plus zero, where position gives value (units, tens, hundreds…). It developed in India, reached the Arab world (al-Khwarizmi, c. 825 CE) and then Europe (Fibonacci's <i>Liber Abaci</i>, 1202). This is why the digits are called <b>Hindu–Arabic numerals</b>.</td></tr>
+<tr><td><b>Aryabhata</b> (b. 476 CE)</td><td>Wrote the <b>Aryabhatiya (499 CE)</b> at Kusumapura (near Patna). π ≈ 62832/20000 = <b>3.1416</b>, which he called "approximate" (<i>asanna</i>). He gave a sine table (<i>jya</i>), held that the <b>Earth rotates on its axis</b>, and explained eclipses by the shadows of the Earth and Moon. India's first satellite (1975) was named after him.</td></tr>
+<tr><td><b>Brahmagupta</b> (598 – c. 668 CE)</td><td>Wrote the <b>Brahmasphutasiddhanta (628 CE)</b>. Rules for zero and for negative numbers ("debts") and positive numbers ("fortunes"). <b>Brahmagupta's formula</b> for the area of a cyclic quadrilateral: <span class="m">√[(s−a)(s−b)(s−c)(s−d)]</span>. Solutions of <i>varga-prakriti</i> (Pell-type) equations <span class="m">Nx² + 1 = y²</span>. He took 0/0 = 0, which is not accepted today.</td></tr>
+<tr><td>Other names (bonus)</td><td><b>Baudhayana Sulba Sutra</b>: altar geometry, a statement of the "Pythagorean" relation, √2 approximation. <b>Bhaskara II</b>: <i>Lilavati</i>, 1150 CE. <b>Madhava of Sangamagrama</b> (Kerala school, c. 14th c.): infinite series for π, sine and cosine.</td></tr>
+<tr><td><b>Vedic Mathematics</b></td><td>A book by <b>Bharati Krishna Tirtha</b>, published in <b>1965</b>, with <b>16 sutras and 13 sub-sutras</b> for fast mental arithmetic. The author said they came from the Vedas. Historians point out that these sutras are not found in the known Vedic texts, so treat it as a 20th-century system of mental mathematics.</td></tr>
+</table>
+<p><b>Worked examples (Vedic Maths):</b></p>
+<ul>
+<li><b>Ekadhikena Purvena</b> ("by one more than the previous"), for squaring numbers ending in 5: <span class="m">65² → 6 × 7 = 42 | 25 → 4225</span>.</li>
+<li><b>Nikhilam</b> ("all from 9 and the last from 10"), for numbers near a base: 97 × 96, base 100. The deficits are 3 and 4, so the left part is 97 − 4 = 93 and the right part is 3 × 4 = 12. Answer: <b>9312</b>.</li>
+<li><b>Urdhva-Tiryagbhyam</b> ("vertically and crosswise"), general multiplication: 23 × 41 → right digit 3×1 = 3; middle 2×1 + 3×4 = 14 (write 4, carry 1); left 2×4 + 1 = 9. Answer: <b>943</b>.</li>
+</ul>
+<h3>2.2 Astronomy &amp; space science</h3>
+<ul>
+<li><b>Vedanga Jyotisha</b> (Lagadha) is the oldest Indian astronomical text: a calendar for timing rituals. Its date is debated (usually placed in the 1st millennium BCE).</li>
+<li><b>Surya Siddhanta</b> is a classic astronomy text (siddhanta). Tradition gives it great antiquity; historians date the surviving version to roughly the <b>4th–5th century CE onwards</b>, with later revisions. It gives the <b>mean motions of planets</b>, methods for <b>eclipses</b>, a sine table and a <b>sidereal year of about 365.2588 days</b>, very close to the modern value of about 365.2564 days.</li>
+<li><b>Planetary motion:</b> geocentric models with epicycles (<i>manda</i> and <i>shighra</i> corrections) predicted planetary positions. Aryabhata said the Earth rotates daily. <b>Nilakantha Somayaji</b> (Tantrasangraha, c. 1500 CE) proposed a partly heliocentric model for the inner planets.</li>
+<li><b>Concept of time:</b> time is <b>cyclic</b>. One <b>Mahayuga = 4,320,000 years</b> = Krita (1,728,000) + Treta (1,296,000) + Dvapara (864,000) + Kali (432,000), in the ratio 4:3:2:1. A <b>Kalpa</b> (a "day of Brahma") is 1000 Mahayugas = 4.32 billion years. The calendar is <b>lunisolar</b>, with 27 <b>nakshatras</b> (lunar mansions) and <b>tithis</b> (lunar days). The Panchanga has 5 parts: tithi, vara, nakshatra, yoga, karana.</li>
+</ul>
+<h3>2.3 Metallurgy &amp; material science</h3>
+<table>
+<tr><th>Item</th><th>Key facts</th></tr>
+<tr><td><b>Iron Pillar of Delhi</b></td><td>In the Qutb complex, Mehrauli. Made c. <b>4th–5th century CE</b> (Gupta period; its inscription names a king "Chandra", usually identified as Chandragupta II). About <b>7.2 m tall and about 6 tonnes</b>. It has resisted rust for over 1,600 years, explained by its <b>high phosphorus content</b>. Phosphorus helps a thin, protective <b>passive film</b> (iron hydroxy-phosphate) form on the surface. It was built by <b>forge-welding</b> lumps of wrought iron.</td></tr>
+<tr><td><b>Wootz steel</b></td><td>High-carbon <b>crucible steel</b> (about 1.5% C) made in South India (Tamil Nadu, Karnataka, Telangana) from the late centuries BCE. Iron and carbon-rich material were sealed in clay crucibles and heated. It was exported and forged into the famous <b>"Damascus" swords</b>. The word comes from <i>ukku</i> (Kannada/Telugu) or <i>urukku</i> (Tamil).</td></tr>
+<tr><td><b>Zinc distillation</b></td><td>At <b>Zawar, Rajasthan</b>, zinc was produced by <b>downward distillation</b> (zinc boils at about 907 °C), on an industrial scale by the medieval period.</td></tr>
+<tr><td><b>Alloys &amp; Ayurvedic metals</b></td><td><b>Panchaloha</b> (five-metal) and <b>Ashtadhatu</b> (eight-metal) alloys for icons; <b>bronze/kansa</b> (Cu + Sn) for bell-metal; <b>brass/pital</b> (Cu + Zn). <b>Chola bronzes</b> were made by the <b>lost-wax (cire perdue)</b> casting process. In <b>Rasa Shastra</b>, the alchemical branch of Ayurveda, metals were purified (<i>shodhana</i>) and burnt to fine ash (<i>bhasma</i>), e.g. <i>loha bhasma</i> (iron), <i>swarna bhasma</i> (gold).</td></tr>
+</table>
+<div class="note">Note on bhasmas: modern studies have reported heavy metals in some poorly prepared products. Exam answers should mention quality control and testing.</div>
+<h3>2.4 Civil engineering, architecture &amp; water management</h3>
+<ul>
+<li><b>Harappan town planning</b> (mature phase c. 2600–1900 BCE): a <b>grid plan</b> with streets at right angles; a <b>citadel and lower town</b>; <b>standard baked bricks in the ratio 1:2:4</b>; <b>covered drains</b> and soak pits; the <b>Great Bath</b> at Mohenjo-daro; the <b>Lothal dockyard</b> (Gujarat); <b>Dholavira</b>'s water reservoirs (a UNESCO World Heritage Site since 2021).</li>
+<li><b>Temple architecture</b>, guided by texts such as the <i>Manasara</i>, <i>Mayamata</i> and <i>Samarangana Sutradhara</i> (attributed to King Bhoja, 11th c.):
+<table><tr><th>Style</th><th>Region</th><th>Features</th><th>Example</th></tr>
+<tr><td>Nagara</td><td>North India</td><td>Curvilinear <b>shikhara</b> over the sanctum; amalaka on top</td><td>Kandariya Mahadeva (Khajuraho); Sun Temple, Konark (13th c.)</td></tr>
+<tr><td>Dravida</td><td>South India</td><td>Pyramidal <b>vimana</b>; large <b>gopuram</b> gateways; enclosure walls</td><td>Brihadisvara Temple, Thanjavur (Rajaraja Chola I, c. 1010 CE)</td></tr>
+<tr><td>Vesara</td><td>Deccan</td><td>A blend of Nagara and Dravida; star-shaped plans</td><td>Chalukya and Hoysala temples (e.g. Belur, Halebidu)</td></tr></table>
+Other examples: the <b>Kailasa temple, Ellora</b> (8th c., carved from a single rock), and the <b>Kamakhya temple</b>, Assam ("Nilachal" style, rebuilt in the 16th century under the Koch kings).</li>
+<li><b>Water management:</b> <b>stepwells</b> (e.g. <b>Rani ki Vav</b>, Patan, 11th c., UNESCO site); the <b>Kallanai (Grand Anicut)</b> on the Kaveri, attributed to <b>Karikala Chola</b> (c. 2nd century CE) and still in use; <b>tank (eri) systems</b> of South India; the <b>Arthashastra</b> on irrigation; Ahom-era tanks in Assam (e.g. <b>Joysagar</b>, Sivasagar). Northeast examples: the <b>bamboo drip irrigation</b> of Meghalaya and <b>Zabo</b> farming in Nagaland.</li>
+</ul>
+<h3>Practice – Module 2</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Rules for arithmetic operations with zero were first clearly stated in:</p><div class="opts"><span>(a) Aryabhatiya</span><span>(b) Brahmasphutasiddhanta</span><span>(c) Surya Siddhanta</span><span>(d) Lilavati</span></div></div><span class="sollbl">Solution</span><div class="ans">(b) <span style="font-weight:400;color:var(--ink)">— Brahmagupta, 628 CE</span></div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Aryabhata's value of π is approximately:</p><div class="opts"><span>(a) 3.14</span><span>(b) 3.1416</span><span>(c) 22/7 exactly</span><span>(d) 3.16</span></div></div><span class="sollbl">Solution</span><div class="ans">(b) <span style="font-weight:400;color:var(--ink)">— 62832/20000 = 3.1416</span></div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>The Iron Pillar of Delhi resists corrosion mainly because of its high content of:</p><div class="opts"><span>(a) Chromium</span><span>(b) Nickel</span><span>(c) Phosphorus</span><span>(d) Carbon</span></div></div><span class="sollbl">Solution</span><div class="ans">(c) <span style="font-weight:400;color:var(--ink)">— phosphorus helps form a protective passive film</span></div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Wootz steel is a:</p><div class="opts"><span>(a) low-carbon wrought iron</span><span>(b) high-carbon crucible steel</span><span>(c) copper–tin alloy</span><span>(d) zinc alloy</span></div></div><span class="sollbl">Solution</span><div class="ans">(b) <span style="font-weight:400;color:var(--ink)">— high-carbon crucible steel from South India</span></div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Standard Harappan bricks have a length : breadth : thickness ratio of:</p><div class="opts"><span>(a) 1 : 2 : 3</span><span>(b) 4 : 2 : 1</span><span>(c) 3 : 2 : 1</span><span>(d) 2 : 2 : 1</span></div></div><span class="sollbl">Solution</span><div class="ans">(b) <span style="font-weight:400;color:var(--ink)">— 4:2:1, often written as 1:2:4 (thickness : breadth : length)</span></div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>The Dravida style of temple architecture is characterised by:</p><div class="opts"><span>(a) curvilinear shikhara</span><span>(b) pyramidal vimana and gopurams</span><span>(c) circular stupas</span><span>(d) onion domes</span></div></div><span class="sollbl">Solution</span><div class="ans">(b)</div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>How many years make one Mahayuga in the traditional Indian time scale?</p></div><span class="sollbl">Solution</span><div class="ans">4,320,000 years (Krita + Treta + Dvapara + Kali in the ratio 4:3:2:1)</div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Using Ekadhikena Purvena, find 85².</p></div><span class="sollbl">Solution</span><div class="ans">8 × 9 = 72, then append 25: <b>7225</b></div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Where was zinc produced by downward distillation in medieval India?</p></div><span class="sollbl">Solution</span><div class="ans">Zawar, Rajasthan</div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Name the ancient dam on the Kaveri attributed to Karikala Chola.</p></div><span class="sollbl">Solution</span><div class="ans">Kallanai (Grand Anicut)</div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">2 marks</span><p>Write two contributions each of Aryabhata and Brahmagupta.</p></div><span class="sollbl">Model answer</span>
+<ul><li><b>Aryabhata</b> (Aryabhatiya, 499 CE): (i) π ≈ 3.1416 and a sine (jya) table; (ii) the Earth rotates on its axis, and eclipses are caused by shadows, not by demons.</li>
+<li><b>Brahmagupta</b> (Brahmasphutasiddhanta, 628 CE): (i) rules for zero and for negative numbers; (ii) the formula for the area of a cyclic quadrilateral, and solutions of Pell-type equations.</li></ul>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">2 marks</span><p>Multiply 98 × 97 using the Nikhilam sutra. Show the steps.</p></div><span class="sollbl">Model answer</span>
+<ol class="steps"><li>Base = 100. Deficits: 98 → −2, 97 → −3.</li><li>Left part = 98 − 3 (or 97 − 2) = <b>95</b>.</li><li>Right part = (−2)(−3) = <b>06</b> (two digits, because the base 100 has two zeros).</li></ol><div class="ans">98 × 97 = 9506</div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">2 marks</span><p>What is the Surya Siddhanta? State two of its contents.</p></div><span class="sollbl">Model answer</span>
+<p>The Surya Siddhanta is a classical Sanskrit text of mathematical astronomy. Its surviving version is generally dated to around the 4th–5th century CE onwards, with later revisions. It contains (i) methods for computing the mean and true positions of the planets, and for eclipses; and (ii) a sine table and time units, including a sidereal year of about 365.2588 days, very close to the modern value.</p>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">10 marks</span><p>Describe the contributions of ancient India to mathematics, with special reference to zero, the decimal place-value system, Aryabhata and Brahmagupta.</p></div><span class="sollbl">Model answer</span>
+<ol class="steps">
+<li><b>Zero (2½ marks):</b> from a placeholder to a number. Brahmagupta (628 CE) gave its arithmetic rules. Early inscriptional zero: Gwalior, 876 CE. It made algebra and modern computation possible, including the binary 0/1 behind digital electronics.</li>
+<li><b>Decimal place value (2½ marks):</b> 10 symbols, value set by position. It spread through al-Khwarizmi (c. 825 CE) and Fibonacci (1202) as Hindu–Arabic numerals. It is far easier to calculate with than Roman numerals.</li>
+<li><b>Aryabhata (2½ marks):</b> Aryabhatiya (499 CE): π ≈ 3.1416, the sine table, the Earth's rotation, the cause of eclipses, and solutions of linear indeterminate equations (<i>kuttaka</i>).</li>
+<li><b>Brahmagupta (2½ marks):</b> rules for zero and negatives, the cyclic-quadrilateral formula, Pell-type equations (<i>varga-prakriti</i>), and interpolation.</li>
+</ol><div class="tip">For full marks, add one line on <b>Vedic Mathematics</b> (Bharati Krishna Tirtha, 1965; 16 sutras) or on <b>Madhava's infinite series</b>.</div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">10 marks</span><p>Discuss the achievements of ancient India in metallurgy and civil engineering, with suitable examples.</p></div><span class="sollbl">Model answer</span>
+<p><b>Metallurgy (5 marks)</b></p><ul>
+<li><b>Iron Pillar, Delhi</b> (c. 4th–5th c. CE): about 7.2 m and 6 t, forge-welded, rust-resistant because its high phosphorus forms a passive film.</li>
+<li><b>Wootz steel</b>: about 1.5% C crucible steel from South India, used for Damascus blades.</li>
+<li><b>Zinc distillation</b> at Zawar (downward distillation).</li>
+<li><b>Lost-wax casting</b> (Chola bronzes), and alloys such as panchaloha, kansa (bronze) and brass.</li>
+<li><b>Rasa Shastra</b>: metal bhasmas in Ayurveda.</li></ul>
+<p><b>Civil engineering (5 marks)</b></p><ul>
+<li><b>Harappan cities</b>: grid plan, 1:2:4 baked bricks, covered drains, the Great Bath, the Lothal dockyard, Dholavira's reservoirs.</li>
+<li><b>Temples</b>: Nagara, Dravida and Vesara styles. Brihadisvara (granite, c. 1010 CE); Kailasa, Ellora (cut from a single rock).</li>
+<li><b>Water systems</b>: Kallanai (Grand Anicut), stepwells (Rani ki Vav), tanks, Assam's Ahom tanks, and bamboo drip irrigation in Meghalaya.</li></ul>
+<h2 id="m3">Module 3 – Indian Philosophical &amp; Ethical Systems</h2>
+<h3>3.1 Schools of Indian philosophy (Darshanas)</h3>
+<p>The <b>Astika</b> schools accept the authority of the Vedas. There are six, usually studied in three pairs: <b>Nyaya–Vaisheshika, Samkhya–Yoga, Mimamsa–Vedanta</b>. The <b>Nastika</b> schools do not accept Vedic authority: <b>Charvaka</b> (materialism), <b>Buddhism</b> and <b>Jainism</b>.</p>
+<table>
+<tr><th>School</th><th>Founder / text</th><th>Core idea</th></tr>
+<tr><td><b>Nyaya</b></td><td>Gautama (Akshapada) – <i>Nyaya Sutra</i></td><td><b>Logic and the means of valid knowledge.</b> 4 <b>pramanas</b>: <i>pratyaksha</i> (perception), <i>anumana</i> (inference), <i>upamana</i> (comparison), <i>shabda</i> (reliable testimony). A <b>5-step argument</b>: pratijna (claim), hetu (reason), udaharana (example), upanaya (application), nigamana (conclusion).</td></tr>
+<tr><td><b>Vaisheshika</b></td><td>Kanada – <i>Vaisheshika Sutra</i></td><td><b>Atomism</b>: matter is made of indivisible, eternal <b>paramanus</b>. Six <b>padarthas</b> (categories): dravya (substance), guna (quality), karma (motion), samanya (generality), vishesha (particularity), samavaya (inherence). Abhava (non-existence) was added later.</td></tr>
+<tr><td><b>Samkhya</b></td><td>Kapila – (<i>Samkhya Karika</i> of Ishvarakrishna)</td><td><b>Dualism</b> of <b>Purusha</b> (consciousness) and <b>Prakriti</b> (matter). Prakriti has 3 <b>gunas</b>: <i>sattva</i> (balance), <i>rajas</i> (activity), <i>tamas</i> (inertia). <b>25 tattvas</b>. <b>Satkaryavada</b>: the effect already exists in its cause.</td></tr>
+<tr><td><b>Yoga</b></td><td>Patanjali – <i>Yoga Sutras</i></td><td>"<i>Yogas chitta-vritti-nirodhah</i>": yoga is the stilling of the fluctuations of the mind. <b>Ashtanga (8 limbs)</b>: yama, niyama, asana, pranayama, pratyahara, dharana, dhyana, samadhi. It accepts Samkhya's metaphysics and adds Ishvara.</td></tr>
+<tr><td><b>Mimamsa</b></td><td>Jaimini – <i>Mimamsa Sutra</i></td><td>Interpreting the Vedic injunctions and ritual action (karma-kanda).</td></tr>
+<tr><td><b>Vedanta</b></td><td>Badarayana – <i>Brahma Sutra</i></td><td>Based on the Upanishads, Brahma Sutra and Bhagavad Gita (<i>prasthana-traya</i>). Sub-schools: <b>Advaita</b> (non-dualism) – Adi Shankaracharya (c. 8th c.); <b>Vishishtadvaita</b> (qualified non-dualism) – Ramanuja (11th–12th c.); <b>Dvaita</b> (dualism) – Madhvacharya (13th c.).</td></tr>
+</table>
+<div class="tip">Classic Nyaya example: (1) The hill has fire. (2) Because it has smoke. (3) Wherever there is smoke there is fire, as in a kitchen. (4) This hill has smoke. (5) Therefore the hill has fire.</div>
+<h3>3.2 Dharma, Karma and sustainable living</h3>
+<ul>
+<li><b>Dharma</b> (from <i>dhṛ</i>, "to hold or sustain") is that which sustains individuals and society: duty, right conduct, cosmic order (<i>ṛta</i>). <i>Svadharma</i> is one's own duty in one's role.</li>
+<li><b>Purusharthas</b> (4 goals of life): <b>Dharma</b> (righteousness), <b>Artha</b> (wealth), <b>Kama</b> (desire and enjoyment), <b>Moksha</b> (liberation). Artha and Kama should be pursued within Dharma.</li>
+<li><b>Karma</b>: every action has consequences. Its types are <i>sanchita</i> (accumulated), <i>prarabdha</i> (now bearing fruit) and <i>kriyamana/agami</i> (being created now). <b>Nishkama karma</b> (Bhagavad Gita 2.47): do your duty without attachment to the results.</li>
+<li><b>Sustainable living:</b> the Earth as mother, "<i>Mata bhumih putro aham prithivyah</i>" (Prithvi Sukta, Atharva Veda 12.1). The Isha Upanishad's "<i>tena tyaktena bhunjitha</i>": enjoy through restraint and do not covet. <b>Aparigraha</b> (non-possessiveness). <b>Sacred groves</b> (e.g. Mawphlang, Meghalaya). The <b>Bishnoi</b> community's tree protection (Khejarli, 1730). India's present-day <b>Mission LiFE</b> (Lifestyle for Environment) draws on these ideas.</li>
+</ul>
+<h3>3.3 Ethics in science &amp; technology: an Indian perspective</h3>
+<ul>
+<li><b>Ahimsa</b> (non-harm): design and research should minimise harm to people, animals and nature.</li>
+<li><b>Satya</b> (truthfulness): honest data, no plagiarism or falsification.</li>
+<li><b>Lokasangraha</b> (welfare of the world, Gita 3.20) and <b>Sarve bhavantu sukhinah</b> ("may all be happy"): technology should serve everyone.</li>
+<li><b>Vasudhaiva Kutumbakam</b> (the world is one family, from the Maha Upanishad): global responsibility, e.g. climate and AI ethics.</li>
+<li><b>Aparigraha</b>: avoid over-consumption and e-waste; design for durability and reuse.</li>
+<li><b>Professional codes:</b> e.g. the physician's code of conduct in the <i>Charaka Samhita</i>.</li>
+</ul>
+<h3>Practice – Module 3</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>The atomic theory (paramanu) is associated with which school?</p><div class="opts"><span>(a) Nyaya</span><span>(b) Vaisheshika</span><span>(c) Samkhya</span><span>(d) Mimamsa</span></div></div><span class="sollbl">Solution</span><div class="ans">(b) <span style="font-weight:400;color:var(--ink)">— Vaisheshika, founded by Kanada</span></div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>The Yoga Sutras were composed by:</p><div class="opts"><span>(a) Kapila</span><span>(b) Gautama</span><span>(c) Patanjali</span><span>(d) Jaimini</span></div></div><span class="sollbl">Solution</span><div class="ans">(c)</div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Purusha and Prakriti are the two basic realities in:</p><div class="opts"><span>(a) Samkhya</span><span>(b) Nyaya</span><span>(c) Charvaka</span><span>(d) Advaita</span></div></div><span class="sollbl">Solution</span><div class="ans">(a) <span style="font-weight:400;color:var(--ink)">— Samkhya dualism</span></div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Which is NOT one of the four pramanas of Nyaya?</p><div class="opts"><span>(a) Pratyaksha</span><span>(b) Anumana</span><span>(c) Upamana</span><span>(d) Samavaya</span></div></div><span class="sollbl">Solution</span><div class="ans">(d) <span style="font-weight:400;color:var(--ink)">— samavaya (inherence) is a Vaisheshika padartha</span></div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Name the four Purusharthas.</p></div><span class="sollbl">Solution</span><div class="ans">Dharma, Artha, Kama, Moksha</div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Who is the chief exponent of Advaita Vedanta?</p></div><span class="sollbl">Solution</span><div class="ans">Adi Shankaracharya</div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Name the three gunas of Prakriti.</p></div><span class="sollbl">Solution</span><div class="ans">Sattva, Rajas, Tamas</div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Which of these is a Nastika (heterodox) school?</p><div class="opts"><span>(a) Yoga</span><span>(b) Mimamsa</span><span>(c) Jainism</span><span>(d) Vedanta</span></div></div><span class="sollbl">Solution</span><div class="ans">(c) <span style="font-weight:400;color:var(--ink)">— Jainism, Buddhism and Charvaka are nastika</span></div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">2 marks</span><p>Write the five steps of the Nyaya syllogism with an example.</p></div><span class="sollbl">Model answer</span>
+<p><b>Pratijna</b> (claim): the hill has fire. <b>Hetu</b> (reason): because it has smoke. <b>Udaharana</b> (example): wherever there is smoke there is fire, as in a kitchen. <b>Upanaya</b> (application): this hill has smoke. <b>Nigamana</b> (conclusion): therefore the hill has fire.</p>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">2 marks</span><p>Explain the concept of Karma and Nishkama Karma.</p></div><span class="sollbl">Model answer</span>
+<p><b>Karma</b> is the principle that every intentional action produces results that come back to the doer, in this life or later. Its types are sanchita, prarabdha and kriyamana. <b>Nishkama Karma</b> (Bhagavad Gita 2.47) means doing one's duty sincerely without attachment to its fruits. This brings equanimity, and for an engineer it means doing quality work without cutting ethical corners for reward.</p>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">2 marks</span><p>Name the eight limbs of Ashtanga Yoga.</p></div><span class="sollbl">Model answer</span>
+<p>Yama, Niyama, Asana, Pranayama, Pratyahara, Dharana, Dhyana, Samadhi.</p>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">10 marks</span><p>Give an account of any four schools of Indian philosophy, stating their founders and key concepts.</p></div><span class="sollbl">Model answer</span>
+<p>Write about 2½ marks per school, using the table above:</p><ol class="steps">
+<li><b>Nyaya</b> (Gautama): logic, the 4 pramanas, the 5-step syllogism.</li>
+<li><b>Vaisheshika</b> (Kanada): paramanu atomism, the 6 padarthas.</li>
+<li><b>Samkhya</b> (Kapila): Purusha–Prakriti dualism, the 3 gunas, 25 tattvas, satkaryavada.</li>
+<li><b>Yoga</b> (Patanjali): chitta-vritti-nirodha, the 8 limbs; practical psychology and meditation.</li>
+<li><i>(or)</i> <b>Vedanta</b> (Badarayana): Brahman–Atman; Advaita (Shankara), Vishishtadvaita (Ramanuja), Dvaita (Madhva).</li>
+</ol><div class="tip">Open with one line on Astika vs Nastika and the three pairs. Close with a comparison table.</div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">10 marks</span><p>Explain the concepts of Dharma and Karma. How can Indian ethical ideas guide sustainable living and ethics in science and technology?</p></div><span class="sollbl">Model answer</span>
+<ol class="steps">
+<li><b>Dharma (2 marks):</b> from <i>dhṛ</i>, "that which sustains"; duty, righteousness, social and cosmic order; the four Purusharthas.</li>
+<li><b>Karma (2 marks):</b> action and its consequence; the three types; Nishkama karma (Gita 2.47).</li>
+<li><b>Sustainable living (3 marks):</b> Prithvi Sukta (Earth as mother); Isha Upanishad (restrained use); aparigraha; sacred groves; the Bishnoi; Mission LiFE.</li>
+<li><b>Ethics in S&amp;T (3 marks):</b> ahimsa (safe, non-harmful technology), satya (research integrity), lokasangraha and Vasudhaiva Kutumbakam (technology for all, global responsibility), aparigraha (reduce e-waste). Give one modern example, e.g. responsible AI or green electronics.</li>
+</ol>
+<h2 id="m4">Module 4 – Traditional Medicine &amp; Wellness Systems</h2>
+<h3>4.1 Ayurveda ("knowledge of life")</h3>
+<ul>
+<li><b>Brihat Trayi</b> (the great three texts): <b>Charaka Samhita</b> (internal medicine, <i>kaya-chikitsa</i>); <b>Sushruta Samhita</b> (surgery: plastic surgery of the nose, cataract couching, over a hundred surgical instruments; Sushruta is often called the "father of surgery"); <b>Ashtanga Hridaya</b> (Vagbhata).</li>
+<li><b>Pancha Mahabhuta:</b> earth, water, fire, air, space make up both the body and the universe.</li>
+<li><b>Tridosha:</b> <b>Vata</b> (air + space: movement), <b>Pitta</b> (fire + water: metabolism), <b>Kapha</b> (earth + water: structure and lubrication). Health means the doshas are in balance.</li>
+<li>The body also has <b>7 dhatus</b> (tissues), <b>agni</b> (digestive fire) and <b>malas</b> (wastes).</li>
+<li><b>Definition of health</b> (Sushruta): a person is healthy (<i>svastha</i>) when the doshas, agni and dhatus are balanced, wastes are eliminated properly, and the soul, senses and mind are content.</li>
+<li><b>Ashtanga Ayurveda</b> (8 branches): Kaya-chikitsa (medicine), Kaumarabhritya (paediatrics), Graha (psychiatry), Shalakya (ENT and eye), Shalya (surgery), Agada (toxicology), Rasayana (rejuvenation/geriatrics), Vajikarana (reproductive health).</li>
+<li><b>Prevention first:</b> <b>Dinacharya</b> (daily routine), <b>Ritucharya</b> (seasonal routine), good diet and sleep.</li>
+<li><b>Panchakarma</b> (5 purification therapies): Vamana (emesis), Virechana (purgation), Basti (medicated enema), Nasya (nasal medication), Raktamokshana (blood-letting).</li>
+</ul>
+<h3>4.2 Yoga</h3>
+<p>Patanjali's Ashtanga Yoga (see Module 3). It combines body (asana), breath (pranayama) and mind (dhyana) for holistic health. The UN declared <b>21 June</b> the <b>International Day of Yoga</b> (resolution of December 2014; first observed in 2015).</p>
+<h3>4.3 Siddha</h3>
+<ul>
+<li>A traditional system of <b>Tamil Nadu</b>, attributed to the <b>18 Siddhars</b>, with <b>Agastya</b> regarded as the founder.</li>
+<li>It uses three humours (<i>vatham, pitham, kabam</i>), like Ayurveda's tridosha, and relies heavily on <b>herbo-mineral</b> medicines.</li>
+<li>Diagnosis is by <b>Envagai Thervu</b> (eight-fold examination), which includes the pulse (<i>naadi</i>), tongue, eyes and urine.</li>
+<li>Other AYUSH systems: <b>Unani</b>, <b>Sowa-Rigpa</b> (the Amchi system of the Himalayas) and <b>Homoeopathy</b>, which is of European origin.</li>
+</ul>
+<h3>4.4 Holistic health &amp; relevance in modern healthcare</h3>
+<ul>
+<li><b>Holistic</b> means treating body, mind and lifestyle together. It stresses prevention, diet, routine and personalised care according to one's <i>prakriti</i> (constitution).</li>
+<li><b>Ministry of AYUSH</b> (Ayurveda, Yoga &amp; Naturopathy, Unani, Siddha, Sowa-Rigpa, Homoeopathy), set up as a ministry in <b>2014</b>.</li>
+<li>The <b>WHO Global Centre for Traditional Medicine</b> is in Jamnagar, Gujarat (agreement signed in 2022).</li>
+<li><b>Modern drugs from traditional plants:</b> <b>reserpine</b> from <i>Rauwolfia serpentina</i> (sarpagandha), used for hypertension. There is continuing research on turmeric (curcumin), ashwagandha and others.</li>
+<li><b>Integrative care:</b> yoga for lifestyle diseases and stress.</li>
+<li><b>Limits:</b> clinical evidence is still needed, products need standardisation and quality testing (heavy metals in some preparations), and there are risks if traditional medicine replaces essential treatment.</li>
+</ul>
+<h3>Practice – Module 4</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>The Sushruta Samhita is mainly known for its contribution to:</p><div class="opts"><span>(a) Internal medicine</span><span>(b) Surgery</span><span>(c) Astronomy</span><span>(d) Grammar</span></div></div><span class="sollbl">Solution</span><div class="ans">(b) <span style="font-weight:400;color:var(--ink)">— surgery, including plastic surgery of the nose</span></div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Which dosha is formed from fire and water?</p><div class="opts"><span>(a) Vata</span><span>(b) Pitta</span><span>(c) Kapha</span><span>(d) Ojas</span></div></div><span class="sollbl">Solution</span><div class="ans">(b) <span style="font-weight:400;color:var(--ink)">— Pitta governs metabolism</span></div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>The Siddha system of medicine is mainly practised in:</p><div class="opts"><span>(a) Kerala</span><span>(b) Tamil Nadu</span><span>(c) Assam</span><span>(d) Punjab</span></div></div><span class="sollbl">Solution</span><div class="ans">(b)</div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Name the Brihat Trayi of Ayurveda.</p></div><span class="sollbl">Solution</span><div class="ans">Charaka Samhita, Sushruta Samhita, Ashtanga Hridaya</div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>On which date is International Day of Yoga observed?</p></div><span class="sollbl">Solution</span><div class="ans">21 June</div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Which of the following is NOT one of the Panchakarma procedures?</p><div class="opts"><span>(a) Vamana</span><span>(b) Basti</span><span>(c) Nasya</span><span>(d) Pranayama</span></div></div><span class="sollbl">Solution</span><div class="ans">(d) <span style="font-weight:400;color:var(--ink)">— pranayama is a limb of Yoga</span></div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Which antihypertensive drug came from <i>Rauwolfia serpentina</i> (sarpagandha)?</p></div><span class="sollbl">Solution</span><div class="ans">Reserpine</div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>What do the letters AYUSH stand for?</p></div><span class="sollbl">Solution</span><div class="ans">Ayurveda, Yoga &amp; Naturopathy, Unani, Siddha (and Sowa-Rigpa), Homoeopathy</div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">2 marks</span><p>Explain the Tridosha theory of Ayurveda.</p></div><span class="sollbl">Model answer</span>
+<p>Ayurveda says the body is governed by three functional principles formed from the five elements. <b>Vata</b> (air + space) controls movement, breathing and the nerves. <b>Pitta</b> (fire + water) controls digestion, metabolism and body heat. <b>Kapha</b> (earth + water) gives structure, stability and lubrication. When they are in balance there is health; imbalance causes disease. Each person's unique proportion is their <i>prakriti</i>.</p>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">2 marks</span><p>What is meant by holistic health? Give two traditional practices that promote it.</p></div><span class="sollbl">Model answer</span>
+<p>Holistic health treats a person as a whole, body, mind, senses and lifestyle together, rather than treating only the diseased part, and it puts prevention first. Two practices: <b>Dinacharya/Ritucharya</b> (daily and seasonal routines of diet, sleep and hygiene) and <b>Yoga</b> (asana, pranayama, meditation).</p>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">10 marks</span><p>Describe the foundations of Ayurveda, Yoga and Siddha. Discuss the relevance of traditional medicine in modern healthcare.</p></div><span class="sollbl">Model answer</span>
+<ol class="steps">
+<li><b>Ayurveda (3 marks):</b> Brihat Trayi; pancha mahabhuta; tridosha; dhatus, agni, mala; Sushruta's definition of health; the 8 branches; Panchakarma.</li>
+<li><b>Yoga (2 marks):</b> Patanjali's definition and the 8 limbs; physical and mental benefits; International Day of Yoga.</li>
+<li><b>Siddha (2 marks):</b> Tamil tradition (18 Siddhars, Agastya); three humours; herbo-mineral drugs; the eight-fold examination.</li>
+<li><b>Relevance (3 marks):</b> prevention and lifestyle diseases, integrative care, drug discovery (reserpine), the Ministry of AYUSH (2014), the WHO GCTM at Jamnagar, wellness tourism. <i>Balance:</i> the need for clinical trials, standardisation and safety testing.</li>
+</ol>
+<h2 id="m5">Module 5 – IKS in Contemporary Applications</h2>
+<h3>5.1 Revival of traditional knowledge in modern science &amp; engineering</h3>
+<ul>
+<li><b>Linguistics &amp; computing:</b> Panini's Ashtadhyayi is a compact, rule-based (generative) grammar of about 4,000 sutras. It is often compared with formal grammars in computer science; the name "Panini–Backus form" was proposed for BNF notation.</li>
+<li><b>Materials:</b> the Iron Pillar's phosphorus-based corrosion resistance is studied for weathering steels. Studies of wootz steel's microstructure have reported carbon nanotube-like structures in Damascus blades.</li>
+<li><b>Architecture:</b> climate-responsive design such as courtyards, jaalis (lattice screens), thick walls and stepwell-style rainwater harvesting.</li>
+<li><b>Agriculture &amp; water:</b> revived tanks and johads; bamboo drip irrigation; organic and natural farming methods.</li>
+<li><b>Health:</b> standardised Ayurvedic formulations; yoga in stress-management programmes.</li>
+</ul>
+<h3>5.2 Case studies</h3>
+<table>
+<tr><th>Case</th><th>Traditional idea</th><th>Modern application</th><th>Points to note</th></tr>
+<tr><td><b>Panchakarma in wellness technology</b></td><td>Five detoxifying and purifying therapies of Ayurveda</td><td>Wellness and medical tourism centres; digital records of patient constitution (<i>prakriti</i>); sensor-based pulse (<i>nadi</i>) devices; apps for diet and routine; automated oil-massage and steam equipment</td><td>Needs clinical validation, trained practitioners and hygiene standards</td></tr>
+<tr><td><b>Vastu in architecture</b></td><td>Vastu Shastra: site orientation, the <i>Vastu-purusha-mandala</i> grid, placing rooms according to the directions</td><td>Orienting buildings for sunlight and cross-ventilation (e.g. openings to the east for morning light), central open courtyards (<i>brahmasthana</i>), daylighting, energy-efficient homes</td><td>The climatic and functional principles match green-building practice; some other claims are matters of belief and have not been tested scientifically</td></tr>
+<tr><td><b>Protecting traditional knowledge (TKDL)</b></td><td>Medicinal uses of turmeric, neem and basmati are long-known community knowledge</td><td>A <b>US patent</b> on turmeric for wound healing was <b>revoked in 1997</b> after CSIR showed prior art. A European patent on neem was later revoked. This led to CSIR's <b>Traditional Knowledge Digital Library (TKDL, 2001)</b>.</td><td>Shows how documentation prevents bio-piracy</td></tr>
+</table>
+<h3>5.3 Government initiatives</h3>
+<ul>
+<li><b>National Education Policy 2020</b> (approved 29 July 2020) calls for Indian knowledge, languages and culture to be included in the curriculum at every level, taught in a scientific way.</li>
+<li>The <b>IKS Division</b> of the Ministry of Education, set up in <b>2020</b> and housed at <b>AICTE</b>, New Delhi, promotes research, courses, internships and funding in IKS.</li>
+<li>The <b>AICTE Model Curriculum</b> includes an IKS course for engineering programmes; that is why this course is in your semester. The online IKS portal is iksindia.org.</li>
+<li>Related initiatives: <b>NPTEL/SWAYAM</b> IKS courses; the <b>National Mission for Manuscripts</b> (2003); <b>TKDL</b> (CSIR, 2001); the <b>Ministry of AYUSH</b> (2014); the <b>Digital Library of India</b>.</li>
+</ul>
+<h3>Practice – Module 5</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>The IKS Division of the Ministry of Education is housed at:</p><div class="opts"><span>(a) UGC</span><span>(b) AICTE</span><span>(c) NCERT</span><span>(d) ICHR</span></div></div><span class="sollbl">Solution</span><div class="ans">(b) <span style="font-weight:400;color:var(--ink)">— AICTE, New Delhi</span></div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>NEP 2020 was approved by the Union Cabinet in:</p><div class="opts"><span>(a) 2019</span><span>(b) 2020</span><span>(c) 2021</span><span>(d) 2022</span></div></div><span class="sollbl">Solution</span><div class="ans">(b) <span style="font-weight:400;color:var(--ink)">— 29 July 2020</span></div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Expand TKDL.</p></div><span class="sollbl">Solution</span><div class="ans">Traditional Knowledge Digital Library (CSIR, 2001)</div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>The US patent on the wound-healing use of turmeric was revoked in:</p><div class="opts"><span>(a) 1997</span><span>(b) 2005</span><span>(c) 2010</span><span>(d) 2015</span></div></div><span class="sollbl">Solution</span><div class="ans">(a)</div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>What is the central open space of a house called in Vastu?</p></div><span class="sollbl">Solution</span><div class="ans">Brahmasthana</div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Which ancient grammar is often compared with formal grammars used in computer science?</p><div class="opts"><span>(a) Panini's Ashtadhyayi</span><span>(b) Bharata's Natyashastra</span><span>(c) Kautilya's Arthashastra</span><span>(d) Vatsyayana's Kamasutra</span></div></div><span class="sollbl">Solution</span><div class="ans">(a)</div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Name one online platform for IKS courses mentioned in the syllabus.</p></div><span class="sollbl">Solution</span><div class="ans">NPTEL / SWAYAM (also the AICTE-IKS portal, iksindia.org)</div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">1 mark</span><p>Which Vastu principle best matches modern green-building practice?</p><div class="opts"><span>(a) colour of the main door</span><span>(b) orientation for sunlight and cross-ventilation</span><span>(c) lucky dates for construction</span><span>(d) placing of idols</span></div></div><span class="sollbl">Solution</span><div class="ans">(b)</div>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">2 marks</span><p>List any four government initiatives for the promotion of IKS.</p></div><span class="sollbl">Model answer</span>
+<p>(1) NEP 2020's emphasis on IKS; (2) the IKS Division of the Ministry of Education at AICTE (2020); (3) the AICTE model curriculum with an IKS course, and NPTEL/SWAYAM courses; (4) the Traditional Knowledge Digital Library (CSIR, 2001). Others: the National Mission for Manuscripts and the Ministry of AYUSH.</p>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">2 marks</span><p>How is Vastu Shastra relevant to modern architecture?</p></div><span class="sollbl">Model answer</span>
+<p>Vastu's climatic principles fit modern sustainable design: orienting the building to the sun, cross-ventilation, a central open courtyard (brahmasthana) for light and air, and placing heavy, heat-gaining rooms suitably. These reduce energy use. Claims that go beyond such functional effects remain matters of belief.</p>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">10 marks</span><p>Discuss the revival of Indian Knowledge Systems in contemporary science and engineering, with case studies, and the role of government initiatives such as NEP 2020 and the IKS Division.</p></div><span class="sollbl">Model answer</span>
+<ol class="steps">
+<li><b>Introduction (1 mark):</b> why revive IKS: sustainability, innovation, identity, protection of traditional knowledge.</li>
+<li><b>Examples of revival (3 marks):</b> Panini and formal grammars; Iron Pillar and wootz research; climate-responsive architecture; water harvesting (stepwells, tanks, bamboo drip); yoga and Ayurveda in wellness.</li>
+<li><b>Case studies (3 marks):</b> Panchakarma in wellness technology; Vastu in architecture; turmeric/neem and TKDL. Use the table format.</li>
+<li><b>Government initiatives (3 marks):</b> NEP 2020; the IKS Division at AICTE (2020); the AICTE IKS course; NPTEL/SWAYAM; TKDL; the National Mission for Manuscripts; the Ministry of AYUSH.</li>
+<li><b>Conclusion:</b> combine traditional knowledge with modern evidence-based science.</li>
+</ol>
+<h2 id="paper">Full 50-mark practice paper</h2>
+<div class="warn">This is an <b>original practice paper, not an ASTU past paper</b>. It follows the assumed pattern: Q1 10 × 1, Q2 5 × 2 (choice from 7), and any 3 of Q3–Q7 × 10. Time: 2 hours. Full marks: 50.</div>
+<div class="qbox"><span class="lbl">Q1</span><span class="marks">10 × 1 = 10 marks</span><p>Answer all questions.</p>
+<p>(a) The Vedanga dealing with phonetics is ______.</p>
+<p>(b) Who wrote the Aryabhatiya, and in which year?</p>
+<p>(c) The Iron Pillar of Delhi belongs to which period?</p>
+<p>(d) Name the founder of the Vaisheshika school.</p>
+<p>(e) Which text says "Yogas chitta-vritti-nirodhah"?</p>
+<p>(f) The three doshas of Ayurveda are ______.</p>
+<p>(g) In which year was NEP 2020 approved?</p>
+<p>(h) The Dravida temple gateway tower is called a ______.</p>
+<p>(i) How many Kalas are traditionally listed?</p>
+<p>(j) Find 75² by the Ekadhikena Purvena method.</p></div>
+<div class="qbox"><span class="lbl">Q2</span><span class="marks">5 × 2 = 10 marks</span><p>Answer any five.</p>
+<p>(a) Distinguish between Shruti and Smriti.</p>
+<p>(b) Write two features of Harappan town planning.</p>
+<p>(c) What is Wootz steel?</p>
+<p>(d) Name the four pramanas of the Nyaya school.</p>
+<p>(e) State the meaning of Nishkama Karma.</p>
+<p>(f) Name the five Panchakarma therapies.</p>
+<p>(g) What is TKDL and why was it created?</p></div>
+<div class="qbox"><span class="lbl">Q3–Q7</span><span class="marks">3 × 10 = 30 marks</span><p>Answer any three.</p>
+<p><b>Q3.</b> Define IKS. Explain the classification of knowledge into Vidyas and Kalas, and describe the 14 Vidyas.</p>
+<p><b>Q4.</b> (a) Describe the contributions of Aryabhata and Brahmagupta. (6) (b) Multiply 96 × 93 using the Nikhilam sutra. (4)</p>
+<p><b>Q5.</b> Write notes on (a) the Surya Siddhanta and the Indian concept of time, and (b) temple architecture styles of India. (5 + 5)</p>
+<p><b>Q6.</b> Compare the Samkhya and Yoga schools. How do the Indian ideas of Dharma and Aparigraha guide ethics in technology?</p>
+<p><b>Q7.</b> Explain the foundations of Ayurveda and Siddha. Discuss the relevance of traditional medicine, and of Vastu, in contemporary life, with case studies.</p></div>
+
+<h2 id="key">Practice paper – answer key</h2>
+<table>
+<tr><th>Q1</th><th>Answer</th></tr>
+<tr><td>(a)</td><td>Shiksha</td></tr>
+<tr><td>(b)</td><td>Aryabhata, 499 CE</td></tr>
+<tr><td>(c)</td><td>Gupta period, c. 4th–5th century CE</td></tr>
+<tr><td>(d)</td><td>Kanada</td></tr>
+<tr><td>(e)</td><td>Patanjali's Yoga Sutras</td></tr>
+<tr><td>(f)</td><td>Vata, Pitta, Kapha</td></tr>
+<tr><td>(g)</td><td>2020 (29 July)</td></tr>
+<tr><td>(h)</td><td>Gopuram</td></tr>
+<tr><td>(i)</td><td>64</td></tr>
+<tr><td>(j)</td><td>7 × 8 = 56, then append 25: <b>5625</b></td></tr>
+</table>
+<p><b>Q2 (2 marks each, about 40–50 words):</b></p>
+<ul>
+<li>(a) Shruti is heard or revealed (the Vedas); Smriti is remembered and of human authorship (Dharmashastras, Itihasas, Puranas). Shruti carries more authority.</li>
+<li>(b) Any two: grid layout; 1:2:4 baked bricks; covered drains; citadel and lower town; Great Bath.</li>
+<li>(c) High-carbon (about 1.5% C) crucible steel from South India, used for Damascus swords.</li>
+<li>(d) Pratyaksha, Anumana, Upamana, Shabda.</li>
+<li>(e) Action done as duty without attachment to its results (Gita 2.47).</li>
+<li>(f) Vamana, Virechana, Basti, Nasya, Raktamokshana.</li>
+<li>(g) The Traditional Knowledge Digital Library (CSIR, 2001). It documents traditional knowledge to prevent wrongful patents (bio-piracy), as in the turmeric and neem cases.</li>
+</ul>
+<p><b>Q3–Q7 (marking outline):</b></p>
+<ul>
+<li><b>Q3:</b> Definition (2) + Vidya vs Kala (2) + the 14 Vidyas: 4 + 6 + Purana, Nyaya, Mimamsa, Dharmashastra (4) + Upavedas, 18 Vidyasthanas and 64 Kalas examples (2). See Module 1.</li>
+<li><b>Q4(a):</b> See the Module 2 long answer. <b>Q4(b):</b> deficits 4 and 7; 96 − 7 = 89; 4 × 7 = 28 → <b>8928</b>.</li>
+<li><b>Q5:</b> (a) Surya Siddhanta: dating, planetary positions, eclipses, sidereal year; Mahayuga = 4.32 million years, Kalpa, the yugas in the ratio 4:3:2:1, lunisolar calendar and nakshatras. (b) Nagara, Dravida and Vesara, with features and examples, plus the texts (Manasara, Mayamata).</li>
+<li><b>Q6:</b> Samkhya is theory (Purusha–Prakriti, gunas, 25 tattvas); Yoga is practice (Samkhya metaphysics plus Ishvara and the 8 limbs). Ethics: Dharma as duty to society, aparigraha against over-consumption and e-waste, plus ahimsa and satya in research.</li>
+<li><b>Q7:</b> See the Module 4 long answer, plus the Vastu and Panchakarma case studies from Module 5.</li>
+</ul>
+<h2 id="lastnight">Last-night revision table</h2>
+<table>
+<tr><th>Topic</th><th>Must-remember facts</th></tr>
+<tr><td>Vedas</td><td>Rig, Sama, Yajur, Atharva · Samhita → Brahmana → Aranyaka → Upanishad</td></tr>
+<tr><td>Vedangas (6)</td><td>Shiksha, Vyakarana, Chandas, Nirukta, Jyotisha, Kalpa</td></tr>
+<tr><td>Vidyas / Kalas</td><td>14 Vidyas (18 with the 4 Upavedas) · 64 Kalas · Para/Apara vidya (Mundaka Upanishad)</td></tr>
+<tr><td>Puranas</td><td>18 Mahapuranas · pancha-lakshana: sarga, pratisarga, vamsha, manvantara, vamshanucharita</td></tr>
+<tr><td>Zero &amp; decimal</td><td>Brahmagupta 628 CE (rules) · Gwalior 876 CE (inscription) · al-Khwarizmi → Fibonacci 1202</td></tr>
+<tr><td>Aryabhata</td><td>b. 476 · Aryabhatiya 499 CE · π ≈ 3.1416 · Earth rotates · sine table · eclipses</td></tr>
+<tr><td>Brahmagupta</td><td>Brahmasphutasiddhanta 628 CE · zero and negatives · cyclic quadrilateral · Pell equation</td></tr>
+<tr><td>Vedic Maths</td><td>Bharati Krishna Tirtha, 1965 · 16 sutras + 13 sub-sutras · Ekadhikena, Nikhilam, Urdhva-Tiryak</td></tr>
+<tr><td>Astronomy</td><td>Vedanga Jyotisha (oldest) · Surya Siddhanta (sidereal year ≈ 365.2588 d) · Mahayuga 4.32 million yr · Kalpa 4.32 billion yr · 27 nakshatras</td></tr>
+<tr><td>Iron Pillar</td><td>Mehrauli · c. 4th–5th c. CE (Gupta, "Chandra") · about 7.2 m, about 6 t · high P → passive film · forge-welded</td></tr>
+<tr><td>Metallurgy</td><td>Wootz (about 1.5% C crucible steel; Damascus) · Zawar zinc distillation · lost-wax Chola bronzes · bhasmas</td></tr>
+<tr><td>Architecture</td><td>Nagara (shikhara) · Dravida (vimana, gopuram; Brihadisvara c. 1010) · Vesara (Hoysala) · Kailasa, Ellora (monolithic)</td></tr>
+<tr><td>Town planning &amp; water</td><td>Harappan grid, 1:2:4 bricks, drains, Great Bath · Lothal dock · Dholavira · Kallanai (Karikala) · Rani ki Vav</td></tr>
+<tr><td>Darshanas</td><td>Nyaya–Gautama (4 pramanas, 5-step) · Vaisheshika–Kanada (paramanu, 6 padarthas) · Samkhya–Kapila (Purusha/Prakriti, 3 gunas, 25 tattvas) · Yoga–Patanjali (8 limbs) · Vedanta–Badarayana (Shankara/Ramanuja/Madhva)</td></tr>
+<tr><td>Ethics</td><td>Dharma (dhṛ = sustain) · Purusharthas · Karma: sanchita/prarabdha/kriyamana · Gita 2.47 · Prithvi Sukta · ahimsa, satya, aparigraha, lokasangraha</td></tr>
+<tr><td>Ayurveda</td><td>Charaka (medicine), Sushruta (surgery), Vagbhata · Vata/Pitta/Kapha · 8 branches · Panchakarma (5)</td></tr>
+<tr><td>Siddha &amp; AYUSH</td><td>Tamil Nadu, 18 Siddhars, Agastya · Envagai Thervu · AYUSH ministry 2014 · Yoga Day 21 June · WHO GCTM Jamnagar</td></tr>
+<tr><td>Contemporary</td><td>NEP 2020 · IKS Division at AICTE (2020) · TKDL 2001 · turmeric patent revoked 1997 · Panchakarma wellness tech · Vastu (orientation, ventilation, brahmasthana)</td></tr>
+</table>
+<div class="tip"><b>Exam technique for a theory paper:</b> use headings, numbered points and one small table or diagram per long answer. Underline names, texts and dates. Where a fact is a matter of tradition rather than evidence, say so ("traditionally attributed to…"). Examiners reward balance.</div>
+<p class="note">References (from the syllabus): Kapil Kapoor &amp; Avadhesh Kumar Singh, <i>Indian Knowledge Systems</i>; B.S. Yadav, <i>Ancient Indian Leaps into Mathematics</i>; O.P. Jaggi, <i>Science and Technology in Ancient India</i>; B.N. Seal, <i>The Positive Sciences of the Ancient Hindus</i>; AICTE Model Curriculum for IKS; NPTEL/SWAYAM; iksindia.org.</p>
+
+<footer class="credits">
+  © 2026 Flugelsoft Labs. All rights reserved.<br>
+  Author: <a href="https://linkedin.com/in/kalyanjit" target="_blank" rel="noopener">Kalyanjit Hatibaruah</a> / <a href="https://www.linkedin.com/in/ronhatibaruah" target="_blank" rel="noopener">Ron Hatibaruah</a>
+</footer>
+</main>
+</body>
+</html>

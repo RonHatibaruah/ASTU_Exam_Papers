@@ -1,0 +1,1362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Signals and Systems (ET241304) – Module-wise Solved Questions 2018–2025</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --ink:#1d2430; --muted:#5b6575; --line:#dde2ea; --accent:#1f5fbf; --ans:#0f7a43; --ansbg:#eaf7ef; --tip:#fff7e0; --tipline:#e6c25a; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); line-height: 1.6; margin: 0; background: #f6f8fb; }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 22px 80px; background: #fff; }
+  h1 { font-size: 1.7rem; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 20px; }
+  h2 { font-size: 1.3rem; margin: 40px 0 10px; padding-bottom: 6px; border-bottom: 2px solid var(--accent); color: var(--accent); }
+  h3 { font-size: 1.08rem; margin: 28px 0 8px; }
+  .q { background: #f3f6fb; border-left: 4px solid var(--accent); padding: 10px 14px; margin: 8px 0 12px; border-radius: 4px; }
+  .q b { color: var(--accent); }
+  ol.steps { padding-left: 1.3em; }
+  ol.steps li { margin: 6px 0; }
+  .m { font-family: "Cambria Math", "STIX Two Math", Georgia, serif; font-size: 1.04em; background: #f7f7f9; padding: 1px 5px; border-radius: 3px; white-space: nowrap; }
+  .eq { font-family: "Cambria Math", "STIX Two Math", Georgia, serif; font-size: 1.05em; background: #f7f7f9; border: 1px solid var(--line); border-radius: 6px; padding: 8px 14px; margin: 8px 0; overflow-x: auto; }
+  .ans { background: var(--ansbg); border: 1px solid #b7e2c6; color: var(--ans); font-weight: 600; padding: 8px 14px; border-radius: 6px; margin: 10px 0 4px; }
+  .tip { background: var(--tip); border-left: 4px solid var(--tipline); padding: 8px 14px; border-radius: 4px; margin: 10px 0; font-size: .95em; }
+  table { border-collapse: collapse; width: 100%; margin: 10px 0; font-size: .95em; }
+  th, td { border: 1px solid var(--line); padding: 6px 9px; text-align: left; vertical-align: top; }
+  th { background: #eef2f8; }
+  table.mat td, table.mat th { text-align: center; font-family: "Cambria Math", Georgia, serif; }
+  .toc { columns: 2; font-size: .95em; }
+  .toc a { color: var(--accent); text-decoration: none; }
+  svg { display: block; margin: 10px auto; max-width: 100%; }
+  .note { color: var(--muted); font-size: .9em; }
+  .qbox { border: 1px solid #c9d6ea; background: #fbfcfe; border-radius: 8px; padding: 12px 16px; margin: 10px 0 14px; }
+  .qbox .lbl, .sollbl { display: inline-block; font-size: .74em; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; border-radius: 4px; padding: 2px 8px; margin-bottom: 6px; }
+  .qbox .lbl { background: var(--accent); color: #fff; }
+  .qbox .marks { float: right; font-size: .85em; color: var(--muted); }
+  .qbox p { margin: 4px 0; }
+  .qbox img { display: block; max-width: 100%; height: auto; margin: 12px auto 6px; border: 1px solid #e3e8f0; border-radius: 6px; background: #fff; padding: 6px; }
+  .qbox .opts { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 24px; margin: 6px 0 0 4px; }
+  .qbox .figcap { text-align: center; font-size: .82em; color: var(--muted); margin: 0; }
+  .sollbl { background: var(--ansbg); color: var(--ans); border: 1px solid #b7e2c6; }
+  @media (max-width: 560px) { .qbox .opts { grid-template-columns: 1fr; } }
+  .credits { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); text-align: center; color: var(--muted); font-size: .92em; line-height: 1.8; }
+  .credits a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  .credits a:hover { text-decoration: underline; }
+  .byline { color: var(--muted); font-size: .92em; margin: -12px 0 18px; }
+  .byline a { color: var(--accent); text-decoration: none; }
+  @media print { body { background:#fff; } main { padding: 0; } h2 { page-break-before: auto; } }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Signals and Systems (ET241304) — Module-wise Solved Questions 2018–2025</h1>
+<p class="sub">B.Tech 3rd Semester (ETE/ECE) · ASTU End-Semester · Paper Code ET241304 · Full Marks 70 · 3 hours<br>
+Every past question, grouped by syllabus module, with easy step-by-step solutions and sketches.</p>
+
+<p class="byline">By <a href="https://linkedin.com/in/kalyanjit" target="_blank" rel="noopener">Kalyanjit Hatibaruah</a> / <a href="https://www.linkedin.com/in/ronhatibaruah" target="_blank" rel="noopener">Ron Hatibaruah</a> · © Flugelsoft Labs</p>
+
+<p class="note">Questions compiled from ASTU end-semester papers (2018–2025) via StudyXohai; solutions by Flugelsoft Labs. Module titles follow the official ASTU NEP-2020 syllabus for ET241304. Where the source text of a question was garbled, the reading used is stated in a grey note under the question.</p>
+
+<h2 id="top">Most repeated topics</h2>
+<table>
+<tr><th>Topic</th><th>Years asked</th><th>Module</th></tr>
+<tr><td>Checking system properties (linear, time-invariant, causal, memory, stable)</td><td>2025, 2023, 2021, 2018</td><td>1, 2</td></tr>
+<tr><td>Sampling theorem, Nyquist rate / interval</td><td>2025, 2023, 2021, 2018</td><td>6</td></tr>
+<tr><td>Energy vs power signals</td><td>2025, 2021, 2018</td><td>1, 6</td></tr>
+<tr><td>Discrete convolution (sequences)</td><td>2025, 2023, 2018</td><td>2, 5</td></tr>
+<tr><td>Impulse response from a differential / difference equation</td><td>2025, 2023, 2021</td><td>2</td></tr>
+<tr><td>Fourier series: definition, Dirichlet conditions, coefficients</td><td>2025, 2023, 2021</td><td>3</td></tr>
+<tr><td>Fourier transform of δ(t), u(t), sgn(t), DC</td><td>2025, 2023, 2021</td><td>3</td></tr>
+<tr><td>Laplace transform with ROC</td><td>2025, 2023, 2018</td><td>4</td></tr>
+<tr><td>Inverse Laplace / Z-transform for different ROCs</td><td>2023, 2021, 2018</td><td>4, 5</td></tr>
+<tr><td>Z-transform convolution property</td><td>2025, 2023</td><td>5</td></tr>
+<tr><td>Aliasing and anti-aliasing filter</td><td>2025, 2023, 2018</td><td>2, 6</td></tr>
+<tr><td>Zero-order hold</td><td>2025, 2021</td><td>6</td></tr>
+</table>
+
+<h2>Contents</h2>
+<div class="toc">
+  <a href="#m1">Module 1 – Introduction to Signals &amp; Systems</a><br>
+  <a href="#m2">Module 2 – Continuous-time and Discrete-time LTI Systems</a><br>
+  <a href="#m3">Module 3 – Fourier Analysis</a><br>
+  <a href="#m4">Module 4 – Laplace Transform</a><br>
+  <a href="#m5">Module 5 – The Z-Transform</a><br>
+  <a href="#m6">Module 6 – Sampling and Reconstruction</a>
+</div>
+
+<!-- ===================== MODULE 1 ===================== -->
+<h2 id="m1">Module 1 – Introduction to Signals &amp; Systems</h2>
+
+<h3>2025 · Q1(a)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2025 · 1 mark</span>
+<p>Let δ(t) denote the delta function. The value of the integral <span class="m">∫<sub>−∞</sub><sup>∞</sup> δ(t) cos(3t/2) dt</span> is</p>
+<div class="opts"><span>(i) 1</span><span>(ii) −1</span><span>(iii) 0</span><span>(iv) π/2</span></div></div>
+<span class="sollbl">Solution</span>
+<p>Sifting property: <span class="m">∫ δ(t) f(t) dt = f(0)</span>, so the integral is cos(0) = 1.</p>
+<div class="ans">Answer: (i) 1</div>
+
+<h3>2025 · Q1(b) <span class="note">(also asked as Module 2, 2025 Q1(a))</span></h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2025 · 1 mark</span>
+<p>Invertible systems are systems in which</p>
+<div class="opts"><span>(i) output can be uniquely obtained from the knowledge of input</span><span>(ii) input signal can be uniquely determined by observing the output signal</span><span>(iii) both (a) and (b)</span><span>(iv) system output is always constant</span></div></div>
+<span class="sollbl">Solution</span>
+<p>A system is invertible if distinct inputs give distinct outputs, so the input can be recovered from the output (an inverse system exists). Option (i) is true of every system, so it does not define invertibility.</p>
+<div class="ans">Answer: (ii)</div>
+
+<h3>2025 · Q1(c)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2025 · 2 marks</span>
+<p>State 2 differences between energy signal and power signal.</p></div>
+<span class="sollbl">Solution</span>
+<table>
+<tr><th>Energy signal</th><th>Power signal</th></tr>
+<tr><td>Total energy is finite: 0 &lt; E &lt; ∞</td><td>Average power is finite: 0 &lt; P &lt; ∞</td></tr>
+<tr><td>Average power P = 0</td><td>Total energy E = ∞</td></tr>
+<tr><td>Usually time-limited / decaying (non-periodic), e.g. e<sup>−t</sup>u(t)</td><td>Usually periodic or everlasting, e.g. cos ω₀t, u(t)</td></tr>
+</table>
+<div class="eq">E = ∫<sub>−∞</sub><sup>∞</sup> |x(t)|² dt  ·  P = lim<sub>T→∞</sub> (1/2T) ∫<sub>−T</sub><sup>T</sup> |x(t)|² dt</div>
+
+<h3>2025 · Q1(d)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2025 · 2+2+2 marks</span>
+<p>Explain time shifting, time reversal and time scaling operations on signals.</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li><b>Time shifting:</b> <span class="m">y(t) = x(t − t₀)</span>. If t₀ &gt; 0 the signal is delayed (moved right); if t₀ &lt; 0 it is advanced (moved left). Discrete: x[n − n₀].</li>
+<li><b>Time reversal (folding):</b> <span class="m">y(t) = x(−t)</span>. The signal is mirrored about the vertical axis t = 0.</li>
+<li><b>Time scaling:</b> <span class="m">y(t) = x(at)</span>. If |a| &gt; 1 the signal is compressed by a; if |a| &lt; 1 it is expanded by 1/a. Discrete: x[2n] keeps every second sample (decimation).</li>
+</ol>
+<svg width="640" height="120" viewBox="0 0 640 120" font-size="11" font-family="Arial">
+  <g stroke="#999"><line x1="10" y1="90" x2="200" y2="90"/><line x1="220" y1="90" x2="420" y2="90"/><line x1="440" y1="90" x2="630" y2="90"/>
+  <line x1="60" y1="20" x2="60" y2="100"/><line x1="320" y1="20" x2="320" y2="100"/><line x1="490" y1="20" x2="490" y2="100"/></g>
+  <polyline points="60,90 60,40 120,90" fill="none" stroke="#1f5fbf" stroke-width="2"/>
+  <polyline points="100,90 100,40 160,90" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="20" y="14">x(t) (blue), x(t−2) (red)</text><text x="56" y="104">0</text><text x="96" y="104">2</text>
+  <polyline points="320,90 320,40 260,90" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="4 3"/>
+  <polyline points="320,90 320,40 380,90" fill="none" stroke="#1f5fbf" stroke-width="2"/>
+  <text x="250" y="14">time reversal x(−t) (red)</text>
+  <polyline points="490,90 490,40 550,90" fill="none" stroke="#1f5fbf" stroke-width="2"/>
+  <polyline points="490,90 490,40 520,90" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="450" y="14">scaling x(2t) (red, compressed)</text>
+</svg>
+<div class="tip">Order of operations for x(at − b): shift first by b, then scale by a (or write x(a(t − b/a)) and scale first, then shift by b/a).</div>
+
+<h3>2023 · Q1(e)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2023 · 2 marks</span>
+<p>Check whether or not the given system is linear, time-invariant, causal, memoryless and stable: <span class="m">y(t) = x(t − 2) + x(2 − t)</span></p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li><b>Linear:</b> for a·x₁ + b·x₂ the output is a·y₁ + b·y₂ (only shifts/reversal, no powers or constants) → <b>linear</b>.</li>
+<li><b>Time-invariant?</b> Delay the input by t₀: output = x(t − 2 − t₀) + x(2 − t − t₀). Shifted output y(t − t₀) = x(t − t₀ − 2) + x(2 − t + t₀). The second terms differ → <b>time-variant</b> (because of the reversal).</li>
+<li><b>Causal?</b> At t = 0, y(0) = x(−2) + x(2): needs the future value x(2) → <b>non-causal</b>.</li>
+<li><b>Memory:</b> output depends on values other than x(t) → <b>has memory</b> (not memoryless).</li>
+<li><b>Stable:</b> if |x| ≤ M then |y| ≤ 2M → <b>BIBO stable</b>.</li>
+</ol>
+<div class="ans">Linear · time-variant · non-causal · dynamic (with memory) · stable</div>
+
+<h3>2023 · Q2(b)</h3>
+<p class="note">The source also lists an empty stub "2.(a)" here; it has no question text and is skipped.</p>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2023 · 1 mark</span>
+<p><span class="m">y(t) = x²(t)</span> is a</p>
+<div class="opts"><span>(i) linear time-invariant system</span><span>(ii) non-linear time-invariant system</span><span>(iii) linear time varying system</span><span>(iv) non-causal system</span></div></div>
+<span class="sollbl">Solution</span>
+<p>(x₁ + x₂)² ≠ x₁² + x₂² → non-linear. Delaying the input delays the output: x²(t − t₀) = y(t − t₀) → time-invariant.</p>
+<div class="ans">Answer: (ii) non-linear time-invariant</div>
+
+<h3>2023 · Q2(c)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2023 · 4 marks</span>
+<p>Define signal and system. What are the major classifications of the signal?</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li><b>Signal:</b> a function of one or more independent variables (time, space…) that carries information, e.g. speech v(t), an image I(x, y).</li>
+<li><b>System:</b> a physical or mathematical entity that processes an input signal to produce an output signal, y(t) = T{x(t)}, e.g. a filter, amplifier, communication channel.</li>
+<li><b>Major classifications of signals:</b>
+<table>
+<tr><th>Basis</th><th>Classes</th></tr>
+<tr><td>Independent variable</td><td>Continuous-time x(t) / discrete-time x[n]</td></tr>
+<tr><td>Amplitude</td><td>Analog / digital (quantised)</td></tr>
+<tr><td>Predictability</td><td>Deterministic / random (stochastic)</td></tr>
+<tr><td>Repetition</td><td>Periodic x(t) = x(t + T) / aperiodic</td></tr>
+<tr><td>Symmetry</td><td>Even x(−t) = x(t) / odd x(−t) = −x(t)</td></tr>
+<tr><td>Energy content</td><td>Energy signal / power signal</td></tr>
+<tr><td>Time support</td><td>Causal (zero for t &lt; 0) / anti-causal / non-causal</td></tr>
+<tr><td>Values</td><td>Real / complex</td></tr>
+</table></li>
+</ol>
+
+<h3>2023 · Q2(d)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2023 · 3 marks</span>
+<p>What do you mean by unit impulse, unit step and signum function?</p></div>
+<span class="sollbl">Solution</span>
+<div class="eq">Unit impulse: δ(t) = 0 for t ≠ 0, with ∫ δ(t) dt = 1  ·  δ[n] = 1 at n = 0, else 0<br>
+Unit step: u(t) = 1 for t ≥ 0, 0 for t &lt; 0  ·  u(t) = ∫<sub>−∞</sub><sup>t</sup> δ(τ) dτ<br>
+Signum: sgn(t) = +1 for t &gt; 0, −1 for t &lt; 0 (0 at t = 0)  ·  sgn(t) = 2u(t) − 1</div>
+<svg width="600" height="110" viewBox="0 0 600 110" font-size="11" font-family="Arial">
+  <g stroke="#999"><line x1="10" y1="60" x2="180" y2="60"/><line x1="210" y1="60" x2="390" y2="60"/><line x1="420" y1="60" x2="590" y2="60"/><line x1="95" y1="10" x2="95" y2="100"/><line x1="300" y1="10" x2="300" y2="100"/><line x1="505" y1="10" x2="505" y2="100"/></g>
+  <line x1="95" y1="60" x2="95" y2="18" stroke="#1f5fbf" stroke-width="2.5"/><polygon points="90,22 100,22 95,12" fill="#1f5fbf"/><text x="100" y="22">1</text><text x="20" y="14">δ(t)</text>
+  <polyline points="210,60 300,60 300,30 390,30" fill="none" stroke="#1f5fbf" stroke-width="2"/><text x="226" y="14">u(t)</text><text x="290" y="28">1</text>
+  <polyline points="420,85 505,85 505,35 590,35" fill="none" stroke="#1f5fbf" stroke-width="2"/><text x="440" y="14">sgn(t)</text><text x="510" y="32">+1</text><text x="485" y="98">−1</text>
+</svg>
+
+<h3>2023 · Q2(e)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2023 · 8 marks</span>
+<p>Determine whether the following systems are Linear or Nonlinear, Shift variant or Invariant, Causal or Non-causal, Stable or Unstable:</p>
+<p>(i) <span class="m">y(t) = x(t + 10) + x²(t)</span>  (ii) <span class="m">dy(t)/dt + 10y(t) = x(t)</span></p></div>
+<span class="sollbl">Solution</span>
+<p><b>(i) y(t) = x(t + 10) + x²(t)</b></p>
+<ol class="steps">
+<li>Linear? The x² term: (x₁ + x₂)² ≠ x₁² + x₂² → <b>non-linear</b>.</li>
+<li>Shift-invariant? Input x(t − t₀) gives x(t − t₀ + 10) + x²(t − t₀) = y(t − t₀) → <b>invariant</b>.</li>
+<li>Causal? y(0) needs x(10), a future value → <b>non-causal</b>.</li>
+<li>Stable? |x| ≤ M ⇒ |y| ≤ M + M² (finite) → <b>stable</b>.</li>
+</ol>
+<p><b>(ii) dy/dt + 10y = x</b> (assume zero initial conditions)</p>
+<ol class="steps">
+<li>Linear: derivatives and constant coefficients only; inputs a x₁ + b x₂ give a y₁ + b y₂ → <b>linear</b>.</li>
+<li>Coefficients do not depend on t → <b>time-invariant</b>.</li>
+<li>Impulse response: H(s) = 1/(s + 10) ⇒ h(t) = e<sup>−10t</sup>u(t), which is zero for t &lt; 0 → <b>causal</b>.</li>
+<li>∫|h(t)| dt = ∫₀<sup>∞</sup> e<sup>−10t</sup> dt = 1/10 &lt; ∞ (pole at s = −10 in the left half-plane) → <b>stable</b>.</li>
+</ol>
+<div class="ans">(i) Non-linear, shift-invariant, non-causal, stable  ·  (ii) Linear, shift-invariant, causal, stable</div>
+
+<h3>2021 · Q3(a)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2021 · 1 mark</span>
+<p>Based on the statements below, pick the correct option.<br>(A) x[n] = (1/2)<sup>n</sup>u[n] is an energy signal  (B) x[n] = sin ω₀n is both energy and power signal  (C) x[n] = n·u[n] is only power signal.</p>
+<div class="opts"><span>(i) only (C) is true</span><span>(ii) only (B) is true</span><span>(iii) only (A) is true</span><span>(iv) none of these</span></div></div>
+<span class="sollbl">Solution</span>
+<p>(A) E = Σ(1/4)<sup>n</sup> = 4/3, finite → true. (B) a sinusoid has P = 1/2 and E = ∞; no signal can be both → false. (C) n·u[n] grows, so P = ∞ too → neither → false.</p>
+<div class="ans">Answer: (iii) only (A) is true</div>
+
+<h3>2021 · Q3(b)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2021 · 1 mark</span>
+<p>Consider the system y[n] = x[n] − x[n − 1] for n ≥ 1; x[n] for n = 0; 0 else. Then the system is</p>
+<div class="opts"><span>(i) linear and time-variant</span><span>(ii) causal and stable</span><span>(iii) both (a) and (b) are true</span><span>(iv) none of the above</span></div></div>
+<span class="sollbl">Solution</span>
+<p>Each rule is linear in x; the rule changes with n (switched on at n = 0) so it is time-variant; it uses only present and past inputs (causal) and |y| ≤ 2M (stable). Both (i) and (ii) hold.</p>
+<div class="ans">Answer: (iii) both are true</div>
+
+<h3>2021 · Q3(c)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2021 · 5 marks</span>
+<p>Sketch the signal <span class="m">x(t) = 2u(t) + t·u(t) − (t − 1)u(t − 1) − 3u(t − 2)</span>.</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li><b>t &lt; 0:</b> every term is zero → x = 0.</li>
+<li><b>0 ≤ t &lt; 1:</b> x = 2 + t (jumps to 2 at t = 0, rises to 3 at t = 1).</li>
+<li><b>1 ≤ t &lt; 2:</b> x = 2 + t − (t − 1) = 3 (flat).</li>
+<li><b>t ≥ 2:</b> x = 3 − 3 = 0.</li>
+</ol>
+<svg width="420" height="190" viewBox="0 0 420 190" font-size="12" font-family="Arial">
+  <g stroke="#999"><line x1="30" y1="160" x2="400" y2="160"/><line x1="110" y1="15" x2="110" y2="175"/></g>
+  <g stroke="#ddd" stroke-dasharray="3 3"><line x1="110" y1="80" x2="300" y2="80"/><line x1="110" y1="40" x2="300" y2="40"/></g>
+  <polyline points="30,160 110,160 110,80 190,40 270,40 270,160 390,160" fill="none" stroke="#1f5fbf" stroke-width="2.5"/>
+  <text x="106" y="176">0</text><text x="186" y="176">1</text><text x="266" y="176">2</text><text x="392" y="176">t</text>
+  <text x="92" y="84">2</text><text x="92" y="44">3</text><text x="116" y="14">x(t)</text>
+</svg>
+<div class="ans">x(t) = 0 (t &lt; 0); 2 + t (0 ≤ t &lt; 1); 3 (1 ≤ t &lt; 2); 0 (t ≥ 2)</div>
+
+<h3>2021 · Q3(d)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2021 · 2 marks</span>
+<p>Give a performance comparison of multichannel and multidimensional signals.</p></div>
+<span class="sollbl">Solution</span>
+<table>
+<tr><th>Multichannel signal</th><th>Multidimensional signal</th></tr>
+<tr><td>Several signals generated by multiple sources/sensors, all functions of the <b>same single</b> variable (time). Written as a vector S(t) = [s₁(t), s₂(t), …, s<sub>k</sub>(t)].</td><td>A <b>single</b> signal that is a function of <b>two or more</b> independent variables, e.g. image I(x, y), video I(x, y, t).</td></tr>
+<tr><td>Example: 12-lead ECG, 3-axis accelerometer, stereo audio.</td><td>Example: still picture (2-D), TV/video (3-D).</td></tr>
+<tr><td>Processed channel-by-channel or jointly with 1-D tools.</td><td>Needs M-D processing (2-D filters, 2-D transforms).</td></tr>
+</table>
+
+<h3>2021 · Q3(e)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2021 · 3 marks</span>
+<p>Find the period of the signal <span class="m">x(t) = cos(t) + sin(t/√2)</span>.</p></div>
+<p class="note">Source reads "x(t)cos(t) + sin((1/√2)t)"; read as x(t) = cos t + sin(t/√2).</p>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>cos t: ω₁ = 1 ⇒ T₁ = 2π.</li>
+<li>sin(t/√2): ω₂ = 1/√2 ⇒ T₂ = 2π√2.</li>
+<li>The sum is periodic only if T₁/T₂ is a rational number: T₁/T₂ = 1/√2, which is <b>irrational</b>.</li>
+</ol>
+<div class="ans">No common period exists → x(t) is not periodic (aperiodic).</div>
+<div class="tip">If the term were sin(t/2) instead, T₂ = 4π, T₁/T₂ = 1/2 (rational) and the period would be LCM = 4π.</div>
+
+<h3>2021 · Q3(f)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2021 · 5 marks</span>
+<p>Test the linearity of the system <span class="m">d²y/dt² + 2 dy/dt + 3y(t) = x(t)</span>.</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>Let x₁ → y₁ and x₂ → y₂ (zero initial conditions): y₁'' + 2y₁' + 3y₁ = x₁ and y₂'' + 2y₂' + 3y₂ = x₂.</li>
+<li>Multiply by a and b and add: (a y₁ + b y₂)'' + 2(a y₁ + b y₂)' + 3(a y₁ + b y₂) = a x₁ + b x₂.</li>
+<li>So the input a x₁ + b x₂ produces a y₁ + b y₂: superposition (additivity + homogeneity) holds.</li>
+</ol>
+<div class="ans">The system is linear (with zero initial conditions).</div>
+<div class="tip">With non-zero initial conditions it is "incrementally linear": zero-input response + linear zero-state response.</div>
+
+<h3>2018 · Q4(a)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2018 · 4 marks</span>
+<p>Check linearity of the system <span class="m">y(n) = 2x(n) + 4</span>. If not linear, under what condition will the system be linear?</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>y₁ = 2x₁ + 4, y₂ = 2x₂ + 4.</li>
+<li>Input a x₁ + b x₂ gives 2a x₁ + 2b x₂ + 4, but a y₁ + b y₂ = 2a x₁ + 2b x₂ + 4(a + b).</li>
+<li>These differ (unless a + b = 1) → <b>not linear</b>. Quick test: zero input gives y = 4 ≠ 0.</li>
+<li>Condition: the constant term must be zero. y(n) = 2x(n) + c is linear only when c = 0. (With c ≠ 0 it is "incrementally linear": the change in output is linear in the change in input.)</li>
+</ol>
+<div class="ans">Non-linear; it becomes linear when the additive constant 4 is removed (c = 0, i.e. zero input → zero output).</div>
+
+<h3>2018 · Q4(b)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2018 · 3 marks</span>
+<p>Check whether the system <span class="m">y(t) = x(t)/R(t)</span> is time invariant.</p></div>
+<p class="note">Reading: R(t) is taken as a given function of time (e.g. the ramp r(t) = t·u(t)), not a constant. If R were a constant the system would be time-invariant.</p>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>Delay the input: x(t − t₀) gives y₁(t) = x(t − t₀)/R(t).</li>
+<li>Delay the output: y(t − t₀) = x(t − t₀)/R(t − t₀).</li>
+<li>Since R(t) ≠ R(t − t₀) in general, y₁(t) ≠ y(t − t₀).</li>
+</ol>
+<div class="ans">Time-variant (the gain 1/R(t) changes with time).</div>
+
+<h3>2018 · Q4(c)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2018 · 3 marks</span>
+<p>Check whether the system <span class="m">h(t) = t·e<sup>at</sup>u(t)</span> is stable.</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>BIBO stability of an LTI system needs ∫|h(t)| dt &lt; ∞.</li>
+<li>∫₀<sup>∞</sup> t e<sup>at</sup> dt = 1/a² for a &lt; 0 (finite); for a ≥ 0 the integrand does not decay and the integral is infinite.</li>
+</ol>
+<div class="ans">Stable if a &lt; 0 (∫|h| = 1/a²); unstable if a ≥ 0.</div>
+
+<h3>2018 · Q4(d)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2018 · 4 marks</span>
+<p>Differentiate between energy signal and power signal.</p></div>
+<span class="sollbl">Solution</span>
+<table>
+<tr><th>Point</th><th>Energy signal</th><th>Power signal</th></tr>
+<tr><td>Definition</td><td>0 &lt; E &lt; ∞</td><td>0 &lt; P &lt; ∞</td></tr>
+<tr><td>Other quantity</td><td>P = 0</td><td>E = ∞</td></tr>
+<tr><td>Formula (CT)</td><td>E = ∫|x(t)|² dt</td><td>P = lim (1/2T)∫<sub>−T</sub><sup>T</sup>|x(t)|² dt</td></tr>
+<tr><td>Formula (DT)</td><td>E = Σ|x[n]|²</td><td>P = lim (1/(2N+1)) Σ<sub>−N</sub><sup>N</sup>|x[n]|²</td></tr>
+<tr><td>Typical type</td><td>Aperiodic, time-limited or decaying</td><td>Periodic or random, everlasting</td></tr>
+<tr><td>Example</td><td>e<sup>−t</sup>u(t), rectangular pulse</td><td>sin ω₀t, u(t)</td></tr>
+</table>
+
+<h3>2018 · Q4(e)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2018 · 6+4 marks</span>
+<p>Determine whether the following signals are energy or power signals: (i) <span class="m">x(t) = cos t</span>  (ii) <span class="m">x(n) = u(n) − u(n − 5)</span></p></div>
+<span class="sollbl">Solution</span>
+<p><b>(i) cos t</b></p>
+<ol class="steps">
+<li>E = ∫ cos² t dt over all time = ∞.</li>
+<li>P = lim (1/2T) ∫<sub>−T</sub><sup>T</sup> (1 + cos 2t)/2 dt = 1/2 (the cos 2t part averages to 0).</li>
+</ol>
+<p><b>(ii) u(n) − u(n − 5)</b> = 1 for n = 0, 1, 2, 3, 4 and 0 elsewhere.</p>
+<ol class="steps">
+<li>E = 1² + 1² + 1² + 1² + 1² = 5 (finite).</li>
+<li>P = lim 5/(2N + 1) = 0.</li>
+</ol>
+<div class="ans">(i) Power signal, P = 1/2 W  ·  (ii) Energy signal, E = 5 J</div>
+
+<h3>2018 · Q4(f)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2018 · 6 marks</span>
+<p>Find the even and odd components of the signal <span class="m">x(n) = {3, 2, 1, 4, 5}</span>.</p></div>
+<p class="note">The origin arrow is missing in the source. Assumed the middle sample is at n = 0: x(−2) = 3, x(−1) = 2, x(0) = 1, x(1) = 4, x(2) = 5. The same method works for any other origin.</p>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>Fold: x(−n) = {5, 4, 1, 2, 3} for n = −2 … 2.</li>
+<li>Even part x<sub>e</sub>(n) = [x(n) + x(−n)]/2 = {(3+5)/2, (2+4)/2, 1, (4+2)/2, (5+3)/2} = {4, 3, 1, 3, 4}.</li>
+<li>Odd part x<sub>o</sub>(n) = [x(n) − x(−n)]/2 = {(3−5)/2, (2−4)/2, 0, (4−2)/2, (5−3)/2} = {−1, −1, 0, 1, 1}.</li>
+<li>Check: x<sub>e</sub> + x<sub>o</sub> = {3, 2, 1, 4, 5} ✓</li>
+</ol>
+<svg width="560" height="150" viewBox="0 0 560 150" font-size="11" font-family="Arial">
+  <g stroke="#999"><line x1="20" y1="110" x2="260" y2="110"/><line x1="300" y1="75" x2="540" y2="75"/></g>
+  <text x="20" y="14">x<tspan baseline-shift="sub" font-size="8">e</tspan>(n) = {4, 3, 1, 3, 4}</text>
+  <g stroke="#1f5fbf" stroke-width="2"><line x1="60" y1="110" x2="60" y2="30"/><line x1="100" y1="110" x2="100" y2="50"/><line x1="140" y1="110" x2="140" y2="90"/><line x1="180" y1="110" x2="180" y2="50"/><line x1="220" y1="110" x2="220" y2="30"/></g>
+  <g fill="#1f5fbf"><circle cx="60" cy="30" r="3"/><circle cx="100" cy="50" r="3"/><circle cx="140" cy="90" r="3"/><circle cx="180" cy="50" r="3"/><circle cx="220" cy="30" r="3"/></g>
+  <text x="52" y="126">−2</text><text x="92" y="126">−1</text><text x="137" y="126">0</text><text x="177" y="126">1</text><text x="217" y="126">2</text>
+  <text x="300" y="14">x<tspan baseline-shift="sub" font-size="8">o</tspan>(n) = {−1, −1, 0, 1, 1}</text>
+  <g stroke="#c0392b" stroke-width="2"><line x1="340" y1="75" x2="340" y2="105"/><line x1="380" y1="75" x2="380" y2="105"/><line x1="460" y1="75" x2="460" y2="45"/><line x1="500" y1="75" x2="500" y2="45"/></g>
+  <g fill="#c0392b"><circle cx="340" cy="105" r="3"/><circle cx="380" cy="105" r="3"/><circle cx="420" cy="75" r="3"/><circle cx="460" cy="45" r="3"/><circle cx="500" cy="45" r="3"/></g>
+  <text x="332" y="125">−2</text><text x="372" y="125">−1</text><text x="417" y="92">0</text><text x="457" y="92">1</text><text x="497" y="92">2</text>
+</svg>
+<div class="ans">x<sub>e</sub>(n) = {4, 3, 1↑, 3, 4}  ·  x<sub>o</sub>(n) = {−1, −1, 0↑, 1, 1}</div>
+
+<h3>2018 · Q4(g)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2018 · 4 marks</span>
+<p>Sketch and label the even and odd components of the signal shown in Figure 1.</p>
+<svg width="360" height="190" viewBox="0 0 360 190" font-size="12" font-family="Arial">
+  <g stroke="#999"><line x1="20" y1="160" x2="340" y2="160"/><line x1="40" y1="15" x2="40" y2="170"/></g>
+  <g stroke="#bbb"><line x1="100" y1="157" x2="100" y2="163"/><line x1="160" y1="157" x2="160" y2="163"/><line x1="220" y1="157" x2="220" y2="163"/><line x1="280" y1="157" x2="280" y2="163"/><line x1="37" y1="120" x2="43" y2="120"/><line x1="37" y1="80" x2="43" y2="80"/><line x1="37" y1="40" x2="43" y2="40"/></g>
+  <polyline points="20,160 40,160 280,80 280,160 340,160" fill="none" stroke="#1f5fbf" stroke-width="2.5"/>
+  <text x="96" y="176">1</text><text x="156" y="176">2</text><text x="216" y="176">3</text><text x="276" y="176">4</text><text x="335" y="176">t</text>
+  <text x="26" y="124">1</text><text x="26" y="84">2</text><text x="26" y="44">3</text><text x="46" y="20">x(t)</text>
+</svg>
+<p class="figcap">Figure 1 (redrawn): ramp rising from 0 at t = 0 to 2 at t = 4, then dropping to 0</p></div>
+<p class="note">Reading of Figure 1: x(t) = t/2 for 0 ≤ t ≤ 4, and 0 elsewhere.</p>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>Folded signal: x(−t) = −t/2 for −4 ≤ t ≤ 0 (a mirror-image ramp on the left).</li>
+<li>Even part x<sub>e</sub>(t) = [x(t) + x(−t)]/2 = <b>|t|/4</b> for |t| ≤ 4 (a "V" reaching 1 at t = ±4), 0 elsewhere.</li>
+<li>Odd part x<sub>o</sub>(t) = [x(t) − x(−t)]/2 = <b>t/4</b> for |t| ≤ 4 (a line from −1 at t = −4 to +1 at t = 4), 0 elsewhere.</li>
+<li>Check for 0 &lt; t &lt; 4: t/4 + t/4 = t/2 ✓; for −4 &lt; t &lt; 0: |t|/4 + t/4 = 0 ✓.</li>
+</ol>
+<svg width="640" height="170" viewBox="0 0 640 170" font-size="11" font-family="Arial">
+  <g stroke="#999"><line x1="10" y1="120" x2="310" y2="120"/><line x1="160" y1="15" x2="160" y2="140"/><line x1="330" y1="85" x2="630" y2="85"/><line x1="480" y1="15" x2="480" y2="160"/></g>
+  <polyline points="10,120 40,120 40,60 160,120 280,60 280,120 310,120" fill="none" stroke="#1f5fbf" stroke-width="2.5"/>
+  <text x="34" y="134">−4</text><text x="157" y="134">0</text><text x="276" y="134">4</text><text x="148" y="64">1</text>
+  <g stroke="#ddd" stroke-dasharray="3 3"><line x1="40" y1="60" x2="280" y2="60"/></g>
+  <text x="170" y="22">x<tspan baseline-shift="sub" font-size="8">e</tspan>(t) = |t|/4</text>
+  <polyline points="330,85 360,85 360,145 600,25 600,85 630,85" fill="none" stroke="#c0392b" stroke-width="2.5"/>
+  <text x="352" y="80">−4</text><text x="596" y="100">4</text><text x="486" y="29">1</text><text x="486" y="149">−1</text>
+  <g stroke="#ddd" stroke-dasharray="3 3"><line x1="480" y1="25" x2="600" y2="25"/><line x1="360" y1="145" x2="480" y2="145"/></g>
+  <text x="490" y="18">x<tspan baseline-shift="sub" font-size="8">o</tspan>(t) = t/4</text>
+</svg>
+<div class="ans">x<sub>e</sub>(t) = |t|/4 and x<sub>o</sub>(t) = t/4, both for −4 ≤ t ≤ 4 (zero outside)</div>
+
+<!-- ===================== MODULE 2 ===================== -->
+<h2 id="m2">Module 2 – Continuous-time and Discrete-time LTI Systems</h2>
+
+<p class="note">2025 Q1(a) "Invertible systems are systems in which…" is the same MCQ as Module 1, 2025 Q1(b): answer (ii). It is solved there.</p>
+
+<h3>2025 · Q1(b)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2025 · 1 mark</span>
+<p>What are the properties that only LTI systems follow?</p>
+<div class="opts"><span>(i) Commutative, Associative, Causality</span><span>(ii) Associative, Distributive, Causality</span><span>(iii) Commutative, Distributive, Associative</span><span>(iv) Distributive, Stability, Causality</span></div></div>
+<span class="sollbl">Solution</span>
+<p>Convolution (which describes only LTI systems) is commutative, associative and distributive; causality and stability can belong to any system.</p>
+<div class="ans">Answer: (iii)</div>
+
+<h3>2025 · Q1(c)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2025 · 4 marks</span>
+<p>Derive the condition for stability of a continuous-time LTI system.</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>BIBO stable means: every bounded input |x(t)| ≤ M<sub>x</sub> &lt; ∞ gives a bounded output.</li>
+<li>Output by convolution: <span class="m">y(t) = ∫ h(τ) x(t − τ) dτ</span>.</li>
+<li>Take magnitudes: |y(t)| ≤ ∫ |h(τ)| |x(t − τ)| dτ ≤ M<sub>x</sub> ∫ |h(τ)| dτ.</li>
+<li>So |y(t)| is bounded whenever ∫|h(τ)|dτ is finite (sufficient). Conversely, if ∫|h| = ∞, the bounded input x(t) = sgn[h(−t)] gives y(0) = ∫|h(τ)|dτ = ∞, so the condition is also necessary.</li>
+</ol>
+<div class="ans">A CT LTI system is BIBO stable ⇔ ∫<sub>−∞</sub><sup>∞</sup> |h(t)| dt &lt; ∞ (for causal rational H(s): all poles in the left half s-plane).</div>
+
+<h3>2025 · Q1 (unnumbered, 10 marks)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2025 · 10 marks</span>
+<p>Find the natural response of the system described by the difference equation <span class="m">y(n) + 2y(n − 1) + y(n − 2) = x(n) + x(n − 1)</span>.</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>Natural (zero-input) response: set x(n) = 0 ⇒ y(n) + 2y(n − 1) + y(n − 2) = 0.</li>
+<li>Try y = λ<sup>n</sup>: λ<sup>n−2</sup>(λ² + 2λ + 1) = 0 ⇒ characteristic equation <span class="m">λ² + 2λ + 1 = (λ + 1)² = 0</span>.</li>
+<li>Repeated root λ = −1, −1.</li>
+<li>For a repeated root the solution is <div class="eq">y<sub>n</sub>(n) = (C₁ + C₂ n)(−1)<sup>n</sup></div></li>
+<li>C₁, C₂ come from the initial conditions. For example, with y(−1) and y(−2) given: put n = −1 and n = −2:
+<div class="eq">y(−1) = −(C₁ − C₂) ,  y(−2) = C₁ − 2C₂  ⇒  C₂ = −y(−1) − y(−2) ,  C₁ = −2y(−1) − y(−2)</div></li>
+</ol>
+<div class="ans">Natural response: y<sub>n</sub>(n) = (C₁ + C₂ n)(−1)<sup>n</sup>, with C₁ = −2y(−1) − y(−2) and C₂ = −y(−1) − y(−2)</div>
+<div class="tip">No initial values are given in the question, so leaving C₁, C₂ in terms of y(−1), y(−2) is the complete answer. Note: the roots lie on the unit circle (repeated), so the natural response grows like n — the system is not stable.</div>
+
+<h3>2025 · Q1(d)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2025 · 5 marks</span>
+<p>Determine the output response y(n) if <span class="m">x(n) = {1, 2, 3, 2}</span>; <span class="m">h(n) = {1, 2, 2}</span>.</p></div>
+<p class="note">Both sequences assumed to start at n = 0.</p>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>Length of y = 4 + 3 − 1 = 6, for n = 0 … 5. y(n) = Σ x(k) h(n − k).</li>
+<li>Multiplication (cross-table) — each row is x times one h value, shifted:
+<table class="mat">
+<tr><th></th><th>x=1</th><th>2</th><th>3</th><th>2</th></tr>
+<tr><th>h=1</th><td>1</td><td>2</td><td>3</td><td>2</td></tr>
+<tr><th>2</th><td>2</td><td>4</td><td>6</td><td>4</td></tr>
+<tr><th>2</th><td>2</td><td>4</td><td>6</td><td>4</td></tr>
+</table>
+Add along the anti-diagonals (cells where row + column index is the same).</li>
+<li>y(0) = 1 · y(1) = 2 + 2 = 4 · y(2) = 3 + 4 + 2 = 9 · y(3) = 2 + 6 + 4 = 12 · y(4) = 4 + 6 = 10 · y(5) = 4.</li>
+<li>Check: sum of y = 40 = (sum x)(sum h) = 8 × 5 ✓</li>
+</ol>
+<div class="ans">y(n) = {1↑, 4, 9, 12, 10, 4}</div>
+
+<h3>2023 · Q2(a)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2023 · 1 mark</span>
+<p>The characteristics of an LSI system are completely characterized by its</p>
+<div class="opts"><span>(i) Step response</span><span>(ii) Impulse response</span><span>(iii) Transfer function</span><span>(iv) None of the above</span></div></div>
+<span class="sollbl">Solution</span>
+<p>For any input, y = x * h, so h(n) alone fixes the system's behaviour (it is the standard textbook answer; the transfer function is just its transform).</p>
+<div class="ans">Answer: (ii) Impulse response</div>
+
+<h3>2023 · Q2(b)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2023 · 1 mark</span>
+<p>Aliasing occurs when the signal is</p>
+<div class="opts"><span>(i) Over sampled</span><span>(ii) Under sampled</span><span>(iii) Critically sampled</span><span>(iv) Sampled</span></div></div>
+<span class="sollbl">Solution</span>
+<p>If f<sub>s</sub> &lt; 2f<sub>m</sub> the spectral replicas overlap — that overlap is aliasing.</p>
+<div class="ans">Answer: (ii) Under sampled</div>
+
+<h3>2023 · Q2(c)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2023 · 7 marks</span>
+<p>Explain Linear Shift-Invariant (LSI) or Linear Time-Invariant (LTI) system. Describe the properties of an LTI system.</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li><b>Linear:</b> obeys superposition: T{a x₁ + b x₂} = a T{x₁} + b T{x₂}.</li>
+<li><b>Time-(shift-)invariant:</b> if x(t) → y(t) then x(t − t₀) → y(t − t₀); the system does not change with time.</li>
+<li>A system with both is LTI (LSI for discrete time). Because any input is a sum of shifted, scaled impulses, the output is the <b>convolution</b> of the input with the impulse response:
+<div class="eq">y(t) = x(t) * h(t) = ∫ x(τ) h(t − τ) dτ  ·  y[n] = Σ x[k] h[n − k]</div></li>
+<li><b>Properties of LTI systems</b> (all follow from convolution):
+<table>
+<tr><th>Property</th><th>Meaning</th></tr>
+<tr><td>Commutative</td><td>x * h = h * x</td></tr>
+<tr><td>Associative</td><td>(x * h₁) * h₂ = x * (h₁ * h₂): cascade = single system h₁ * h₂</td></tr>
+<tr><td>Distributive</td><td>x * (h₁ + h₂) = x * h₁ + x * h₂: parallel = single system h₁ + h₂</td></tr>
+<tr><td>Memoryless</td><td>h(t) = K δ(t)</td></tr>
+<tr><td>Causal</td><td>h(t) = 0 for t &lt; 0</td></tr>
+<tr><td>Stable (BIBO)</td><td>∫|h(t)|dt &lt; ∞ (Σ|h[n]| &lt; ∞)</td></tr>
+<tr><td>Invertible</td><td>an h<sub>i</sub> exists with h * h<sub>i</sub> = δ</td></tr>
+<tr><td>Eigenfunctions</td><td>e<sup>st</sup> → H(s)e<sup>st</sup>: complex exponentials pass through, only scaled</td></tr>
+</table></li>
+</ol>
+
+<h3>2023 · Q2(d)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2023 · 4 marks</span>
+<p>Define impulse response of a system and write the expression for transfer function in terms of input signal and output signal.</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li><b>Impulse response h(t)</b> (h[n]): the output of a system when the input is a unit impulse δ(t) (δ[n]) and all initial conditions are zero.</li>
+<li><b>Transfer function:</b> ratio of the transform of the output to the transform of the input, with zero initial conditions; it equals the transform of h:
+<div class="eq">H(s) = Y(s)/X(s) = L{h(t)}  ·  H(z) = Y(z)/X(z) = Z{h[n]}  ·  H(jω) = Y(jω)/X(jω)</div></li>
+</ol>
+
+<h3>2023 · Q2(e)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2023 · 4 marks</span>
+<p>Determine the output of an LTI system whose input and impulse response are <span class="m">x(n) = b<sup>n</sup>u(n)</span> and <span class="m">h(n) = a<sup>n</sup>u(n)</span>.</p></div>
+<p class="note">Source shows "b_n u(n)"; read as bⁿu(n) and aⁿu(n).</p>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>y(n) = Σ<sub>k</sub> b<sup>k</sup>u(k) a<sup>n−k</sup>u(n − k). Both steps are 1 only for 0 ≤ k ≤ n, so for n ≥ 0:
+<div class="eq">y(n) = a<sup>n</sup> Σ<sub>k=0</sub><sup>n</sup> (b/a)<sup>k</sup></div></li>
+<li>Finite geometric sum (a ≠ b): Σ = [1 − (b/a)<sup>n+1</sup>] / [1 − b/a].</li>
+<li>Multiply by a<sup>n</sup>: y(n) = (a<sup>n+1</sup> − b<sup>n+1</sup>)/(a − b).</li>
+</ol>
+<div class="ans">y(n) = [(b<sup>n+1</sup> − a<sup>n+1</sup>)/(b − a)] u(n) for a ≠ b;  y(n) = (n + 1)a<sup>n</sup>u(n) if a = b</div>
+<div class="tip">Z-transform check: Y(z) = z²/((z − a)(z − b)); partial fractions give the same answer.</div>
+
+<h3>2021 · Q3(a)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2021 · 1 mark</span>
+<p>An LTI system has simple poles at −2 and −4; zero at −3. If the steady-state output when a unit step input is applied is 1, then find the impulse response (transfer function) of the system.</p>
+<div class="opts"><span>(i) 3(s + 3)/((s + 2)(s + 4))</span><span>(ii) 11(s + 3)/(4(s + 2)(s + 4))</span><span>(iii) 8(s + 3)/(3(s + 2)(s + 4))</span><span>(iv) None of these</span></div></div>
+<span class="sollbl">Solution</span>
+<p>H(s) = K(s + 3)/((s + 2)(s + 4)). Step steady state = H(0) = 3K/8 = 1 ⇒ K = 8/3.</p>
+<div class="ans">Answer: (iii) 8(s + 3)/(3(s + 2)(s + 4))</div>
+
+<h3>2021 · Q3(b)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2021 · 1 mark</span>
+<p>Given a signal x[n] which is not absolutely summable and not square summable, which of the following is true about F{x[n]}?</p>
+<div class="opts"><span>(i) exists</span><span>(ii) can't say</span><span>(iii) doesn't say (exist)</span><span>(iv) exists if x[n] is differentiable</span></div></div>
+<span class="sollbl">Solution</span>
+<p>Absolute or square summability is only <i>sufficient</i>. Signals like u[n] or a constant fail both, yet have a DTFT in terms of impulses; others (e.g. 2<sup>n</sup>u[n]) have none. So we cannot decide.</p>
+<div class="ans">Answer: (ii) can't say</div>
+
+<h3>2021 · Q3(c)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2021 · 7 marks</span>
+<p>Determine the impulse response h(t) of the system (zero initial conditions):<br><span class="m">d²y/dt² + 4 dy/dt + 3y(t) = dx/dt + 2x(t)</span></p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>Laplace transform with zero ICs: (s² + 4s + 3)Y(s) = (s + 2)X(s).</li>
+<li><div class="eq">H(s) = Y/X = (s + 2)/(s² + 4s + 3) = (s + 2)/((s + 1)(s + 3))</div></li>
+<li>Partial fractions: A = (s + 2)/(s + 3) at s = −1 = 1/2;  B = (s + 2)/(s + 1) at s = −3 = (−1)/(−2) = 1/2.
+<div class="eq">H(s) = (1/2)/(s + 1) + (1/2)/(s + 3)</div></li>
+<li>Inverse: L<sup>−1</sup>{1/(s + a)} = e<sup>−at</sup>u(t).</li>
+</ol>
+<div class="ans">h(t) = ½ (e<sup>−t</sup> + e<sup>−3t</sup>) u(t)</div>
+
+<h3>2021 · Q3(d)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2021 · 5 marks</span>
+<p>Perform the convolution of x₁(t) = u(t + 1) and x₂(t) = r(t − 2), where r(t) = t·u(t), using the convolution theorem of the Laplace transform.</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>Convolution theorem: L{x₁ * x₂} = X₁(s)·X₂(s).</li>
+<li>Time-shift rule L{f(t − t₀)} = e<sup>−st₀</sup>F(s): X₁(s) = e<sup>s</sup>/s,  X₂(s) = e<sup>−2s</sup>/s².</li>
+<li>Y(s) = e<sup>s</sup>·e<sup>−2s</sup>/s³ = e<sup>−s</sup>/s³.</li>
+<li>L<sup>−1</sup>{1/s³} = t²/2 · u(t); then delay by 1.</li>
+</ol>
+<div class="ans">y(t) = x₁(t) * x₂(t) = ½ (t − 1)² u(t − 1)</div>
+<div class="tip">Quick check: shifts add (+1 and −2 → net delay 1), and u * r = parabola t²/2.</div>
+
+<h3>2021 · Q3(e)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2021 · 3 marks</span>
+<p>Show that <span class="m">X(jω) = X(s)|<sub>s=jω</sub></span>.</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>Bilateral Laplace transform: X(s) = ∫ x(t) e<sup>−st</sup> dt, with s = σ + jω.</li>
+<li>Put σ = 0 (i.e. s = jω): X(s)|<sub>s=jω</sub> = ∫ x(t) e<sup>−jωt</sup> dt.</li>
+<li>That is exactly the Fourier transform definition X(jω).</li>
+</ol>
+<div class="ans">X(jω) = X(s)|<sub>s=jω</sub>, valid when the ROC of X(s) contains the jω-axis.</div>
+
+<h3>2018 · Q4(a)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2018 · 6 marks</span>
+<p>The impulse response of a system is h(t) = t for 0 ≤ t ≤ 2T, 0 otherwise, and the input is x(t) = 1 for 0 ≤ t ≤ T, 0 otherwise. Find the output y(t).</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>y(t) = ∫ x(τ) h(t − τ) dτ = ∫ (t − τ) dτ over the overlap of 0 ≤ τ ≤ T and 0 ≤ t − τ ≤ 2T.</li>
+<li><b>t &lt; 0:</b> no overlap → y = 0.</li>
+<li><b>0 ≤ t ≤ T:</b> τ from 0 to t: ∫₀<sup>t</sup>(t − τ)dτ = t²/2.</li>
+<li><b>T ≤ t ≤ 2T:</b> τ from 0 to T: ∫₀<sup>T</sup>(t − τ)dτ = Tt − T²/2.</li>
+<li><b>2T ≤ t ≤ 3T:</b> τ from t − 2T to T: ∫(t − τ)dτ = Tt − t²/2 + 3T²/2.</li>
+<li><b>t &gt; 3T:</b> y = 0. Check continuity: at t = T both give T²/2; at 2T both give 3T²/2; at 3T gives 0 ✓.</li>
+</ol>
+<svg width="460" height="190" viewBox="0 0 460 190" font-size="12" font-family="Arial">
+  <g stroke="#999"><line x1="30" y1="160" x2="440" y2="160"/><line x1="50" y1="15" x2="50" y2="170"/></g>
+  <polyline fill="none" stroke="#1f5fbf" stroke-width="2.5" points="34,160.0 42,160.0 50,160.0 58,159.6 66,158.4 74,156.4 82,153.6 90,150.0 98,145.6 106,140.4 114,134.4 122,127.6 130,120.0 138,112.0 146,104.0 154,96.0 162,88.0 170,80.0 178,72.0 186,64.0 194,56.0 202,48.0 210,40.0 218,48.4 226,57.6 234,67.6 242,78.4 250,90.0 258,102.4 266,115.6 274,129.6 282,144.4 290,160.0 298,160.0 306,160.0 314,160.0 322,160.0 330,160.0" />
+  <g stroke="#ddd" stroke-dasharray="3 3"><line x1="130" y1="120" x2="130" y2="160"/><line x1="210" y1="40" x2="210" y2="160"/><line x1="50" y1="120" x2="130" y2="120"/><line x1="50" y1="40" x2="210" y2="40"/></g>
+  <text x="125" y="176">T</text><text x="203" y="176">2T</text><text x="282" y="176">3T</text><text x="432" y="176">t</text>
+  <text x="6" y="124">T²/2</text><text x="2" y="44">3T²/2</text><text x="56" y="20">y(t)</text>
+</svg>
+<p class="note">Sketch drawn to scale: rising parabola, straight line, then a falling parabola back to 0 at t = 3T.</p>
+<div class="tip">Peak: d/dt(Tt − t²/2 + 3T²/2) = T − t = 0 at t = T, which is outside 2T ≤ t ≤ 3T, so on that interval y only falls: the maximum is y(2T) = 3T²/2.</div>
+<div class="ans">y(t) = 0 (t &lt; 0); t²/2 (0 ≤ t ≤ T); Tt − T²/2 (T ≤ t ≤ 2T); Tt − t²/2 + 3T²/2 (2T ≤ t ≤ 3T); 0 (t &gt; 3T)</div>
+
+<h3>2018 · Q4(b)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2018 · 6+4 marks</span>
+<p>Obtain the linear convolution of x(n) = {1, −2, 3, −2} and h(n) = {2, −3, 4} using (i) the cross-table method (ii) the matrix method.</p></div>
+<p class="note">Both sequences assumed to start at n = 0.</p>
+<span class="sollbl">Solution</span>
+<p><b>(i) Cross-table method</b></p>
+<table class="mat">
+<tr><th></th><th>x = 1</th><th>−2</th><th>3</th><th>−2</th></tr>
+<tr><th>h = 2</th><td>2</td><td>−4</td><td>6</td><td>−4</td></tr>
+<tr><th>−3</th><td>−3</td><td>6</td><td>−9</td><td>6</td></tr>
+<tr><th>4</th><td>4</td><td>−8</td><td>12</td><td>−8</td></tr>
+</table>
+<p>Add the diagonals: y(0) = 2 · y(1) = −4 − 3 = −7 · y(2) = 6 + 6 + 4 = 16 · y(3) = −4 − 9 − 8 = −21 · y(4) = 6 + 12 = 18 · y(5) = −8.</p>
+<p><b>(ii) Matrix method</b> — build a 6 × 4 matrix from h (each column shifted down by one) and multiply by x:</p>
+<div class="eq">
+<table class="mat" style="width:auto;display:inline-table">
+<tr><td>2</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>−3</td><td>2</td><td>0</td><td>0</td></tr>
+<tr><td>4</td><td>−3</td><td>2</td><td>0</td></tr>
+<tr><td>0</td><td>4</td><td>−3</td><td>2</td></tr>
+<tr><td>0</td><td>0</td><td>4</td><td>−3</td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>4</td></tr>
+</table> ×
+<table class="mat" style="width:auto;display:inline-table"><tr><td>1</td></tr><tr><td>−2</td></tr><tr><td>3</td></tr><tr><td>−2</td></tr></table> =
+<table class="mat" style="width:auto;display:inline-table"><tr><td>2</td></tr><tr><td>−7</td></tr><tr><td>16</td></tr><tr><td>−21</td></tr><tr><td>18</td></tr><tr><td>−8</td></tr></table>
+</div>
+<p>Check: Σy = 0 = (Σx)(Σh) = 0 × 3 ✓</p>
+<div class="ans">y(n) = {2↑, −7, 16, −21, 18, −8}</div>
+
+<!-- ===================== MODULE 3 ===================== -->
+<h2 id="m3">Module 3 – Fourier Analysis</h2>
+
+<h3>2025 · Q1(a)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2025 · 1 mark</span>
+<p>If a periodic signal has even symmetry, the Fourier series contains</p>
+<div class="opts"><span>(i) only sine terms</span><span>(ii) only cosine terms</span><span>(iii) constant and cosine terms</span><span>(iv) both sine and cosine terms</span></div></div>
+<span class="sollbl">Solution</span>
+<p>For even x(t), b<sub>n</sub> = (2/T)∫x(t) sin nω₀t dt = 0 (even × odd = odd), while a₀ and a<sub>n</sub> can be non-zero.</p>
+<div class="ans">Answer: (iii) constant and cosine terms</div>
+
+<h3>2025 · Q1(b)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2025 · 1 mark</span>
+<p>Fourier transform is applicable to</p>
+<div class="opts"><span>(i) only periodic signals</span><span>(ii) only aperiodic signals</span><span>(iii) both periodic and aperiodic signals</span><span>(iv) only random signals</span></div></div>
+<span class="sollbl">Solution</span>
+<p>Aperiodic signals have a continuous FT; periodic signals have an FT made of impulses at the harmonics (2πc<sub>k</sub>δ(ω − kω₀)).</p>
+<div class="ans">Answer: (iii) both periodic and aperiodic</div>
+
+<h3>2025 · Q1(c)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2025 · 2 marks</span>
+<p>What is Fourier series?</p></div>
+<span class="sollbl">Solution</span>
+<p>A Fourier series represents a periodic signal (period T, ω₀ = 2π/T) as a sum of a DC term and harmonically related sinusoids (or complex exponentials):</p>
+<div class="eq">x(t) = a₀ + Σ<sub>n=1</sub><sup>∞</sup> [a<sub>n</sub> cos nω₀t + b<sub>n</sub> sin nω₀t]  =  Σ<sub>k=−∞</sub><sup>∞</sup> c<sub>k</sub> e<sup>jkω₀t</sup></div>
+
+<h3>2025 · Q1(d)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2025 · 5 marks</span>
+<p>Prove Parseval's theorem of the DTFT.</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>DTFT pair: X(e<sup>jω</sup>) = Σ x[n] e<sup>−jωn</sup>,  x[n] = (1/2π) ∫<sub>−π</sub><sup>π</sup> X(e<sup>jω</sup>) e<sup>jωn</sup> dω.</li>
+<li>Energy: E = Σ<sub>n</sub> |x[n]|² = Σ<sub>n</sub> x[n] x*[n].</li>
+<li>Replace x*[n] by the conjugate of the inverse DTFT: x*[n] = (1/2π) ∫ X*(e<sup>jω</sup>) e<sup>−jωn</sup> dω.</li>
+<li>E = Σ<sub>n</sub> x[n] (1/2π)∫ X*(e<sup>jω</sup>) e<sup>−jωn</sup> dω = (1/2π) ∫ X*(e<sup>jω</sup>) [Σ<sub>n</sub> x[n] e<sup>−jωn</sup>] dω (swap sum and integral).</li>
+<li>The bracket is X(e<sup>jω</sup>), so E = (1/2π) ∫ X*(e<sup>jω</sup>) X(e<sup>jω</sup>) dω.</li>
+</ol>
+<div class="ans">Σ<sub>n=−∞</sub><sup>∞</sup> |x[n]|² = (1/2π) ∫<sub>−π</sub><sup>π</sup> |X(e<sup>jω</sup>)|² dω   (energy in time = energy in frequency)</div>
+
+<h3>2025 · Q1(e)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2025 · 2 marks</span>
+<p>Find the Fourier transform of δ(t).</p></div>
+<span class="sollbl">Solution</span>
+<p>F{δ(t)} = ∫ δ(t) e<sup>−jωt</sup> dt = e<sup>0</sup> = 1 (sifting property).</p>
+<div class="ans">δ(t) ⟷ 1 (flat spectrum: all frequencies with equal amplitude)</div>
+
+<h3>2025 · Q1(f)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2025 · 5 marks</span>
+<p>State the conditions for the existence of Fourier series.</p></div>
+<span class="sollbl">Solution</span>
+<p><b>Dirichlet conditions</b> — a periodic x(t) has a convergent Fourier series if, over one period:</p>
+<ol class="steps">
+<li>x(t) is single-valued.</li>
+<li>x(t) is absolutely integrable: ∫<sub>T</sub> |x(t)| dt &lt; ∞.</li>
+<li>x(t) has a finite number of maxima and minima.</li>
+<li>x(t) has a finite number of finite discontinuities.</li>
+</ol>
+<div class="tip">These are sufficient, not necessary. At a discontinuity the series converges to the average of the left and right values (Gibbs ripple ≈ 9 % appears near the jump).</div>
+
+<h3>2023 · Q2(a)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2023 · 1 mark</span>
+<p>The trigonometric Fourier series of an odd function consists of</p>
+<div class="opts"><span>(i) Cosine terms only</span><span>(ii) Sine terms only</span><span>(iii) Both sine and cosine terms</span><span>(iv) None</span></div></div>
+<span class="sollbl">Solution</span>
+<p>For odd x(t), a₀ = 0 and a<sub>n</sub> = 0 (odd × even = odd integrates to zero); only b<sub>n</sub> remain.</p>
+<div class="ans">Answer: (ii) sine terms only</div>
+
+<h3>2023 · Q2(b)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2023 · 5 marks</span>
+<p>Discuss the concept of trigonometric Fourier series and derive the expressions for its coefficients.</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>A periodic x(t) (period T, ω₀ = 2π/T) is written as
+<div class="eq">x(t) = a₀ + Σ<sub>n=1</sub><sup>∞</sup> (a<sub>n</sub> cos nω₀t + b<sub>n</sub> sin nω₀t)</div>
+The sines and cosines are orthogonal over one period: ∫<sub>T</sub> cos nω₀t cos mω₀t dt = T/2 if m = n, else 0; same for sines; ∫ cos·sin = 0.</li>
+<li><b>a₀:</b> integrate both sides over one period. Every sine/cosine integrates to 0, so ∫x dt = a₀T ⇒ <span class="m">a₀ = (1/T)∫<sub>T</sub> x(t) dt</span>.</li>
+<li><b>a<sub>n</sub>:</b> multiply by cos mω₀t and integrate. By orthogonality only the n = m cosine term survives: ∫x cos mω₀t dt = a<sub>m</sub>T/2 ⇒ <span class="m">a<sub>n</sub> = (2/T)∫<sub>T</sub> x(t) cos nω₀t dt</span>.</li>
+<li><b>b<sub>n</sub>:</b> multiply by sin mω₀t and integrate: <span class="m">b<sub>n</sub> = (2/T)∫<sub>T</sub> x(t) sin nω₀t dt</span>.</li>
+</ol>
+<div class="ans">a₀ = (1/T)∫x dt · a<sub>n</sub> = (2/T)∫x cos nω₀t dt · b<sub>n</sub> = (2/T)∫x sin nω₀t dt</div>
+
+<h3>2023 · Q2(c)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2023 · 5 marks</span>
+<p>Obtain the Fourier transform of (i) the unit step function (ii) the unit impulse function (iii) the signum function.</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li><b>Impulse:</b> F{δ(t)} = ∫δ(t)e<sup>−jωt</sup>dt = 1.</li>
+<li><b>Signum:</b> write sgn(t) = lim<sub>a→0</sub> [e<sup>−at</sup>u(t) − e<sup>at</sup>u(−t)].
+F = lim [1/(a + jω) − 1/(a − jω)] = lim (−2jω)/(a² + ω²) = −2j/ω = <b>2/(jω)</b>.</li>
+<li><b>Unit step:</b> u(t) = ½ + ½ sgn(t). F{½} = ½·2πδ(ω) = πδ(ω), F{½ sgn} = 1/(jω).</li>
+</ol>
+<div class="ans">δ(t) ⟷ 1  ·  sgn(t) ⟷ 2/(jω)  ·  u(t) ⟷ πδ(ω) + 1/(jω)</div>
+
+<h3>2023 · Q2(d)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2023 · 5 marks</span>
+<p>State and prove the following properties of the Fourier transform: (i) time shifting (ii) convolution in the time domain.</p></div>
+<span class="sollbl">Solution</span>
+<p><b>(i) Time shifting:</b> if x(t) ⟷ X(jω), then x(t − t₀) ⟷ e<sup>−jωt₀</sup>X(jω).</p>
+<ol class="steps">
+<li>F{x(t − t₀)} = ∫ x(t − t₀) e<sup>−jωt</sup> dt. Let τ = t − t₀ (dt = dτ).</li>
+<li>= ∫ x(τ) e<sup>−jω(τ + t₀)</sup> dτ = e<sup>−jωt₀</sup> ∫ x(τ)e<sup>−jωτ</sup> dτ = e<sup>−jωt₀</sup>X(jω). (Magnitude unchanged; phase shifted by −ωt₀.)</li>
+</ol>
+<p><b>(ii) Time convolution:</b> x₁(t) * x₂(t) ⟷ X₁(jω)X₂(jω).</p>
+<ol class="steps">
+<li>F{x₁ * x₂} = ∫ [∫ x₁(τ) x₂(t − τ) dτ] e<sup>−jωt</sup> dt.</li>
+<li>Swap the order: = ∫ x₁(τ) [∫ x₂(t − τ) e<sup>−jωt</sup> dt] dτ.</li>
+<li>The inner integral is the FT of a shifted x₂: e<sup>−jωτ</sup>X₂(jω) (by part (i)).</li>
+<li>= X₂(jω) ∫ x₁(τ) e<sup>−jωτ</sup> dτ = X₁(jω) X₂(jω).</li>
+</ol>
+<div class="ans">x(t − t₀) ⟷ e<sup>−jωt₀</sup>X(jω)  ·  x₁ * x₂ ⟷ X₁(jω)·X₂(jω)</div>
+
+<h3>2021 · Q3(a)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2021 · 1 mark</span>
+<p>Find the Fourier series expansion of F(x) = sin³x.</p>
+<div class="opts"><span>(i) ¼ sin x − ¾ cos 3x</span><span>(ii) ¾ sin x − ¼ sin 3x</span><span>(iii) ¼ sin x − ¾ sin 3x</span><span>(iv) ¼ cos x − ¾ cos 3x</span></div></div>
+<span class="sollbl">Solution</span>
+<p>From sin 3x = 3 sin x − 4 sin³x ⇒ sin³x = (3 sin x − sin 3x)/4.</p>
+<div class="ans">Answer: (ii) ¾ sin x − ¼ sin 3x</div>
+
+<h3>2021 · Q3(b)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2021 · 1 mark</span>
+<p>The Fourier transform of a DC signal is</p>
+<div class="opts"><span>(i) 0</span><span>(ii) 1</span><span>(iii) π</span><span>(iv) 2πδ(ω)</span></div></div>
+<span class="sollbl">Solution</span>
+<p>Duality with δ(t) ⟷ 1 gives 1 ⟷ 2πδ(ω): all the energy sits at ω = 0.</p>
+<div class="ans">Answer: (iv) 2πδ(ω)</div>
+
+<h3>2021 · Q3(c)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2021 · 9 marks</span>
+<p>Determine the Fourier series representation of the half-wave rectifier output.</p></div>
+<p class="note">Assumed input A sin ω₀t, so x(t) = A sin ω₀t for 0 ≤ t ≤ T/2 and 0 for T/2 ≤ t ≤ T (period T = 2π/ω₀).</p>
+<span class="sollbl">Solution</span>
+<svg width="560" height="140" viewBox="0 0 560 140" font-size="11" font-family="Arial">
+  <g stroke="#999"><line x1="30" y1="110" x2="540" y2="110"/><line x1="40" y1="15" x2="40" y2="125"/></g>
+  <line x1="40" y1="40" x2="520" y2="40" stroke="#ddd" stroke-dasharray="3 3"/>
+  <polyline points="40.0,110.0 41.2,105.6 42.4,101.2 43.6,96.9 44.8,92.6 46.0,88.4 47.2,84.2 48.4,80.2 49.6,76.3 50.8,72.5 52.0,68.9 53.2,65.4 54.4,62.1 55.6,59.0 56.8,56.1 58.0,53.4 59.2,50.9 60.4,48.7 61.6,46.7 62.8,44.9 64.0,43.4 65.2,42.2 66.4,41.2 67.6,40.6 68.8,40.1 70.0,40.0 71.2,40.1 72.4,40.6 73.6,41.2 74.8,42.2 76.0,43.4 77.2,44.9 78.4,46.7 79.6,48.7 80.8,50.9 82.0,53.4 83.2,56.1 84.4,59.0 85.6,62.1 86.8,65.4 88.0,68.9 89.2,72.5 90.4,76.3 91.6,80.2 92.8,84.2 94.0,88.4 95.2,92.6 96.4,96.9 97.6,101.2 98.8,105.6 100.0,110.0 101.2,110.0 102.4,110.0 103.6,110.0 104.8,110.0 106.0,110.0 107.2,110.0 108.4,110.0 109.6,110.0 110.8,110.0 112.0,110.0 113.2,110.0 114.4,110.0 115.6,110.0 116.8,110.0 118.0,110.0 119.2,110.0 120.4,110.0 121.6,110.0 122.8,110.0 124.0,110.0 125.2,110.0 126.4,110.0 127.6,110.0 128.8,110.0 130.0,110.0 131.2,110.0 132.4,110.0 133.6,110.0 134.8,110.0 136.0,110.0 137.2,110.0 138.4,110.0 139.6,110.0 140.8,110.0 142.0,110.0 143.2,110.0 144.4,110.0 145.6,110.0 146.8,110.0 148.0,110.0 149.2,110.0 150.4,110.0 151.6,110.0 152.8,110.0 154.0,110.0 155.2,110.0 156.4,110.0 157.6,110.0 158.8,110.0 160.0,110.0 161.2,105.6 162.4,101.2 163.6,96.9 164.8,92.6 166.0,88.4 167.2,84.2 168.4,80.2 169.6,76.3 170.8,72.5 172.0,68.9 173.2,65.4 174.4,62.1 175.6,59.0 176.8,56.1 178.0,53.4 179.2,50.9 180.4,48.7 181.6,46.7 182.8,44.9 184.0,43.4 185.2,42.2 186.4,41.2 187.6,40.6 188.8,40.1 190.0,40.0 191.2,40.1 192.4,40.6 193.6,41.2 194.8,42.2 196.0,43.4 197.2,44.9 198.4,46.7 199.6,48.7 200.8,50.9 202.0,53.4 203.2,56.1 204.4,59.0 205.6,62.1 206.8,65.4 208.0,68.9 209.2,72.5 210.4,76.3 211.6,80.2 212.8,84.2 214.0,88.4 215.2,92.6 216.4,96.9 217.6,101.2 218.8,105.6 220.0,110.0 221.2,110.0 222.4,110.0 223.6,110.0 224.8,110.0 226.0,110.0 227.2,110.0 228.4,110.0 229.6,110.0 230.8,110.0 232.0,110.0 233.2,110.0 234.4,110.0 235.6,110.0 236.8,110.0 238.0,110.0 239.2,110.0 240.4,110.0 241.6,110.0 242.8,110.0 244.0,110.0 245.2,110.0 246.4,110.0 247.6,110.0 248.8,110.0 250.0,110.0 251.2,110.0 252.4,110.0 253.6,110.0 254.8,110.0 256.0,110.0 257.2,110.0 258.4,110.0 259.6,110.0 260.8,110.0 262.0,110.0 263.2,110.0 264.4,110.0 265.6,110.0 266.8,110.0 268.0,110.0 269.2,110.0 270.4,110.0 271.6,110.0 272.8,110.0 274.0,110.0 275.2,110.0 276.4,110.0 277.6,110.0 278.8,110.0 280.0,110.0 281.2,105.6 282.4,101.2 283.6,96.9 284.8,92.6 286.0,88.4 287.2,84.2 288.4,80.2 289.6,76.3 290.8,72.5 292.0,68.9 293.2,65.4 294.4,62.1 295.6,59.0 296.8,56.1 298.0,53.4 299.2,50.9 300.4,48.7 301.6,46.7 302.8,44.9 304.0,43.4 305.2,42.2 306.4,41.2 307.6,40.6 308.8,40.1 310.0,40.0 311.2,40.1 312.4,40.6 313.6,41.2 314.8,42.2 316.0,43.4 317.2,44.9 318.4,46.7 319.6,48.7 320.8,50.9 322.0,53.4 323.2,56.1 324.4,59.0 325.6,62.1 326.8,65.4 328.0,68.9 329.2,72.5 330.4,76.3 331.6,80.2 332.8,84.2 334.0,88.4 335.2,92.6 336.4,96.9 337.6,101.2 338.8,105.6 340.0,110.0 341.2,110.0 342.4,110.0 343.6,110.0 344.8,110.0 346.0,110.0 347.2,110.0 348.4,110.0 349.6,110.0 350.8,110.0 352.0,110.0 353.2,110.0 354.4,110.0 355.6,110.0 356.8,110.0 358.0,110.0 359.2,110.0 360.4,110.0 361.6,110.0 362.8,110.0 364.0,110.0 365.2,110.0 366.4,110.0 367.6,110.0 368.8,110.0 370.0,110.0 371.2,110.0 372.4,110.0 373.6,110.0 374.8,110.0 376.0,110.0 377.2,110.0 378.4,110.0 379.6,110.0 380.8,110.0 382.0,110.0 383.2,110.0 384.4,110.0 385.6,110.0 386.8,110.0 388.0,110.0 389.2,110.0 390.4,110.0 391.6,110.0 392.8,110.0 394.0,110.0 395.2,110.0 396.4,110.0 397.6,110.0 398.8,110.0 400.0,110.0 401.2,105.6 402.4,101.2 403.6,96.9 404.8,92.6 406.0,88.4 407.2,84.2 408.4,80.2 409.6,76.3 410.8,72.5 412.0,68.9 413.2,65.4 414.4,62.1 415.6,59.0 416.8,56.1 418.0,53.4 419.2,50.9 420.4,48.7 421.6,46.7 422.8,44.9 424.0,43.4 425.2,42.2 426.4,41.2 427.6,40.6 428.8,40.1 430.0,40.0 431.2,40.1 432.4,40.6 433.6,41.2 434.8,42.2 436.0,43.4 437.2,44.9 438.4,46.7 439.6,48.7 440.8,50.9 442.0,53.4 443.2,56.1 444.4,59.0 445.6,62.1 446.8,65.4 448.0,68.9 449.2,72.5 450.4,76.3 451.6,80.2 452.8,84.2 454.0,88.4 455.2,92.6 456.4,96.9 457.6,101.2 458.8,105.6 460.0,110.0 461.2,110.0 462.4,110.0 463.6,110.0 464.8,110.0 466.0,110.0 467.2,110.0 468.4,110.0 469.6,110.0 470.8,110.0 472.0,110.0 473.2,110.0 474.4,110.0 475.6,110.0 476.8,110.0 478.0,110.0 479.2,110.0 480.4,110.0 481.6,110.0 482.8,110.0 484.0,110.0 485.2,110.0 486.4,110.0 487.6,110.0 488.8,110.0 490.0,110.0 491.2,110.0 492.4,110.0 493.6,110.0 494.8,110.0 496.0,110.0 497.2,110.0 498.4,110.0 499.6,110.0 500.8,110.0 502.0,110.0 503.2,110.0 504.4,110.0 505.6,110.0 506.8,110.0 508.0,110.0 509.2,110.0 510.4,110.0 511.6,110.0 512.8,110.0 514.0,110.0 515.2,110.0 516.4,110.0 517.6,110.0 518.8,110.0 520.0,110.0" fill="none" stroke="#1f5fbf" stroke-width="2.2"/>
+  <text x="26" y="44">A</text><text x="96" y="125">T/2</text><text x="155" y="125">T</text><text x="273" y="125">2T</text><text x="532" y="125">t</text><text x="46" y="20">x(t): half-wave rectified A sin ω₀t</text>
+</svg>
+<ol class="steps">
+<li><b>DC term:</b> a₀ = (1/T)∫₀<sup>T/2</sup> A sin ω₀t dt = (A/(ω₀T))[−cos ω₀t]₀<sup>T/2</sup> = (A/2π)(2) = <b>A/π</b>.</li>
+<li><b>a<sub>n</sub>:</b> a<sub>n</sub> = (2/T)∫₀<sup>T/2</sup> A sin ω₀t cos nω₀t dt. Using 2 sin A cos B = sin(A + B) + sin(A − B) and θ = ω₀t:
+<div class="eq">a<sub>n</sub> = (A/2π)∫₀<sup>π</sup>[sin(1 + n)θ + sin(1 − n)θ] dθ = (A/2π)[(1 − cos(1+n)π)/(1+n) + (1 − cos(1−n)π)/(1−n)]</div>
+For odd n (n ≠ 1): cos(1 ± n)π = 1 ⇒ a<sub>n</sub> = 0. For even n: cos(1 ± n)π = −1 ⇒ a<sub>n</sub> = (A/π)[1/(1+n) + 1/(1−n)] = <b>−2A/(π(n² − 1))</b>. For n = 1: a₁ = (A/π)∫₀<sup>π</sup> sin θ cos θ dθ = 0.</li>
+<li><b>b<sub>n</sub>:</b> b<sub>n</sub> = (A/π)∫₀<sup>π</sup> sin θ sin nθ dθ. For n = 1: (A/π)(π/2) = <b>A/2</b>. For n ≥ 2: (A/2π)[sin(n−1)θ/(n−1) − sin(n+1)θ/(n+1)]₀<sup>π</sup> = 0.</li>
+<li>So only the DC term, the fundamental sine and even cosine harmonics remain: a₂ = −2A/3π, a₄ = −2A/15π, a₆ = −2A/35π, …</li>
+</ol>
+<div class="ans">x(t) = A/π + (A/2) sin ω₀t − (2A/π) [cos 2ω₀t/3 + cos 4ω₀t/15 + cos 6ω₀t/35 + …] = A/π + (A/2) sin ω₀t − (2A/π) Σ<sub>k=1</sub><sup>∞</sup> cos(2kω₀t)/(4k² − 1)</div>
+
+<h3>2021 · Q3(d)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2021 · 3 marks</span>
+<p>State three advantages of the Fourier transform.</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>Converts convolution in time into simple multiplication in frequency (Y = X·H), making LTI analysis algebraic.</li>
+<li>Shows the frequency content (spectrum, bandwidth) of a signal — essential for filter design, modulation and sampling.</li>
+<li>Works for aperiodic signals (unlike the Fourier series) and, using impulses, for periodic signals too; differentiation becomes multiplication by jω, so differential equations become algebraic equations. (Also: fast computation via FFT.)</li>
+</ol>
+
+<h3>2021 · Q3(e)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2021 · 3 marks</span>
+<p>State the conditions for existence of the Fourier transform.</p></div>
+<span class="sollbl">Solution</span>
+<p>Dirichlet conditions for the FT (sufficient):</p>
+<ol class="steps">
+<li>x(t) is absolutely integrable: ∫<sub>−∞</sub><sup>∞</sup> |x(t)| dt &lt; ∞.</li>
+<li>x(t) has a finite number of maxima and minima in any finite interval.</li>
+<li>x(t) has a finite number of finite discontinuities in any finite interval.</li>
+</ol>
+<div class="tip">Signals like u(t), sgn(t), cos ω₀t break condition 1 but still have FTs using impulses (generalised functions).</div>
+
+<h3>2021 · Q3(f)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2021 · 10 marks</span>
+<p>Determine the Fourier transform of the periodic pulse function shown below.</p>
+<svg width="600" height="140" viewBox="0 0 600 140" font-size="11" font-family="Arial">
+  <g stroke="#999"><line x1="20" y1="110" x2="580" y2="110"/><line x1="300" y1="25" x2="300" y2="125"/></g>
+  <g fill="#dbe7f8" stroke="#1f5fbf" stroke-width="2">
+    <rect x="75" y="50" width="50" height="60"/><rect x="175" y="50" width="50" height="60"/><rect x="275" y="50" width="50" height="60"/><rect x="375" y="50" width="50" height="60"/><rect x="475" y="50" width="50" height="60"/>
+  </g>
+  <text x="304" y="46">1</text><text x="304" y="22">x(t)</text>
+  <text x="88" y="126">−2T</text><text x="190" y="126">−T</text><text x="238" y="126">−T/2</text><text x="266" y="126">−a</text><text x="296" y="126">0</text><text x="322" y="126">a</text><text x="342" y="126">T/2</text><text x="395" y="126">T</text><text x="492" y="126">2T</text><text x="572" y="126">t</text>
+  <g stroke="#bbb"><line x1="250" y1="107" x2="250" y2="113"/><line x1="350" y1="107" x2="350" y2="113"/></g>
+</svg>
+<p class="figcap">Figure (redrawn): rectangular pulses of height 1 and width 2a, centred at 0, ±T, ±2T, … (period T)</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>A periodic signal has FT X(ω) = 2π Σ c<sub>k</sub> δ(ω − kω₀), ω₀ = 2π/T, so first find the exponential Fourier coefficients c<sub>k</sub>.</li>
+<li><div class="eq">c<sub>k</sub> = (1/T)∫<sub>−a</sub><sup>a</sup> e<sup>−jkω₀t</sup> dt = (1/T)·[e<sup>jkω₀a</sup> − e<sup>−jkω₀a</sup>]/(jkω₀) = 2 sin(kω₀a)/(kω₀T) = sin(kω₀a)/(kπ)</div></li>
+<li>DC term (k = 0): c₀ = (1/T)(2a) = 2a/T (the limit of the formula agrees).</li>
+<li>Insert into X(ω):
+<div class="eq">X(ω) = 2π Σ<sub>k</sub> c<sub>k</sub> δ(ω − kω₀) = Σ<sub>k=−∞</sub><sup>∞</sup> (2 sin(kω₀a)/k) δ(ω − kω₀),  with the k = 0 term = (4πa/T) δ(ω)</div></li>
+<li>Equivalent sinc form: X(ω) = (4πa/T) Σ sinc(kω₀a) δ(ω − 2πk/T), where sinc(x) = sin x / x.</li>
+</ol>
+<svg width="600" height="150" viewBox="0 0 600 150" font-size="10" font-family="Arial">
+  <line x1="40" y1="100" x2="570" y2="100" stroke="#999"/>
+  <polyline points="40.0,90.7 44.0,90.2 48.0,89.9 52.0,89.8 56.0,89.7 60.0,89.9 64.0,90.2 68.0,90.7 72.0,91.4 76.0,92.2 80.0,93.2 84.0,94.3 88.0,95.6 92.0,97.0 96.0,98.4 100.0,100.0 104.0,101.6 108.0,103.3 112.0,105.0 116.0,106.7 120.0,108.3 124.0,109.9 128.0,111.4 132.0,112.8 136.0,114.0 140.0,115.1 144.0,116.0 148.0,116.7 152.0,117.2 156.0,117.4 160.0,117.3 164.0,116.9 168.0,116.3 172.0,115.3 176.0,114.1 180.0,112.5 184.0,110.6 188.0,108.4 192.0,105.9 196.0,103.1 200.0,100.0 204.0,96.7 208.0,93.1 212.0,89.3 216.0,85.4 220.0,81.3 224.0,77.1 228.0,72.7 232.0,68.4 236.0,64.0 240.0,59.6 244.0,55.3 248.0,51.1 252.0,47.1 256.0,43.2 260.0,39.5 264.0,36.0 268.0,32.8 272.0,29.9 276.0,27.4 280.0,25.2 284.0,23.3 288.0,21.9 292.0,20.8 296.0,20.2 300.0,20.0 304.0,20.2 308.0,20.8 312.0,21.9 316.0,23.3 320.0,25.2 324.0,27.4 328.0,29.9 332.0,32.8 336.0,36.0 340.0,39.5 344.0,43.2 348.0,47.1 352.0,51.1 356.0,55.3 360.0,59.6 364.0,64.0 368.0,68.4 372.0,72.7 376.0,77.1 380.0,81.3 384.0,85.4 388.0,89.3 392.0,93.1 396.0,96.7 400.0,100.0 404.0,103.1 408.0,105.9 412.0,108.4 416.0,110.6 420.0,112.5 424.0,114.1 428.0,115.3 432.0,116.3 436.0,116.9 440.0,117.3 444.0,117.4 448.0,117.2 452.0,116.7 456.0,116.0 460.0,115.1 464.0,114.0 468.0,112.8 472.0,111.4 476.0,109.9 480.0,108.3 484.0,106.7 488.0,105.0 492.0,103.3 496.0,101.6 500.0,100.0 504.0,98.4 508.0,97.0 512.0,95.6 516.0,94.3 520.0,93.2 524.0,92.2 528.0,91.4 532.0,90.7 536.0,90.2 540.0,89.9 544.0,89.7 548.0,89.8 552.0,89.9 556.0,90.2 560.0,90.7" fill="none" stroke="#e6c25a" stroke-dasharray="4 3"/>
+  <g stroke="#1f5fbf" stroke-width="2" fill="#1f5fbf"><line x1="60" y1="100" x2="60" y2="89.9"/><polygon points="56,93.9 64,93.9 60,89.9"/><line x1="140" y1="100" x2="140" y2="115.1"/><polygon points="136,111.1 144,111.1 140,115.1"/><line x1="180" y1="100" x2="180" y2="112.5"/><polygon points="176,108.5 184,108.5 180,112.5"/><line x1="220" y1="100" x2="220" y2="81.3"/><polygon points="216,85.3 224,85.3 220,81.3"/><line x1="260" y1="100" x2="260" y2="39.5"/><polygon points="256,43.5 264,43.5 260,39.5"/><line x1="300" y1="100" x2="300" y2="20.0"/><polygon points="296,24.0 304,24.0 300,20.0"/><line x1="340" y1="100" x2="340" y2="39.5"/><polygon points="336,43.5 344,43.5 340,39.5"/><line x1="380" y1="100" x2="380" y2="81.3"/><polygon points="376,85.3 384,85.3 380,81.3"/><line x1="420" y1="100" x2="420" y2="112.5"/><polygon points="416,108.5 424,108.5 420,112.5"/><line x1="460" y1="100" x2="460" y2="115.1"/><polygon points="456,111.1 464,111.1 460,115.1"/><line x1="540" y1="100" x2="540" y2="89.9"/><polygon points="536,93.9 544,93.9 540,89.9"/></g>
+  <text x="54" y="130">-6ω₀</text><text x="94" y="92">-5ω₀</text><text x="134" y="92">-4ω₀</text><text x="174" y="92">-3ω₀</text><text x="214" y="130">-2ω₀</text><text x="254" y="130">-1ω₀</text><text x="297" y="130">0</text><text x="334" y="130">1ω₀</text><text x="374" y="130">2ω₀</text><text x="414" y="92">3ω₀</text><text x="454" y="92">4ω₀</text><text x="494" y="92">5ω₀</text><text x="534" y="130">6ω₀</text>
+  <text x="40" y="14" font-size="11">X(ω) for a = T/5: impulses of area 2πc<tspan baseline-shift="sub" font-size="8">k</tspan> at kω₀ under a sinc envelope (zeros where kω₀a = mπ)</text>
+</svg>
+<div class="ans">X(ω) = Σ<sub>k=−∞</sub><sup>∞</sup> (2 sin(2πka/T)/k) δ(ω − 2πk/T)  [k = 0 term: (4πa/T)δ(ω)] — impulses at the harmonics with a sinc envelope</div>
+
+<h3>2021 · Q3(g)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2021 · 10 marks</span>
+<p>Compute the 4-point DFT of the causal three-sample sequence x[n] = 1/3 for 0 ≤ n ≤ 2, 0 otherwise.</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>Pad to N = 4: x = {1/3, 1/3, 1/3, 0}. DFT: X[k] = Σ<sub>n=0</sub><sup>3</sup> x[n] W<sub>4</sub><sup>nk</sup>, W₄ = e<sup>−j2π/4</sup> = −j.</li>
+<li>Powers of W₄: W⁰ = 1, W¹ = −j, W² = −1, W³ = j.</li>
+<li>Matrix form:
+<div class="eq">
+<table class="mat" style="width:auto;display:inline-table"><tr><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td>1</td><td>−j</td><td>−1</td><td>j</td></tr><tr><td>1</td><td>−1</td><td>1</td><td>−1</td></tr><tr><td>1</td><td>j</td><td>−1</td><td>−j</td></tr></table> ×
+<table class="mat" style="width:auto;display:inline-table"><tr><td>1/3</td></tr><tr><td>1/3</td></tr><tr><td>1/3</td></tr><tr><td>0</td></tr></table></div></li>
+<li>X[0] = (1 + 1 + 1)/3 = 1</li>
+<li>X[1] = (1 − j − 1)/3 = −j/3</li>
+<li>X[2] = (1 − 1 + 1)/3 = 1/3</li>
+<li>X[3] = (1 + j − 1)/3 = j/3</li>
+</ol>
+<div class="ans">X[k] = {1, −j/3, 1/3, j/3};  |X[k]| = {1, 1/3, 1/3, 1/3}, ∠X[k] = {0, −90°, 0, +90°}</div>
+
+<!-- ===================== MODULE 4 ===================== -->
+<h2 id="m4">Module 4 – Laplace Transform</h2>
+
+<h3>2025 · Q1(a)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2025 · 1 mark</span>
+<p>What is the ROC of <span class="m">x(t) = e<sup>−2t</sup>u(t) + e<sup>−3t</sup>u(t)</span>?</p>
+<div class="opts"><span>(i) σ &gt; 2</span><span>(ii) σ &gt; 3</span><span>(iii) σ &gt; −3</span><span>(iv) σ &gt; −2</span></div></div>
+<span class="sollbl">Solution</span>
+<p>ROCs are σ &gt; −2 and σ &gt; −3; the sum needs both, i.e. the intersection σ &gt; −2 (right of the right-most pole).</p>
+<div class="ans">Answer: (iv) σ &gt; −2</div>
+
+<h3>2025 · Q1(b)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2025 · 5+2 marks</span>
+<p>Find the Laplace transform of the signal <span class="m">x(t) = e<sup>−b|t|</sup></span>. Also plot its ROC.</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>Split: x(t) = e<sup>−bt</sup>u(t) + e<sup>bt</sup>u(−t).</li>
+<li>Right-sided part: L{e<sup>−bt</sup>u(t)} = 1/(s + b), ROC σ &gt; −b.</li>
+<li>Left-sided part: ∫<sub>−∞</sub><sup>0</sup> e<sup>bt</sup>e<sup>−st</sup>dt = −1/(s − b), ROC σ &lt; b.</li>
+<li>Add: X(s) = 1/(s + b) − 1/(s − b) = −2b/(s² − b²) = 2b/(b² − s²).</li>
+<li>ROC = intersection: −b &lt; σ &lt; b. This strip exists only if b &gt; 0; if b ≤ 0 the LT does not exist.</li>
+</ol>
+<svg width="320" height="200" viewBox="0 0 320 200" font-size="12" font-family="Arial">
+  <rect x="110" y="15" width="100" height="170" fill="#dbe7f8"/>
+  <g stroke="#999"><line x1="20" y1="100" x2="300" y2="100"/><line x1="160" y1="10" x2="160" y2="190"/></g>
+  <g stroke="#1f5fbf" stroke-dasharray="5 4"><line x1="110" y1="15" x2="110" y2="185"/><line x1="210" y1="15" x2="210" y2="185"/></g>
+  <g stroke="#c0392b" stroke-width="2.5"><line x1="104" y1="94" x2="116" y2="106"/><line x1="104" y1="106" x2="116" y2="94"/><line x1="204" y1="94" x2="216" y2="106"/><line x1="204" y1="106" x2="216" y2="94"/></g>
+  <text x="96" y="118">−b</text><text x="212" y="118">b</text><text x="292" y="94">σ</text><text x="166" y="18">jω</text><text x="120" y="60">ROC</text>
+</svg>
+<div class="ans">X(s) = 2b/(b² − s²) = −2b/((s − b)(s + b)),  ROC: −b &lt; Re(s) &lt; b  (b &gt; 0)</div>
+
+<h3>2025 · Q1(c)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2025 · 4 marks</span>
+<p>Compare the Laplace transform and the Z-transform.</p></div>
+<span class="sollbl">Solution</span>
+<table>
+<tr><th>Laplace transform</th><th>Z-transform</th></tr>
+<tr><td>For continuous-time signals x(t)</td><td>For discrete-time sequences x[n]</td></tr>
+<tr><td>X(s) = ∫ x(t)e<sup>−st</sup>dt, s = σ + jω</td><td>X(z) = Σ x[n]z<sup>−n</sup>, z = re<sup>jω</sup></td></tr>
+<tr><td>ROC: vertical strips / half-planes in the s-plane</td><td>ROC: rings (annuli) in the z-plane</td></tr>
+<tr><td>Fourier transform on the jω-axis (σ = 0)</td><td>DTFT on the unit circle |z| = 1</td></tr>
+<tr><td>Causal stable: all poles in the left half-plane</td><td>Causal stable: all poles inside the unit circle</td></tr>
+<tr><td>Solves differential equations</td><td>Solves difference equations</td></tr>
+</table>
+<p>Link: for a sampled signal, z = e<sup>sT<sub>s</sub></sup> maps the left half s-plane into the inside of the unit circle.</p>
+
+<h3>2023 · Q2(a)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2023 · 4 marks</span>
+<p>Define the Laplace transform and discuss its existence.</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li><b>Definition</b> (bilateral): X(s) = ∫<sub>−∞</sub><sup>∞</sup> x(t) e<sup>−st</sup> dt, s = σ + jω. Unilateral: ∫<sub>0⁻</sub><sup>∞</sup>. Inverse: x(t) = (1/2πj)∫<sub>σ−j∞</sub><sup>σ+j∞</sup> X(s)e<sup>st</sup> ds.</li>
+<li><b>Existence:</b> X(s) is the FT of x(t)e<sup>−σt</sup>, so it exists for those σ for which ∫|x(t)|e<sup>−σt</sup> dt &lt; ∞. The set of such s is the <b>ROC</b>.</li>
+<li>Sufficient condition: x(t) is piecewise continuous and of <b>exponential order</b>: |x(t)| ≤ Me<sup>αt</sup> for large t; then the LT exists for σ &gt; α.</li>
+<li>Example: e<sup>t²</sup> grows faster than any exponential, so it has no Laplace transform.</li>
+</ol>
+
+<h3>2023 · Q2(b)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2023 · 4 marks</span>
+<p>Prove that the signals x(t) = e<sup>−at</sup>u(t) and x(t) = −e<sup>−at</sup>u(−t) have the same Laplace transform but differ only in ROC.</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>L{e<sup>−at</sup>u(t)} = ∫₀<sup>∞</sup> e<sup>−(s+a)t</sup>dt = [−e<sup>−(s+a)t</sup>/(s+a)]₀<sup>∞</sup> = 1/(s + a), finite only if Re(s + a) &gt; 0 ⇒ <b>σ &gt; −a</b>.</li>
+<li>L{−e<sup>−at</sup>u(−t)} = −∫<sub>−∞</sub><sup>0</sup> e<sup>−(s+a)t</sup>dt = −[−e<sup>−(s+a)t</sup>/(s+a)]<sub>−∞</sub><sup>0</sup> = 1/(s + a), finite only if Re(s + a) &lt; 0 ⇒ <b>σ &lt; −a</b>.</li>
+</ol>
+<div class="ans">Both give X(s) = 1/(s + a); right-sided ROC σ &gt; −a, left-sided ROC σ &lt; −a. So the ROC must always be stated with X(s).</div>
+
+<h3>2023 · Q2(c)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2023 · 7 marks</span>
+<p>Find the inverse Laplace transform of <span class="m">X(s) = 1/((s + 4)(s − 2))</span> if the ROC is (i) Re(s) &lt; −4 (ii) Re(s) &gt; 2 (iii) −4 &lt; Re(s) &lt; 2.</p></div>
+<p class="note">Source shows "X(S)=1(s+4)(s−2)" and cut-off ROC text; read as 1/((s+4)(s−2)) with the three ROCs from the original paper.</p>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>Partial fractions: A at s = 2: 1/(2 + 4) = 1/6;  B at s = −4: 1/(−4 − 2) = −1/6.
+<div class="eq">X(s) = (1/6)·1/(s − 2) − (1/6)·1/(s + 4)</div></li>
+<li>Rule: a pole to the <b>left</b> of the ROC gives a right-sided term e<sup>pt</sup>u(t); a pole to the <b>right</b> of the ROC gives a left-sided term −e<sup>pt</sup>u(−t).</li>
+<li><b>(i) Re(s) &lt; −4:</b> both poles to the right ⇒ both left-sided: x(t) = −(1/6)e<sup>2t</sup>u(−t) + (1/6)e<sup>−4t</sup>u(−t).</li>
+<li><b>(ii) Re(s) &gt; 2:</b> both poles to the left ⇒ both right-sided (causal): x(t) = (1/6)(e<sup>2t</sup> − e<sup>−4t</sup>)u(t).</li>
+<li><b>(iii) −4 &lt; Re(s) &lt; 2:</b> pole −4 left (right-sided), pole 2 right (left-sided): x(t) = −(1/6)e<sup>2t</sup>u(−t) − (1/6)e<sup>−4t</sup>u(t).</li>
+</ol>
+<svg width="600" height="140" viewBox="0 0 600 140" font-size="11" font-family="Arial">
+  <g><rect x="10" y="15" width="50" height="110" fill="#dbe7f8"/><rect x="350" y="15" width="40" height="110" fill="#dbe7f8"/><rect x="460" y="15" width="90" height="110" fill="#dbe7f8"/></g>
+  <g stroke="#999"><line x1="10" y1="70" x2="190" y2="70"/><line x1="210" y1="70" x2="390" y2="70"/><line x1="410" y1="70" x2="590" y2="70"/><line x1="110" y1="15" x2="110" y2="125"/><line x1="310" y1="15" x2="310" y2="125"/><line x1="510" y1="15" x2="510" y2="125"/></g>
+  <g stroke="#c0392b" stroke-width="2"><path d="M55 65 l10 10 M55 75 l10 -10 M145 65 l10 10 M145 75 l10 -10 M255 65 l10 10 M255 75 l10 -10 M345 65 l10 10 M345 75 l10 -10 M455 65 l10 10 M455 75 l10 -10 M545 65 l10 10 M545 75 l10 -10"/></g>
+  <text x="52" y="90">−4</text><text x="147" y="90">2</text><text x="250" y="90">−4</text><text x="347" y="90">2</text><text x="450" y="90">−4</text><text x="547" y="90">2</text>
+  <text x="40" y="138">(i) σ &lt; −4</text><text x="250" y="138">(ii) σ &gt; 2</text><text x="440" y="138">(iii) −4 &lt; σ &lt; 2</text>
+</svg>
+<div class="ans">(i) x = (1/6)(e<sup>−4t</sup> − e<sup>2t</sup>)u(−t)  ·  (ii) x = (1/6)(e<sup>2t</sup> − e<sup>−4t</sup>)u(t)  ·  (iii) x = −(1/6)e<sup>2t</sup>u(−t) − (1/6)e<sup>−4t</sup>u(t)</div>
+
+<h3>2018 · Q3(a)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2018 · 3 marks</span>
+<p>Establish the relation between the Fourier transform and the Laplace transform from their basic definitions.</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>LT: X(s) = ∫ x(t)e<sup>−st</sup>dt. Put s = σ + jω: X(σ + jω) = ∫ [x(t)e<sup>−σt</sup>] e<sup>−jωt</sup> dt.</li>
+<li>So the LT of x(t) is the <b>FT of x(t)e<sup>−σt</sup></b>: X(s) = F{x(t)e<sup>−σt</sup>}.</li>
+<li>With σ = 0 (s = jω): X(s)|<sub>s=jω</sub> = ∫ x(t)e<sup>−jωt</sup>dt = X(jω), provided the ROC includes the jω-axis.</li>
+</ol>
+<div class="ans">X(jω) = X(s)|<sub>s=jω</sub>; the FT is the LT evaluated on the imaginary axis (the LT is a generalisation of the FT).</div>
+
+<h3>2018 · Q3(b)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2018 · 4 marks</span>
+<p>Find the Laplace transform of <span class="m">x(t) = 3e<sup>−2t</sup>u(t) − 2e<sup>−t</sup>u(t)</span> and plot the ROC.</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>3e<sup>−2t</sup>u(t) ⟷ 3/(s + 2), ROC σ &gt; −2.  2e<sup>−t</sup>u(t) ⟷ 2/(s + 1), ROC σ &gt; −1.</li>
+<li>X(s) = 3/(s + 2) − 2/(s + 1) = [3(s + 1) − 2(s + 2)]/((s + 1)(s + 2)) = (s − 1)/((s + 1)(s + 2)).</li>
+<li>ROC = intersection = σ &gt; −1. Zero at s = 1, poles at −1, −2.</li>
+</ol>
+<svg width="320" height="180" viewBox="0 0 320 180" font-size="12" font-family="Arial">
+  <rect x="140" y="15" width="170" height="150" fill="#dbe7f8"/>
+  <g stroke="#999"><line x1="20" y1="90" x2="305" y2="90"/><line x1="190" y1="10" x2="190" y2="170"/></g>
+  <line x1="140" y1="15" x2="140" y2="165" stroke="#1f5fbf" stroke-dasharray="5 4"/>
+  <g stroke="#c0392b" stroke-width="2.5"><path d="M134 84 l12 12 M134 96 l12 -12 M84 84 l12 12 M84 96 l12 -12"/></g>
+  <circle cx="240" cy="90" r="6" fill="none" stroke="#0f7a43" stroke-width="2.5"/>
+  <text x="130" y="110">−1</text><text x="80" y="110">−2</text><text x="236" y="110">1</text><text x="296" y="84">σ</text><text x="196" y="18">jω</text><text x="220" y="50">ROC σ &gt; −1</text>
+</svg>
+<div class="ans">X(s) = (s − 1)/((s + 1)(s + 2)), ROC: Re(s) &gt; −1</div>
+
+<h3>2018 · Q3(c)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2018 · 3 marks</span>
+<p>State the initial and final value theorems for the Laplace transform.</p></div>
+<span class="sollbl">Solution</span>
+<div class="eq">Initial value theorem: x(0⁺) = lim<sub>t→0⁺</sub> x(t) = lim<sub>s→∞</sub> s X(s)   (x causal, no impulse at t = 0)<br>
+Final value theorem: x(∞) = lim<sub>t→∞</sub> x(t) = lim<sub>s→0</sub> s X(s)   (valid only if all poles of sX(s) lie in the left half-plane)</div>
+<div class="tip">Example: X(s) = 1/(s(s + 2)): x(0⁺) = lim s→∞ of 1/(s + 2) = 0; x(∞) = lim s→0 of 1/(s + 2) = 1/2.</div>
+
+<!-- ===================== MODULE 5 ===================== -->
+<h2 id="m5">Module 5 – The Z-Transform</h2>
+
+<h3>2025 · Q1(a)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2025 · 1 mark</span>
+<p>What is the z-transform of x(n) = {2, 4, 5, 7, 0, 1}?</p>
+<div class="opts"><span>(i) 2 + 4z + 5z² + 7z³ + z⁴</span><span>(ii) 2 + 4z + 5z² + 7z³ + z⁵</span><span>(iii) 2 + 4z<sup>−1</sup> + 5z<sup>−2</sup> + 7z<sup>−3</sup> + z<sup>−5</sup></span><span>(iv) 2z² + 4z + 5 + 7z<sup>−1</sup> + z<sup>−3</sup></span></div></div>
+<p class="note">No origin arrow is shown; the first sample is taken as n = 0 (the usual convention).</p>
+<span class="sollbl">Solution</span>
+<p>X(z) = Σ x(n)z<sup>−n</sup> = 2 + 4z<sup>−1</sup> + 5z<sup>−2</sup> + 7z<sup>−3</sup> + 0·z<sup>−4</sup> + 1·z<sup>−5</sup> (ROC: all z except z = 0). Option (iv) would be correct only if the arrow were on the 5.</p>
+<div class="ans">Answer: (iii)</div>
+
+<h3>2025 · Q1(b)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2025 · 7 marks</span>
+<p>Prove the convolution property of the Z-transform.</p></div>
+<span class="sollbl">Solution</span>
+<p><b>Statement:</b> if x₁(n) ⟷ X₁(z) (ROC R₁) and x₂(n) ⟷ X₂(z) (ROC R₂), then x₁(n) * x₂(n) ⟷ X₁(z)X₂(z), with ROC containing R₁ ∩ R₂.</p>
+<ol class="steps">
+<li>y(n) = x₁(n) * x₂(n) = Σ<sub>k</sub> x₁(k) x₂(n − k).</li>
+<li>Y(z) = Σ<sub>n</sub> y(n)z<sup>−n</sup> = Σ<sub>n</sub> Σ<sub>k</sub> x₁(k) x₂(n − k) z<sup>−n</sup>.</li>
+<li>Swap the sums: Y(z) = Σ<sub>k</sub> x₁(k) Σ<sub>n</sub> x₂(n − k) z<sup>−n</sup>.</li>
+<li>Put m = n − k (z<sup>−n</sup> = z<sup>−k</sup>z<sup>−m</sup>): inner sum = z<sup>−k</sup> Σ<sub>m</sub> x₂(m)z<sup>−m</sup> = z<sup>−k</sup>X₂(z).</li>
+<li>Y(z) = X₂(z) Σ<sub>k</sub> x₁(k) z<sup>−k</sup> = X₁(z)X₂(z).</li>
+</ol>
+<div class="ans">Z{x₁(n) * x₂(n)} = X₁(z)·X₂(z), ROC ⊇ R₁ ∩ R₂ (convolution in time = multiplication in z)</div>
+<div class="tip">Example: {1, 1} * {1, 2}: (1 + z<sup>−1</sup>)(1 + 2z<sup>−1</sup>) = 1 + 3z<sup>−1</sup> + 2z<sup>−2</sup> ⇒ {1, 3, 2} ✓</div>
+
+<h3>2023 · Q2(a)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2023 · 6 marks</span>
+<p>Find the inverse Z-transform of <span class="m">X(z) = z/((z + 2)(z − 3))</span> when the ROC is (i) |z| &lt; 2 (ii) 2 &lt; |z| &lt; 3.</p></div>
+<p class="note">Source text is cut after "|z|"; the ROCs are read as (i) |z| &lt; 2 and (ii) 2 &lt; |z| &lt; 3 from the page markup.</p>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>Expand X(z)/z: 1/((z + 2)(z − 3)) = A/(z − 3) + B/(z + 2); A = 1/(3 + 2) = 1/5, B = 1/(−2 − 3) = −1/5.
+<div class="eq">X(z) = (1/5)·z/(z − 3) − (1/5)·z/(z + 2)</div></li>
+<li>Pairs: z/(z − p) ⟷ p<sup>n</sup>u(n) if |z| &gt; |p| (pole inside the ROC's inner edge); ⟷ −p<sup>n</sup>u(−n − 1) if |z| &lt; |p|.</li>
+<li><b>(i) |z| &lt; 2:</b> both poles (−2 and 3) lie outside ⇒ both terms left-sided:
+<div class="eq">x(n) = (1/5)[−3<sup>n</sup> + (−2)<sup>n</sup>] u(−n − 1)</div></li>
+<li><b>(ii) 2 &lt; |z| &lt; 3:</b> pole −2 inside (right-sided), pole 3 outside (left-sided):
+<div class="eq">x(n) = −(1/5)3<sup>n</sup>u(−n − 1) − (1/5)(−2)<sup>n</sup>u(n)</div></li>
+</ol>
+<svg width="460" height="170" viewBox="0 0 460 170" font-size="11" font-family="Arial">
+  <circle cx="110" cy="80" r="44" fill="#dbe7f8" stroke="#1f5fbf" stroke-dasharray="5 4"/>
+  <circle cx="340" cy="80" r="66" fill="#dbe7f8" stroke="#1f5fbf" stroke-dasharray="5 4"/><circle cx="340" cy="80" r="44" fill="#fff" stroke="#1f5fbf" stroke-dasharray="5 4"/>
+  <g stroke="#999"><line x1="20" y1="80" x2="200" y2="80"/><line x1="110" y1="10" x2="110" y2="150"/><line x1="250" y1="80" x2="440" y2="80"/><line x1="340" y1="10" x2="340" y2="150"/></g>
+  <g stroke="#c0392b" stroke-width="2"><path d="M61 75 l10 10 M61 85 l10 -10 M171 75 l10 10 M171 85 l10 -10 M291 75 l10 10 M291 85 l10 -10 M401 75 l10 10 M401 85 l10 -10"/></g>
+  <text x="58" y="98">−2</text><text x="174" y="98">3</text><text x="288" y="98">−2</text><text x="404" y="98">3</text>
+  <text x="60" y="166">(i) |z| &lt; 2</text><text x="290" y="166">(ii) 2 &lt; |z| &lt; 3</text>
+</svg>
+<div class="ans">(i) x(n) = (1/5)[(−2)<sup>n</sup> − 3<sup>n</sup>]u(−n − 1)  ·  (ii) x(n) = −(1/5)(−2)<sup>n</sup>u(n) − (1/5)3<sup>n</sup>u(−n − 1)</div>
+
+<h3>2023 · Q2(b)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2023 · 5 marks</span>
+<p>Using Z-transforms, find x₁(n) * x₂(n) if x₁(n) = u(n) and x₂(n) = (1/2)<sup>n</sup>u(n).</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>X₁(z) = z/(z − 1), |z| &gt; 1;  X₂(z) = z/(z − ½), |z| &gt; ½.</li>
+<li>Y(z) = X₁X₂ = z²/((z − 1)(z − ½)), ROC |z| &gt; 1.</li>
+<li>Y(z)/z = z/((z − 1)(z − ½)) = A/(z − 1) + B/(z − ½): A = 1/(1 − ½) = 2, B = ½/(½ − 1) = −1.</li>
+<li>Y(z) = 2·z/(z − 1) − z/(z − ½) ⇒ y(n) = 2u(n) − (½)<sup>n</sup>u(n).</li>
+<li>Check: y(0) = 1, y(1) = 1.5, y(2) = 1.75 → equals the running sum 1, 1 + ½, 1 + ½ + ¼ ✓</li>
+</ol>
+<div class="ans">x₁(n) * x₂(n) = [2 − (½)<sup>n</sup>] u(n)</div>
+
+<h3>2023 · Q2(c)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2023 · 4 marks</span>
+<p>Distinguish between one-sided and two-sided Z-transforms and their region of convergence.</p></div>
+<span class="sollbl">Solution</span>
+<table>
+<tr><th>One-sided (unilateral)</th><th>Two-sided (bilateral)</th></tr>
+<tr><td>X⁺(z) = Σ<sub>n=0</sub><sup>∞</sup> x(n)z<sup>−n</sup></td><td>X(z) = Σ<sub>n=−∞</sub><sup>∞</sup> x(n)z<sup>−n</sup></td></tr>
+<tr><td>Ignores x(n) for n &lt; 0 (same as two-sided for causal signals)</td><td>Uses the whole sequence</td></tr>
+<tr><td>ROC is always the exterior of a circle, |z| &gt; r (no need to state it separately)</td><td>ROC may be |z| &gt; r (right-sided), |z| &lt; r (left-sided) or an annulus r₁ &lt; |z| &lt; r₂ (two-sided)</td></tr>
+<tr><td>Inverse is unique</td><td>Same X(z) gives different x(n) for different ROCs</td></tr>
+<tr><td>Handles initial conditions: Z⁺{x(n − 1)} = z<sup>−1</sup>X⁺(z) + x(−1) → solves difference equations</td><td>Used for system analysis, stability and causality studies</td></tr>
+</table>
+<p>ROC facts: it never contains poles; it is a ring; finite-length sequences converge everywhere except possibly z = 0 and/or ∞.</p>
+
+<h3>2021 · Q3(a)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2021 · 1 mark</span>
+<p>Given that for a signal x[n] the Z-transform exists, which of the following is not possibly x[n]?</p>
+<div class="opts"><span>(i) (1/2)<sup>n</sup>u[n]</span><span>(ii) 2<sup>n</sup>u[n]</span><span>(iii) {0, 1, 2, 3, 4}</span><span>(iv) −(1/3)<sup>n</sup>u[−n − 1]</span></div></div>
+<p class="note">Strictly, all four have Z-transforms (ROCs |z| &gt; ½, |z| &gt; 2, z ≠ 0, |z| &lt; ⅓). The question is read in its intended sense: the Z-transform "exists" on the unit circle (|z| = 1, i.e. the DTFT exists) for a causal sequence.</p>
+<span class="sollbl">Solution</span>
+<p>2<sup>n</sup>u[n] has ROC |z| &gt; 2, which excludes |z| = 1; it grows without bound. (1/2)<sup>n</sup>u[n] and the finite sequence converge on the unit circle.</p>
+<div class="ans">Answer (intended key): (ii) 2<sup>n</sup>u[n]</div>
+
+<h3>2021 · Q3(b)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2021 · 5 marks</span>
+<p>Determine the discrete sequence x[n] given <span class="m">X(z) = (3 + 2z<sup>−1</sup> + z<sup>−2</sup>)/(1 + 3z<sup>−1</sup> + 2z<sup>−2</sup>)</span>.</p></div>
+<p class="note">No ROC is given; x[n] is taken as causal (ROC |z| &gt; 2).</p>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>Numerator and denominator have the same degree in z<sup>−1</sup>, so divide first (write in powers of z<sup>−1</sup>, highest first): (z<sup>−2</sup> + 2z<sup>−1</sup> + 3) ÷ (2z<sup>−2</sup> + 3z<sup>−1</sup> + 1) = ½ with remainder ½z<sup>−1</sup> + 5/2.
+<div class="eq">X(z) = ½ + (5/2 + ½z<sup>−1</sup>)/((1 + z<sup>−1</sup>)(1 + 2z<sup>−1</sup>))</div></li>
+<li>Partial fractions A/(1 + z<sup>−1</sup>) + B/(1 + 2z<sup>−1</sup>):<br>
+z<sup>−1</sup> = −1: A = (5/2 − ½)/(1 − 2) = −2.  z<sup>−1</sup> = −½: B = (5/2 − ¼)/(1 − ½) = 9/2.</li>
+<li><div class="eq">X(z) = ½ − 2/(1 + z<sup>−1</sup>) + (9/2)/(1 + 2z<sup>−1</sup>)</div></li>
+<li>Inverse (causal): 1/(1 − pz<sup>−1</sup>) ⟷ p<sup>n</sup>u[n].</li>
+<li>Check by long division: x[0] = 3, x[1] = −7, x[2] = 16, x[3] = −34 … and ½ − 2 + 9/2 = 3 ✓, 2 − 9 = −7 ✓.</li>
+</ol>
+<div class="ans">x[n] = ½ δ[n] − 2(−1)<sup>n</sup>u[n] + (9/2)(−2)<sup>n</sup>u[n] = {3, −7, 16, −34, 70, …}</div>
+
+<h3>2021 · Q3(c)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2021 · 5 marks</span>
+<p>Find the Z-transform and its ROC of <span class="m">x(n) = 0.8<sup>n</sup>u(−n − 1)</span>.</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>x(n) is non-zero only for n ≤ −1: X(z) = Σ<sub>n=−∞</sub><sup>−1</sup> 0.8<sup>n</sup>z<sup>−n</sup>.</li>
+<li>Put m = −n: X(z) = Σ<sub>m=1</sub><sup>∞</sup> (z/0.8)<sup>m</sup> — a geometric series that converges when |z/0.8| &lt; 1.</li>
+<li>Sum = (z/0.8)/(1 − z/0.8) = z/(0.8 − z).</li>
+</ol>
+<svg width="220" height="170" viewBox="0 0 220 170" font-size="11" font-family="Arial">
+  <circle cx="110" cy="85" r="50" fill="#dbe7f8" stroke="#1f5fbf" stroke-dasharray="5 4"/>
+  <circle cx="110" cy="85" r="62" fill="none" stroke="#999" stroke-dasharray="2 3"/>
+  <g stroke="#999"><line x1="20" y1="85" x2="200" y2="85"/><line x1="110" y1="10" x2="110" y2="160"/></g>
+  <path d="M155 80 l10 10 M155 90 l10 -10" stroke="#c0392b" stroke-width="2"/>
+  <text x="150" y="104">0.8</text><text x="168" y="30">|z| = 1</text><text x="70" y="70">ROC</text>
+</svg>
+<div class="ans">X(z) = z/(0.8 − z) = −z/(z − 0.8), ROC: |z| &lt; 0.8 (inside the pole circle; excludes the unit circle)</div>
+
+<h3>2018 · Q4(a)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2018 · 4 marks</span>
+<p>Determine the Z-transform of the following signals; plot and comment on the ROC: (i) x(n) = −a<sup>n</sup>u(−n − 1)  (ii) x(n) = a<sup>n</sup>u(n) − b<sup>n</sup>u(n), b &gt; a.</p></div>
+<p class="note">a and b are taken as positive real numbers (so b &gt; a means |b| &gt; |a|).</p>
+<span class="sollbl">Solution</span>
+<p><b>(i)</b></p>
+<ol class="steps">
+<li>X(z) = −Σ<sub>n=−∞</sub><sup>−1</sup> a<sup>n</sup>z<sup>−n</sup> = −Σ<sub>m=1</sub><sup>∞</sup> (z/a)<sup>m</sup> = −(z/a)/(1 − z/a) = z/(z − a), valid for |z| &lt; |a|.</li>
+<li>Comment: left-sided (anti-causal) sequence ⇒ ROC is the <b>inside</b> of the circle through the pole.</li>
+</ol>
+<p><b>(ii)</b></p>
+<ol class="steps">
+<li>a<sup>n</sup>u(n) ⟷ z/(z − a), |z| &gt; a;  b<sup>n</sup>u(n) ⟷ z/(z − b), |z| &gt; b.</li>
+<li>X(z) = z/(z − a) − z/(z − b) = z(a − b)/((z − a)(z − b)).</li>
+<li>ROC = intersection = |z| &gt; b (since b &gt; a). Comment: right-sided (causal) ⇒ ROC is <b>outside</b> the outermost pole. It is stable only if b &lt; 1.</li>
+</ol>
+<svg width="460" height="170" viewBox="0 0 460 170" font-size="11" font-family="Arial">
+  <circle cx="110" cy="80" r="50" fill="#dbe7f8" stroke="#1f5fbf" stroke-dasharray="5 4"/>
+  <rect x="240" y="8" width="210" height="145" fill="#dbe7f8"/><circle cx="345" cy="80" r="55" fill="#fff" stroke="#1f5fbf" stroke-dasharray="5 4"/>
+  <g stroke="#999"><line x1="20" y1="80" x2="200" y2="80"/><line x1="110" y1="10" x2="110" y2="150"/><line x1="240" y1="80" x2="450" y2="80"/><line x1="345" y1="10" x2="345" y2="150"/></g>
+  <g stroke="#c0392b" stroke-width="2"><path d="M155 75 l10 10 M155 85 l10 -10 M370 75 l10 10 M370 85 l10 -10 M395 75 l10 10 M395 85 l10 -10"/></g>
+  <circle cx="345" cy="80" r="5" fill="none" stroke="#0f7a43" stroke-width="2"/>
+  <text x="156" y="100">a</text><text x="372" y="100">a</text><text x="398" y="100">b</text>
+  <text x="55" y="166">(i) |z| &lt; |a|</text><text x="300" y="166">(ii) |z| &gt; b</text>
+</svg>
+<div class="ans">(i) X(z) = z/(z − a), ROC |z| &lt; |a|  ·  (ii) X(z) = z/(z − a) − z/(z − b) = (a − b)z/((z − a)(z − b)), ROC |z| &gt; b</div>
+
+<h3>2018 · Q4(b)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2018 · 6 marks</span>
+<p>Using the Z-transform, determine the response of the system<br><span class="m">y(n) − 0.1y(n − 1) − 0.12y(n − 2) = x(n) − 0.4x(n − 1)</span><br>when y(−1) = y(−2) = 2 and x(n) = (0.4)<sup>n</sup>u(n).</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>Unilateral Z-transform shift rules: Z⁺{y(n − 1)} = z<sup>−1</sup>Y + y(−1);  Z⁺{y(n − 2)} = z<sup>−2</sup>Y + z<sup>−1</sup>y(−1) + y(−2). x is causal, so x(−1) = 0.</li>
+<li>Transform the equation:
+<div class="eq">Y − 0.1[z<sup>−1</sup>Y + 2] − 0.12[z<sup>−2</sup>Y + 2z<sup>−1</sup> + 2] = X(z)(1 − 0.4z<sup>−1</sup>)</div></li>
+<li>X(z) = 1/(1 − 0.4z<sup>−1</sup>), so the right side is exactly <b>1</b> (input pole cancels the input zero).</li>
+<li>Collect: Y(1 − 0.1z<sup>−1</sup> − 0.12z<sup>−2</sup>) = 1 + 0.2 + 0.24 + 0.24z<sup>−1</sup> = 1.44 + 0.24z<sup>−1</sup>.</li>
+<li>Factor: 1 − 0.1z<sup>−1</sup> − 0.12z<sup>−2</sup> = (1 − 0.4z<sup>−1</sup>)(1 + 0.3z<sup>−1</sup>).
+<div class="eq">Y(z) = (1.44 + 0.24z<sup>−1</sup>)/((1 − 0.4z<sup>−1</sup>)(1 + 0.3z<sup>−1</sup>)) = A/(1 − 0.4z<sup>−1</sup>) + B/(1 + 0.3z<sup>−1</sup>)</div></li>
+<li>A (z<sup>−1</sup> = 2.5): (1.44 + 0.6)/(1 + 0.75) = 2.04/1.75 = 204/175 ≈ 1.1657.<br>
+B (z<sup>−1</sup> = −10/3): (1.44 − 0.8)/(1 + 4/3) = 0.64/(7/3) = 48/175 ≈ 0.2743. Check A + B = 1.44 ✓</li>
+<li>Check by recursion: y(0) = 0.1(2) + 0.12(2) + 1 = 1.44 ✓; y(1) = 0.1(1.44) + 0.12(2) + 0.4 − 0.4 = 0.384 ✓ (formula: 1.1657(0.4) + 0.2743(−0.3) = 0.384).</li>
+</ol>
+<div class="ans">y(n) = [ (204/175)(0.4)<sup>n</sup> + (48/175)(−0.3)<sup>n</sup> ] u(n) ≈ [1.166(0.4)<sup>n</sup> + 0.274(−0.3)<sup>n</sup>] u(n)</div>
+
+<!-- ===================== MODULE 6 ===================== -->
+<h2 id="m6">Module 6 – Sampling and Reconstruction</h2>
+
+<h3>2025 · Q1(a)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2025 · 1 mark</span>
+<p>Find the Nyquist rate and Nyquist interval for <span class="m">x(t) = sin(500πt)/(πt)</span>.</p>
+<div class="opts"><span>(i) 500 Hz, 2 sec</span><span>(ii) 500 Hz, 2 msec</span><span>(iii) 2 Hz, 500 sec</span><span>(iv) 2 Hz, 500 msec</span></div></div>
+<span class="sollbl">Solution</span>
+<p>sin(Wt)/(πt) is band-limited to ω = W = 500π ⇒ f<sub>m</sub> = 250 Hz. Nyquist rate 2f<sub>m</sub> = 500 Hz; interval 1/500 = 2 ms.</p>
+<div class="ans">Answer: (ii) 500 Hz, 2 ms</div>
+
+<h3>2025 · Q1(b)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2025 · 1 mark</span>
+<p>Which of the following is the process of 'aliasing'?</p>
+<div class="opts"><span>(i) peaks overlapping</span><span>(ii) phase overlapping</span><span>(iii) amplitude overlapping</span><span>(iv) spectral overlapping</span></div></div>
+<span class="sollbl">Solution</span>
+<p>Under-sampling makes the shifted spectral copies overlap, so high frequencies masquerade as low ones.</p>
+<div class="ans">Answer: (iv) spectral overlapping</div>
+
+<h3>2025 · Q1(c)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2025 · 2 marks</span>
+<p>What is an anti-aliasing filter?</p></div>
+<span class="sollbl">Solution</span>
+<p>An analog <b>low-pass filter placed before the sampler</b> that removes (attenuates) all frequency components above f<sub>s</sub>/2. It makes the signal band-limited so the sampling theorem is satisfied and no aliasing occurs. Example: audio sampled at 44.1 kHz uses an anti-aliasing filter with cut-off ≈ 20 kHz.</p>
+
+<h3>2025 · Q1(d)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2025 · 5 marks</span>
+<p>Explain zero-order hold for data reconstruction.</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>A zero-order hold (ZOH) rebuilds a continuous signal from samples by <b>holding each sample value constant</b> until the next sample arrives: a staircase.
+<div class="eq">x<sub>ZOH</sub>(t) = x(nT<sub>s</sub>) for nT<sub>s</sub> ≤ t &lt; (n + 1)T<sub>s</sub></div></li>
+<li>Impulse response: a rectangle of height 1 and width T<sub>s</sub>: h(t) = u(t) − u(t − T<sub>s</sub>).</li>
+<li>Transfer function: H(s) = (1 − e<sup>−sT<sub>s</sub></sup>)/s ⇒ H(jω) = T<sub>s</sub> · sinc(ωT<sub>s</sub>/2) · e<sup>−jωT<sub>s</sub>/2</sup> (sinc x = sin x / x).</li>
+<li>So the ZOH is a crude low-pass filter: it adds a delay of T<sub>s</sub>/2, droops the pass-band (sinc shape) and lets some image frequencies through; a smoothing filter after it removes the steps.</li>
+<li>Simple circuit: a sample-and-hold — an electronic switch charges a capacitor to the sample value, then opens; a buffer amplifier keeps the voltage constant (in a DAC this happens automatically).</li>
+</ol>
+<svg width="560" height="160" viewBox="0 0 560 160" font-size="11" font-family="Arial">
+  <g stroke="#999"><line x1="30" y1="80" x2="540" y2="80"/><line x1="40" y1="10" x2="40" y2="150"/></g>
+  <polyline points="40.0,80.0 42.0,76.9 44.0,73.8 46.0,70.8 48.0,67.8 50.0,65.0 52.0,62.2 54.0,59.6 56.0,57.1 58.0,54.8 60.0,52.7 62.0,50.8 64.0,49.0 66.0,47.5 68.0,46.2 70.0,45.1 72.0,44.2 74.0,43.5 76.0,42.9 78.0,42.6 80.0,42.4 82.0,42.4 84.0,42.5 86.0,42.7 88.0,43.0 90.0,43.4 92.0,43.9 94.0,44.3 96.0,44.8 98.0,45.3 100.0,45.8 102.0,46.2 104.0,46.6 106.0,46.9 108.0,47.2 110.0,47.3 112.0,47.3 114.0,47.3 116.0,47.1 118.0,46.8 120.0,46.5 122.0,46.0 124.0,45.4 126.0,44.8 128.0,44.1 130.0,43.3 132.0,42.5 134.0,41.7 136.0,40.9 138.0,40.1 140.0,39.3 142.0,38.7 144.0,38.1 146.0,37.6 148.0,37.2 150.0,36.9 152.0,36.9 154.0,37.0 156.0,37.3 158.0,37.7 160.0,38.4 162.0,39.3 164.0,40.4 166.0,41.8 168.0,43.3 170.0,45.1 172.0,47.1 174.0,49.2 176.0,51.5 178.0,54.0 180.0,56.7 182.0,59.5 184.0,62.4 186.0,65.3 188.0,68.3 190.0,71.4 192.0,74.5 194.0,77.6 196.0,80.6 198.0,83.6 200.0,86.5 202.0,89.3 204.0,91.9 206.0,94.5 208.0,96.8 210.0,99.0 212.0,101.1 214.0,102.9 216.0,104.6 218.0,106.0 220.0,107.3 222.0,108.4 224.0,109.3 226.0,110.0 228.0,110.5 230.0,110.9 232.0,111.2 234.0,111.3 236.0,111.3 238.0,111.2 240.0,111.1 242.0,110.9 244.0,110.7 246.0,110.5 248.0,110.3 250.0,110.1 252.0,110.0 254.0,109.9 256.0,109.9 258.0,110.0 260.0,110.2 262.0,110.5 264.0,110.9 266.0,111.4 268.0,112.0 270.0,112.7 272.0,113.5 274.0,114.4 276.0,115.4 278.0,116.4 280.0,117.5 282.0,118.7 284.0,119.8 286.0,121.0 288.0,122.1 290.0,123.2 292.0,124.2 294.0,125.1 296.0,125.9 298.0,126.6 300.0,127.1 302.0,127.5 304.0,127.7 306.0,127.7 308.0,127.5 310.0,127.0 312.0,126.4 314.0,125.5 316.0,124.4 318.0,123.1 320.0,121.6 322.0,119.8 324.0,117.9 326.0,115.7 328.0,113.4 330.0,110.9 332.0,108.3 334.0,105.5 336.0,102.7 338.0,99.8 340.0,96.8 342.0,93.9 344.0,90.9 346.0,87.9 348.0,85.0 350.0,82.1 352.0,79.4 354.0,76.7 356.0,74.2 358.0,71.8 360.0,69.5 362.0,67.5 364.0,65.6 366.0,63.9 368.0,62.3 370.0,61.0 372.0,59.8 374.0,58.8 376.0,57.9 378.0,57.2 380.0,56.7 382.0,56.3 384.0,56.0 386.0,55.8 388.0,55.6 390.0,55.6 392.0,55.5 394.0,55.5 396.0,55.5 398.0,55.4 400.0,55.4 402.0,55.2 404.0,55.0 406.0,54.7 408.0,54.4 410.0,53.9 412.0,53.3 414.0,52.6 416.0,51.8 418.0,50.8 420.0,49.8 422.0,48.7 424.0,47.4 426.0,46.1 428.0,44.7 430.0,43.3 432.0,41.8 434.0,40.4 436.0,38.9 438.0,37.4 440.0,36.0 442.0,34.7 444.0,33.4 446.0,32.3 448.0,31.2 450.0,30.4 452.0,29.7 454.0,29.2 456.0,28.9 458.0,28.8 460.0,28.9 462.0,29.2 464.0,29.8 466.0,30.6 468.0,31.7 470.0,33.0 472.0,34.5 474.0,36.2 476.0,38.1 478.0,40.2 480.0,42.4 482.0,44.8 484.0,47.4 486.0,50.0 488.0,52.8 490.0,55.6 492.0,58.4 494.0,61.2 496.0,64.1 498.0,66.9 500.0,69.6 502.0,72.3 504.0,74.9 506.0,77.3 508.0,79.7 510.0,81.9 512.0,83.9 514.0,85.8 516.0,87.5 518.0,89.1 520.0,90.5" fill="none" stroke="#bbb" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <g stroke="#c0392b" fill="#c0392b" stroke-width="1"><line x1="40" y1="80" x2="40" y2="80.0"/><circle cx="40" cy="80.0" r="2.5"/><line x1="60" y1="80" x2="60" y2="52.7"/><circle cx="60" cy="52.7" r="2.5"/><line x1="80" y1="80" x2="80" y2="42.4"/><circle cx="80" cy="42.4" r="2.5"/><line x1="100" y1="80" x2="100" y2="45.8"/><circle cx="100" cy="45.8" r="2.5"/><line x1="120" y1="80" x2="120" y2="46.5"/><circle cx="120" cy="46.5" r="2.5"/><line x1="140" y1="80" x2="140" y2="39.3"/><circle cx="140" cy="39.3" r="2.5"/><line x1="160" y1="80" x2="160" y2="38.4"/><circle cx="160" cy="38.4" r="2.5"/><line x1="180" y1="80" x2="180" y2="56.7"/><circle cx="180" cy="56.7" r="2.5"/><line x1="200" y1="80" x2="200" y2="86.5"/><circle cx="200" cy="86.5" r="2.5"/><line x1="220" y1="80" x2="220" y2="107.3"/><circle cx="220" cy="107.3" r="2.5"/><line x1="240" y1="80" x2="240" y2="111.1"/><circle cx="240" cy="111.1" r="2.5"/><line x1="260" y1="80" x2="260" y2="110.2"/><circle cx="260" cy="110.2" r="2.5"/><line x1="280" y1="80" x2="280" y2="117.5"/><circle cx="280" cy="117.5" r="2.5"/><line x1="300" y1="80" x2="300" y2="127.1"/><circle cx="300" cy="127.1" r="2.5"/><line x1="320" y1="80" x2="320" y2="121.6"/><circle cx="320" cy="121.6" r="2.5"/><line x1="340" y1="80" x2="340" y2="96.8"/><circle cx="340" cy="96.8" r="2.5"/><line x1="360" y1="80" x2="360" y2="69.5"/><circle cx="360" cy="69.5" r="2.5"/><line x1="380" y1="80" x2="380" y2="56.7"/><circle cx="380" cy="56.7" r="2.5"/><line x1="400" y1="80" x2="400" y2="55.4"/><circle cx="400" cy="55.4" r="2.5"/><line x1="420" y1="80" x2="420" y2="49.8"/><circle cx="420" cy="49.8" r="2.5"/><line x1="440" y1="80" x2="440" y2="36.0"/><circle cx="440" cy="36.0" r="2.5"/><line x1="460" y1="80" x2="460" y2="28.9"/><circle cx="460" cy="28.9" r="2.5"/><line x1="480" y1="80" x2="480" y2="42.4"/><circle cx="480" cy="42.4" r="2.5"/><line x1="500" y1="80" x2="500" y2="69.6"/><circle cx="500" cy="69.6" r="2.5"/><line x1="520" y1="80" x2="520" y2="90.5"/><circle cx="520" cy="90.5" r="2.5"/></g>
+  <polyline points="40,80.0 60,80.0 60,52.7 80,52.7 80,42.4 100,42.4 100,45.8 120,45.8 120,46.5 140,46.5 140,39.3 160,39.3 160,38.4 180,38.4 180,56.7 200,56.7 200,86.5 220,86.5 220,107.3 240,107.3 240,111.1 260,111.1 260,110.2 280,110.2 280,117.5 300,117.5 300,127.1 320,127.1 320,121.6 340,121.6 340,96.8 360,96.8 360,69.5 380,69.5 380,56.7 400,56.7 400,55.4 420,55.4 420,49.8 440,49.8 440,36.0 460,36.0 460,28.9 480,28.9 480,42.4 500,42.4 500,69.6 520,69.6" fill="none" stroke="#1f5fbf" stroke-width="2.2"/>
+  <text x="46" y="20">grey: x(t) · red: samples x(nTₛ) · blue: ZOH output (staircase)</text><text x="56" y="96">Tₛ</text>
+</svg>
+
+<h3>2025 · Q1(e)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2025 · 8 marks</span>
+<p>Prove that the Fourier transform of the sampled signal is given by an infinite sum of shifted replicas of the Fourier transform of the original signal.</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>Ideal sampling = multiplying by an impulse train with period T<sub>s</sub> (ω<sub>s</sub> = 2π/T<sub>s</sub>):
+<div class="eq">x<sub>s</sub>(t) = x(t)·p(t),  p(t) = Σ<sub>n</sub> δ(t − nT<sub>s</sub>)</div></li>
+<li>p(t) is periodic, so expand it as a Fourier series: c<sub>k</sub> = (1/T<sub>s</sub>)∫δ(t)e<sup>−jkω<sub>s</sub>t</sup>dt = 1/T<sub>s</sub> for every k:
+<div class="eq">p(t) = (1/T<sub>s</sub>) Σ<sub>k</sub> e<sup>jkω<sub>s</sub>t</sup></div></li>
+<li>Then x<sub>s</sub>(t) = (1/T<sub>s</sub>) Σ<sub>k</sub> x(t)e<sup>jkω<sub>s</sub>t</sup>.</li>
+<li>Frequency-shift property: x(t)e<sup>jω₀t</sup> ⟷ X(ω − ω₀). Taking the FT term by term:
+<div class="eq">X<sub>s</sub>(ω) = (1/T<sub>s</sub>) Σ<sub>k=−∞</sub><sup>∞</sup> X(ω − kω<sub>s</sub>)</div></li>
+<li>(Equivalently: multiplication in time = (1/2π) × convolution in frequency with P(ω) = ω<sub>s</sub>Σδ(ω − kω<sub>s</sub>).)</li>
+</ol>
+<div class="ans">X<sub>s</sub>(ω) = (1/T<sub>s</sub>) Σ<sub>k</sub> X(ω − kω<sub>s</sub>): copies of X(ω), scaled by 1/T<sub>s</sub>, repeated every ω<sub>s</sub>. ∎</div>
+
+<h3>2025 · Q2(a)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2025 · 1 mark</span>
+<p>Analog signals can be converted into discrete-time signals by</p>
+<div class="opts"><span>(i) Sampling</span><span>(ii) Coding</span><span>(iii) Quantizing</span><span>(iv) None of the above</span></div></div>
+<span class="sollbl">Solution</span>
+<p>Sampling discretises time; quantising discretises amplitude; coding turns levels into bits.</p>
+<div class="ans">Answer: (i) Sampling</div>
+
+<h3>2023 · Q(a)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2023 · 8 marks</span>
+<p>State and prove the sampling theorem for band-limited signals with graphical interpretation.</p></div>
+<span class="sollbl">Solution</span>
+<p><b>Statement:</b> A signal band-limited to f<sub>m</sub> Hz (X(ω) = 0 for |ω| &gt; ω<sub>m</sub>) is completely described by, and can be exactly recovered from, its samples taken at a rate f<sub>s</sub> ≥ 2f<sub>m</sub> (T<sub>s</sub> ≤ 1/(2f<sub>m</sub>)). 2f<sub>m</sub> is the Nyquist rate.</p>
+<ol class="steps">
+<li>Sampled signal x<sub>s</sub>(t) = x(t)Σδ(t − nT<sub>s</sub>). As proved above (2025 Q1(e)): X<sub>s</sub>(ω) = (1/T<sub>s</sub>)Σ X(ω − kω<sub>s</sub>).</li>
+<li>The copy at k = 0 occupies −ω<sub>m</sub> … ω<sub>m</sub>; the copy at k = 1 starts at ω<sub>s</sub> − ω<sub>m</sub>.</li>
+<li>No overlap ⇔ ω<sub>s</sub> − ω<sub>m</sub> ≥ ω<sub>m</sub> ⇔ <b>ω<sub>s</sub> ≥ 2ω<sub>m</sub></b> (f<sub>s</sub> ≥ 2f<sub>m</sub>).</li>
+<li>Then an ideal low-pass filter with gain T<sub>s</sub> and cut-off ω<sub>c</sub> (ω<sub>m</sub> ≤ ω<sub>c</sub> ≤ ω<sub>s</sub> − ω<sub>m</sub>) keeps only the k = 0 copy: output = X(ω) ⇒ x(t) recovered exactly.</li>
+<li>Reconstruction formula (filter impulse response is a sinc):
+<div class="eq">x(t) = Σ<sub>n</sub> x(nT<sub>s</sub>) · sin[ω<sub>c</sub>(t − nT<sub>s</sub>)]·T<sub>s</sub>/[π(t − nT<sub>s</sub>)]  (with ω<sub>c</sub> = ω<sub>s</sub>/2: x(t) = Σ x(nT<sub>s</sub>) sinc(f<sub>s</sub>t − n), sinc x = sin πx/πx)</div></li>
+</ol>
+<svg width="640" height="270" viewBox="0 0 640 270" font-size="11" font-family="Arial">
+  <line x1="20" y1="60" x2="620" y2="60" stroke="#999"/><text x="24" y="12">(a) fₛ &gt; 2fₘ: gap (guard band) between copies → recoverable</text><polygon points="10,60 60,20 110,60" fill="#eef2f8" stroke="#c0392b" fill-opacity="0.7"/><text x="50" y="73">-2fₛ</text><polygon points="140,60 190,20 240,60" fill="#eef2f8" stroke="#c0392b" fill-opacity="0.7"/><text x="180" y="73">-1fₛ</text><polygon points="270,60 320,20 370,60" fill="#dbe7f8" stroke="#1f5fbf" fill-opacity="0.7"/><text x="310" y="73">0</text><polygon points="400,60 450,20 500,60" fill="#eef2f8" stroke="#c0392b" fill-opacity="0.7"/><text x="440" y="73">1fₛ</text><polygon points="530,60 580,20 630,60" fill="#eef2f8" stroke="#c0392b" fill-opacity="0.7"/><text x="570" y="73">2fₛ</text>
+  <line x1="20" y1="148" x2="620" y2="148" stroke="#999"/><text x="24" y="100">(b) fₛ = 2fₘ: copies just touch → ideal LPF needed</text><polygon points="70,148 120,108 170,148" fill="#eef2f8" stroke="#c0392b" fill-opacity="0.7"/><text x="110" y="161">-2fₛ</text><polygon points="170,148 220,108 270,148" fill="#eef2f8" stroke="#c0392b" fill-opacity="0.7"/><text x="210" y="161">-1fₛ</text><polygon points="270,148 320,108 370,148" fill="#dbe7f8" stroke="#1f5fbf" fill-opacity="0.7"/><text x="310" y="161">0</text><polygon points="370,148 420,108 470,148" fill="#eef2f8" stroke="#c0392b" fill-opacity="0.7"/><text x="410" y="161">1fₛ</text><polygon points="470,148 520,108 570,148" fill="#eef2f8" stroke="#c0392b" fill-opacity="0.7"/><text x="510" y="161">2fₛ</text>
+  <line x1="20" y1="236" x2="620" y2="236" stroke="#999"/><text x="24" y="188">(c) fₛ &lt; 2fₘ: copies overlap → aliasing, not recoverable</text><polygon points="60,236 110,196 160,236" fill="#f3d6d2" stroke="#c0392b" fill-opacity="0.7"/><text x="100" y="249">-3fₛ</text><polygon points="130,236 180,196 230,236" fill="#f3d6d2" stroke="#c0392b" fill-opacity="0.7"/><text x="170" y="249">-2fₛ</text><polygon points="200,236 250,196 300,236" fill="#f3d6d2" stroke="#c0392b" fill-opacity="0.7"/><text x="240" y="249">-1fₛ</text><polygon points="270,236 320,196 370,236" fill="#dbe7f8" stroke="#1f5fbf" fill-opacity="0.7"/><text x="310" y="249">0</text><polygon points="340,236 390,196 440,236" fill="#f3d6d2" stroke="#c0392b" fill-opacity="0.7"/><text x="380" y="249">1fₛ</text><polygon points="410,236 460,196 510,236" fill="#f3d6d2" stroke="#c0392b" fill-opacity="0.7"/><text x="450" y="249">2fₛ</text><polygon points="480,236 530,196 580,236" fill="#f3d6d2" stroke="#c0392b" fill-opacity="0.7"/><text x="520" y="249">3fₛ</text>
+</svg>
+<p class="note">Triangles represent the band-limited spectrum X(f) (width ±fₘ) and its replicas at multiples of fₛ.</p>
+
+<h3>2023 · Q(b)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2023 · 4 marks</span>
+<p>Determine the Nyquist sampling rate and interval for (i) sinc²(300πt) (ii) sinc(100πt) + 5 sinc²(200πt).</p></div>
+<p class="note">Convention used: sinc(x) = sin x / x (Lathi's textbook convention, which matches the "πt" in the arguments).</p>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>sinc(Wt) = sin(Wt)/(Wt) has a rectangular spectrum of bandwidth W rad/s, i.e. W/2π Hz. Squaring in time = convolving the spectrum with itself ⇒ the bandwidth <b>doubles</b>.</li>
+<li><b>(i)</b> sinc(300πt): 300π rad/s = 150 Hz. Squared: f<sub>m</sub> = 300 Hz. Nyquist rate = 600 Hz, interval = 1/600 s ≈ 1.67 ms.</li>
+<li><b>(ii)</b> sinc(100πt): 50 Hz.  sinc²(200πt): 2 × 100 = 200 Hz. The sum has f<sub>m</sub> = 200 Hz (largest). Nyquist rate = 400 Hz, interval = 2.5 ms.</li>
+</ol>
+<div class="ans">(i) 600 Hz, 1/600 s (1.67 ms)  ·  (ii) 400 Hz, 2.5 ms</div>
+
+<h3>2023 · Q(c)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2023 · 3 marks</span>
+<p>A signal x(t) = sin(200πt) is sampled at (i) 150 Hz (ii) 225 Hz (iii) 300 Hz. For each case, can you recover x(t) from x<sub>s</sub>(t)?</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>ω = 200π ⇒ f = 100 Hz ⇒ Nyquist rate = 200 Hz.</li>
+<li>(i) 150 Hz &lt; 200 Hz → aliasing (100 Hz appears as |100 − 150| = 50 Hz) → <b>cannot</b> recover.</li>
+<li>(ii) 225 Hz &gt; 200 Hz → <b>can</b> recover (low-pass filter with cut-off between 100 and 125 Hz).</li>
+<li>(iii) 300 Hz &gt; 200 Hz → <b>can</b> recover (cut-off between 100 and 200 Hz; wider guard band).</li>
+</ol>
+<div class="ans">(i) No (aliased to 50 Hz) · (ii) Yes · (iii) Yes</div>
+
+<h3>2021 · Q3(a)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2021 · 1 mark</span>
+<p>The Nyquist sampling frequency for the signal x(t) = 5 sin(πt/2) is</p>
+<div class="opts"><span>(i) 0.5 Hz</span><span>(ii) 1 Hz</span><span>(iii) 2 Hz</span><span>(iv) 0.25 Hz</span></div></div>
+<p class="note">Source reads "5sin(π/2)t"; read as 5 sin((π/2)t).</p>
+<span class="sollbl">Solution</span>
+<p>ω = π/2 ⇒ f = ω/2π = 0.25 Hz ⇒ Nyquist rate = 2 × 0.25 = 0.5 Hz.</p>
+<div class="ans">Answer: (i) 0.5 Hz</div>
+
+<h3>2021 · Q3(b)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2021 · 1 mark</span>
+<p>An analog signal 5 sin 50πt is sampled at 75 Hz. The DT signal obtained after sampling is</p>
+<div class="opts"><span>(a) 5 sin(2π/3)n</span><span>(b) 5 sin 2πn</span><span>(c) 5 sin 100πn</span><span>(d) 5 sin(4π/3)n</span></div></div>
+<span class="sollbl">Solution</span>
+<p>Replace t by n/f<sub>s</sub> = n/75: 5 sin(50πn/75) = 5 sin(2πn/3).</p>
+<div class="ans">Answer: (a) 5 sin(2πn/3)</div>
+
+<h3>2021 · Q3(c)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2021 · 6 marks</span>
+<p>The state-space representation of a continuous-time system is A = [2 −1; 3 1], B = [1; 2], C = [1 3], D = [3]. Derive the transfer function.</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>Formula: <span class="m">H(s) = C(sI − A)<sup>−1</sup>B + D</span>.</li>
+<li>sI − A = [s − 2  1; −3  s − 1].</li>
+<li>Determinant: (s − 2)(s − 1) − (1)(−3) = s² − 3s + 2 + 3 = <b>s² − 3s + 5</b>.</li>
+<li>Adjoint (swap diagonal, negate off-diagonal): adj = [s − 1  −1; 3  s − 2].
+<div class="eq">(sI − A)<sup>−1</sup> = [s − 1  −1; 3  s − 2] / (s² − 3s + 5)</div></li>
+<li>adj · B = [(s − 1)(1) + (−1)(2); 3(1) + (s − 2)(2)] = [s − 3; 2s − 1].</li>
+<li>C · (adj · B) = 1(s − 3) + 3(2s − 1) = 7s − 6.</li>
+<li>H(s) = (7s − 6)/(s² − 3s + 5) + 3 = [7s − 6 + 3s² − 9s + 15]/(s² − 3s + 5).</li>
+</ol>
+<div class="ans">H(s) = (3s² − 2s + 9)/(s² − 3s + 5)</div>
+<div class="tip">Poles: s = (3 ± j√11)/2 — in the right half-plane, so this system is unstable.</div>
+
+<h3>2021 · Q3(d)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2021 · 4 marks</span>
+<p>Find if the signal x[n] = −(1/2)<sup>n</sup>u(−n − 1) is an energy or power signal.</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>Non-zero only for n ≤ −1: x[−1] = −2, x[−2] = −4, x[−3] = −8, … (|x[n]| = 2<sup>−n</sup> grows as n → −∞).</li>
+<li>Energy: E = Σ<sub>m=1</sub><sup>∞</sup> 4<sup>m</sup> = ∞.</li>
+<li>Power: P = lim<sub>N→∞</sub> (1/(2N + 1)) Σ<sub>m=1</sub><sup>N</sup> 4<sup>m</sup> = lim (4/3)(4<sup>N</sup> − 1)/(2N + 1) = ∞.</li>
+</ol>
+<div class="ans">Neither an energy signal nor a power signal (E = ∞ and P = ∞).</div>
+
+<h3>2021 · Q3(e)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2021 · 5 marks</span>
+<p>Explain the zero-order hold sampling circuit in detail.</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li><b>Circuit:</b> input buffer → analog switch S (a FET) driven by the sampling clock → hold capacitor C → output voltage-follower buffer.</li>
+<li><b>Sample mode:</b> S closes briefly at t = nT<sub>s</sub>; C charges quickly (through the low output resistance of the input buffer) to x(nT<sub>s</sub>).</li>
+<li><b>Hold mode:</b> S opens; the high-input-impedance output buffer draws almost no current, so C keeps x(nT<sub>s</sub>) constant until the next sample → staircase output.</li>
+<li><b>Model:</b> h(t) = u(t) − u(t − T<sub>s</sub>), H(jω) = T<sub>s</sub> [sin(ωT<sub>s</sub>/2)/(ωT<sub>s</sub>/2)] e<sup>−jωT<sub>s</sub>/2</sup> — a low-pass sinc response with linear phase (delay T<sub>s</sub>/2).</li>
+<li><b>Imperfections:</b> acquisition time, droop (capacitor leakage), aperture jitter, feed-through. A post-filter smooths the steps.</li>
+</ol>
+<svg width="560" height="120" viewBox="0 0 560 120" font-size="12" font-family="Arial">
+  <g fill="#f3f6fb" stroke="#1f5fbf" stroke-width="1.5"><polygon points="40,35 40,85 90,60"/><polygon points="400,35 400,85 450,60"/></g>
+  <g stroke="#1d2430" stroke-width="1.5" fill="none"><line x1="10" y1="60" x2="40" y2="60"/><line x1="90" y1="60" x2="160" y2="60"/><line x1="160" y1="60" x2="200" y2="45"/><line x1="205" y1="60" x2="400" y2="60"/><line x1="300" y1="60" x2="300" y2="78"/><line x1="285" y1="78" x2="315" y2="78"/><line x1="285" y1="86" x2="315" y2="86"/><line x1="300" y1="86" x2="300" y2="104"/><line x1="290" y1="104" x2="310" y2="104"/><line x1="450" y1="60" x2="540" y2="60"/></g>
+  <circle cx="160" cy="60" r="3" fill="#1d2430"/><circle cx="205" cy="60" r="3" fill="#1d2430"/>
+  <text x="2" y="52">x(t)</text><text x="168" y="34">S (clock)</text><text x="320" y="86">C</text><text x="48" y="100">buffer</text><text x="402" y="100">buffer</text><text x="470" y="52">x<tspan baseline-shift="sub" font-size="8">ZOH</tspan>(t)</text>
+</svg>
+
+<h3>2018 · Q4(a)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2018 · 5 marks</span>
+<p>State the sampling theorem. Considering any arbitrary signal, show the effects when it is sampled at the Nyquist rate, above the Nyquist rate and below the Nyquist rate.</p></div>
+<span class="sollbl">Solution</span>
+<p><b>Sampling theorem:</b> a signal band-limited to f<sub>m</sub> can be exactly recovered from its samples if f<sub>s</sub> ≥ 2f<sub>m</sub>. Sampled spectrum: X<sub>s</sub>(f) = f<sub>s</sub> Σ X(f − kf<sub>s</sub>).</p>
+<ol class="steps">
+<li><b>f<sub>s</sub> &gt; 2f<sub>m</sub> (over-sampling):</b> the copies are separated by a guard band f<sub>s</sub> − 2f<sub>m</sub>; a practical low-pass filter recovers x(t).</li>
+<li><b>f<sub>s</sub> = 2f<sub>m</sub> (Nyquist rate):</b> copies just touch; recovery needs an ideal (brick-wall) filter with cut-off exactly f<sub>m</sub> — theoretically possible, practically hard.</li>
+<li><b>f<sub>s</sub> &lt; 2f<sub>m</sub> (under-sampling):</b> copies overlap → aliasing; x(t) cannot be recovered.</li>
+</ol>
+<p>The three cases are drawn in the figure under 2023 Q(a) above.</p>
+
+<h3>2018 · Q4(b)</h3>
+<div class="qbox"><span class="lbl">Question</span><span class="marks">ASTU 2018 · 5 marks</span>
+<p>For x(t) = sin 2000πt + 2 cos 6000πt − 4 sin 8000πt, obtain the resulting discrete-time signal when a sampling rate of 6000 samples/s is applied.</p></div>
+<span class="sollbl">Solution</span>
+<ol class="steps">
+<li>Put t = n/f<sub>s</sub> = n/6000.</li>
+<li>sin(2000πn/6000) = <b>sin(πn/3)</b> (1 kHz, below f<sub>s</sub>/2 = 3 kHz: fine).</li>
+<li>2cos(6000πn/6000) = <b>2cos(πn) = 2(−1)<sup>n</sup></b> (3 kHz, exactly f<sub>s</sub>/2: the edge case — a cosine survives, but a sine at this frequency would give all zeros).</li>
+<li>−4 sin(8000πn/6000) = −4 sin(4πn/3). Subtract 2πn (no change for integer n): −4 sin(4πn/3 − 2πn) = −4 sin(−2πn/3) = <b>4 sin(2πn/3)</b>. The 4 kHz tone aliases to 6 − 4 = 2 kHz with a sign flip.</li>
+</ol>
+<div class="ans">x[n] = sin(πn/3) + 2cos(πn) + 4 sin(2πn/3)</div>
+<div class="tip">Nyquist rate for x(t) is 2 × 4 kHz = 8 kHz; 6 kHz is too low, which is why the 4 kHz term aliases.</div>
+
+<p class="note" style="margin-top:40px">Readings and assumptions are stated under each question. Where the source gave no time origin for a sequence, the first sample is taken as n = 0 (or the centre sample for the even/odd question, as noted). All numerical answers were cross-checked by computer.</p>
+
+<footer class="credits">
+  © 2026 Flugelsoft Labs. All rights reserved.<br>
+  Author: <a href="https://linkedin.com/in/kalyanjit" target="_blank" rel="noopener">Kalyanjit Hatibaruah</a> / <a href="https://www.linkedin.com/in/ronhatibaruah" target="_blank" rel="noopener">Ron Hatibaruah</a>
+</footer>
+
+</main>
+</body>
+</html>
